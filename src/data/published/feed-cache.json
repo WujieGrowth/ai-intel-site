@@ -5,11 +5,11 @@
       "lastModified": null
     },
     "nist-it": {
-      "etag": "\"1795825863-gzip\"",
-      "lastModified": "Sat, 28 Nov 2026 00:31:03 GMT"
+      "etag": "\"1795912272-gzip\"",
+      "lastModified": "Sun, 29 Nov 2026 00:31:12 GMT"
     },
     "deepmind-blog": {
-      "etag": "\"7GGM7w\"",
+      "etag": "\"2vIfOA\"",
       "lastModified": null
     },
     "huggingface-blog": {
@@ -21,7 +21,7 @@
       "lastModified": null
     },
     "mistral-news": {
-      "etag": "W/\"d3672ecb85f6321bc7bfcbc5397d2db3-ssl\"",
+      "etag": "W/\"d6288eb608075c93032b7e2812496305-ssl\"",
       "lastModified": null
     },
     "openai-news": {

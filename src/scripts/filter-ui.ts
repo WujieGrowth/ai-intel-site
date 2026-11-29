@@ -1,15 +1,14 @@
 import { matchesFilters } from "../contract/filter";
+import { presentResults } from "./feed-present";
 
 /** Progressive filter. Cards stay in the HTML when script is absent. */
 export function bindFilters(root: ParentNode = document): void {
   const scope = root.querySelector<HTMLElement>("[data-filter-root]");
   if (!scope) return;
-  const empty = scope.querySelector<HTMLElement>("[data-empty]");
-  const count = scope.querySelector<HTMLElement>("[data-count]");
   const cards = [...scope.querySelectorAll<HTMLElement>("[data-card]")];
   const topicButtons = [...scope.querySelectorAll<HTMLButtonElement>("button[data-topic]")];
   const priorityButtons = [...scope.querySelectorAll<HTMLButtonElement>("button[data-priority]")];
-  const resetButton = scope.querySelector<HTMLButtonElement>("[data-reset]");
+  const resetButtons = [...scope.querySelectorAll<HTMLButtonElement>("[data-reset]")];
   let topic = current(topicButtons, "data-topic", "topic");
   let priority = current(priorityButtons, "data-priority", "priority");
 
@@ -24,10 +23,9 @@ export function bindFilters(root: ParentNode = document): void {
       card.hidden = !show;
       if (show) visible += 1;
     }
-    if (empty) empty.hidden = visible !== 0;
     press(topicButtons, "topic", topic);
     press(priorityButtons, "priority", priority);
-    if (count) count.textContent = `显示 ${visible} / ${cards.length}`;
+    presentResults(scope, visible, cards.length, readQuery(scope));
   };
 
   for (const button of topicButtons) {
@@ -44,13 +42,21 @@ export function bindFilters(root: ParentNode = document): void {
       render();
     });
   }
-  resetButton?.addEventListener("click", () => {
-    topic = "all";
-    priority = "all";
-    clearQuery();
-    render();
-  });
+  for (const resetButton of resetButtons) {
+    resetButton.addEventListener("click", () => {
+      topic = "all";
+      priority = "all";
+      clearQuery();
+      render();
+    });
+  }
   render();
+}
+
+function readQuery(scope: ParentNode): string {
+  const input = scope.querySelector<HTMLInputElement>("input[data-search]");
+  if (input) return input.value;
+  return new URLSearchParams(window.location.search).get("q") ?? "";
 }
 
 function current(

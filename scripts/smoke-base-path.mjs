@@ -53,7 +53,8 @@ expectAbsent(index, "已撤下的示例", "index retracted title");
 expectAbsent(index, 'href="/archive/"', "unprefixed archive href");
 expectAbsent(index, 'src="/_astro/', "unprefixed asset");
 expectAbsent(index, 'href="/_astro/', "unprefixed stylesheet");
-expectIncludes(archive, "没有同时符合当前主题与优先级的示例。", "filter zero copy");
+expectIncludes(archive, "没有找到相符的条目", "filter zero copy");
+expectAbsent(archive, "没有同时符合当前主题与优先级的示例", "retired filter copy");
 expectAbsent(archive, "demo-retracted-revenue-claim", "archive retracted id");
 
 const rssPath = path.join(outDir, "rss.xml");

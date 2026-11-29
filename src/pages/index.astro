@@ -1,39 +1,177 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ItemList from "../components/feed/ItemList.astro";
+import { homeSourceChips } from "../home/source-strip";
 import { getLatestItems, getSiteMeta } from "../data/public";
-import { SOURCE_REGISTRY, sourceStatusLabel } from "../data/sources/registry";
 import { withBase } from "../lib/paths";
 
 const site = getSiteMeta();
 const items = getLatestItems();
+const sourceChips = homeSourceChips();
+const positioning = "定时采集公开标题与链接，不转载正文。会员内容不在列表中。";
 ---
 
 <BaseLayout title={site.name} description={site.description} current="latest">
-  <h1>最新</h1>
-  <p class="lede">{site.description}</p>
-  <p class="limit-note">{site.limitNote}</p>
-  <ItemList items={items} catalogEmptyText="最新列表还没有已发布条目。" />
-  <section aria-labelledby="sources-title">
-    <h2 id="sources-title">来源状态</h2>
-    <ul class="source-status">
-      {SOURCE_REGISTRY.map((source) => (
-        <li><strong>{source.name}</strong>：{sourceStatusLabel(source)}</li>
-      ))}
-    </ul>
-  </section>
-  <p><a href={withBase("archive/")}>查看归档</a></p>
+  <div class="home">
+    <h1 class="home-title">最新</h1>
+    <p class="positioning">{positioning}</p>
+    <ItemList items={items} catalogEmptyText="最新列表还没有已发布条目。" />
+    <p class="archive-jump">
+      <a href={withBase("archive/")}>查看本窗全部归档<span aria-hidden="true"> →</span></a>
+    </p>
+    <section class="source-strip" data-source-status aria-labelledby="sources-title">
+      <h2 id="sources-title">来源状态</h2>
+      <ul>
+        {sourceChips.map((source) => (
+          <li data-state={source.live ? "live" : "idle"}>
+            <span class="dot" aria-hidden="true"></span>
+            <span class="source-label"><span class="source-name">{source.name}</span> <span class="source-state">{source.state}</span></span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
 </BaseLayout>
 
+<script>
+  import { sourceStripHidden } from "../home/search-visibility";
+
+  function fieldValue(): string {
+    const node = document.querySelector("input[data-search]");
+    return node instanceof HTMLInputElement ? node.value : "";
+  }
+
+  function syncSourceStrip(preferField: boolean): void {
+    const strip = document.querySelector("[data-source-status]");
+    if (!(strip instanceof HTMLElement)) return;
+    const fromUrl = new URLSearchParams(window.location.search).get("q") ?? "";
+    // While typing, the field is ahead of replaceState, so a stale ?q= must not keep the strip hidden.
+    const query = preferField ? fieldValue() : fieldValue().trim() || fromUrl;
+    strip.hidden = sourceStripHidden(query);
+  }
+
+  const field = document.querySelector("input[data-search]");
+  if (field instanceof HTMLInputElement) {
+    field.addEventListener("input", () => syncSourceStrip(true));
+    field.addEventListener("search", () => syncSourceStrip(true));
+  }
+  document.querySelector("[data-reset]")?.addEventListener("click", () => {
+    queueMicrotask(() => syncSourceStrip(true));
+  });
+  syncSourceStrip(false);
+  window.addEventListener("pageshow", () => syncSourceStrip(false));
+</script>
+
 <style>
-  .source-status {
-    margin: 0.4rem 0 1.2rem;
+  .home {
+    position: relative;
+    max-width: var(--max);
+    min-width: 0;
+  }
+
+  .home-title {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .positioning {
+    margin: 0;
+    color: var(--ink-soft);
+    font-family: var(--sans);
+    font-size: 0.8125rem;
+    font-weight: 400;
+    letter-spacing: normal;
+    line-height: 1.6;
+  }
+
+  .home :global(.script-note) {
+    display: none;
+  }
+
+  .archive-jump {
+    margin: 0.5rem 0 0;
+  }
+
+  .archive-jump a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--hit);
+    color: var(--link, var(--ink));
+    font-family: var(--sans);
+    font-size: 0.875rem;
+    letter-spacing: normal;
+    line-height: 1.4;
+    text-decoration: none;
+  }
+
+  .archive-jump a:hover {
+    color: var(--link-hover, var(--ink));
+  }
+
+  .source-strip {
+    margin: 1.5rem 0 0;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+  }
+
+  .source-strip[hidden] {
+    display: none;
+  }
+
+  .source-strip h2 {
+    margin: 0 0 0.6rem;
+    color: var(--ink-soft);
+    font-family: var(--sans);
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    line-height: 1.4;
+  }
+
+  .source-strip ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem 1.15rem;
+    margin: 0;
     padding: 0;
     list-style: none;
   }
 
-  .source-status li {
-    margin: 0.35rem 0;
-    line-height: 1.55;
+  .source-strip li {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin: 0;
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 0.75rem;
+    letter-spacing: normal;
+    line-height: 1.4;
+    white-space: nowrap;
+  }
+
+  .source-strip .dot {
+    width: 0.4375rem;
+    height: 0.4375rem;
+    flex: none;
+    border-radius: 50%;
+    background: var(--accent, var(--ink));
+  }
+
+  .source-strip [data-state="idle"] .dot {
+    background: transparent;
+    border: 1.5px solid var(--line);
+  }
+
+  .source-strip .source-state {
+    color: var(--ink-soft);
   }
 </style>

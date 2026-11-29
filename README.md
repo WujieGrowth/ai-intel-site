@@ -83,11 +83,13 @@ npm run accept-verified -- --input inbound/verified/2026-11-22.json --at 2026-11
 ## 工作流
 
 - `.github/workflows/ci.yml`：pull request 和 `main` 上做检查、测试、构建、扫描和子路径冒烟。权限只有 `contents: read`。
-- `.github/workflows/publish.yml`：每天 00:00 UTC（上海 08:00）、手动，以及 `main` 上除了只改 `src/data/published/**` 之外的推送。同一次运行里采集、在数据有变化时提交、构建并部署 Pages。`GITHUB_TOKEN` 只申请 `contents: write`、`pages: write` 和 `id-token: write`。只改已发布数据的提交不会再次触发，避免循环。
-- `.github/workflows/accept-public.yml`：`main` 上 `inbound/verified/**` 的推送，或手动指定该目录里的一个文件。只导入已核实的公开原文，不调用生财接口。
-- `.github/workflows/pages.yml`：只能手动运行。默认 base 是 `/ai-intel-site/`，默认站点源是 `https://wujiegrowth.github.io`。
+- `.github/workflows/publish.yml`：每天 00:00 UTC（上海 08:00）、手动，以及 `main` 上除了只改 `src/data/published/**` 之外的推送。采集、在数据有变化时提交、构建，并上传一次 Pages 产物。部署是后面的单独任务。`GITHUB_TOKEN` 只申请 `contents: write`、`pages: write` 和 `id-token: write`。只改已发布数据的提交不会再次触发，避免循环。
+- `.github/workflows/accept-public.yml`：`main` 上 `inbound/verified/**` 的推送，或手动指定该目录里的一个文件。只导入已核实的公开原文，不调用生财接口。导入、写入和上传与部署分开。
+- `.github/workflows/pages.yml`：只能手动运行。默认 base 是 `/ai-intel-site/`，默认站点源是 `https://wujiegrowth.github.io`。构建上传和部署分开。
 
-两个会部署的工作流共用并发组 `pages`，进行中的运行不会被取消。
+部署失败时，在同一次运行里重跑失败的部署任务（Re-run failed jobs）。它使用上传任务记下的产物名称，不会重新采集或导入，也不会再上传一个同名产物。整次重跑会按新的尝试编号再上传，名称不同，因此不会和已有产物撞名。
+
+三个会部署的工作流共用并发组 `pages`，进行中的运行不会被取消，以免上传被截断后部署看不到产物，或重跑时出现第二个同名产物。
 
 ## 边界
 

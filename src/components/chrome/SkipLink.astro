@@ -10,18 +10,20 @@
     align-items: center;
     min-height: var(--hit);
     padding: 0.45rem 0.9rem;
-    background: var(--ink);
-    color: var(--bg-elevated);
-    font-family: var(--serif);
-    letter-spacing: 0.06em;
+    background: var(--accent);
+    color: var(--on-accent);
+    font-family: var(--sans);
+    letter-spacing: normal;
     text-decoration: none;
     transform: translateY(-160%);
+  }
+
+  .skip:hover {
+    color: var(--on-accent);
   }
 
   .skip:focus,
   .skip:focus-visible {
     transform: none;
-    outline: 3px solid var(--cinnabar);
-    outline-offset: 3px;
   }
 </style>

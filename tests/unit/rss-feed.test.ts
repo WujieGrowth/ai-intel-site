@@ -112,18 +112,25 @@ describe("rss feed", () => {
     expect(datedItem).toContain("<pubDate>Thu, 19 Nov 2026 18:54:00 GMT</pubDate>");
   });
 
-  it("keeps the subscribe link and does not force the demo banner", () => {
+  it("keeps the subscribe link and does not render the demo banner", () => {
     const layout = readFileSync(join(root, "src/layouts/BaseLayout.astro"), "utf8");
+    const header = readFileSync(join(root, "src/components/chrome/SiteHeader.astro"), "utf8");
+    const footer = readFileSync(join(root, "src/components/chrome/SiteFooter.astro"), "utf8");
     const banner = readFileSync(join(root, "src/components/chrome/DemoBanner.astro"), "utf8");
     const endpoint = readFileSync(join(root, "src/pages/rss.xml.ts"), "utf8");
     expect(layout).toContain('withBase("rss.xml")');
-    expect(layout).toContain("订阅 RSS");
+    expect(header).toContain('withBase("rss.xml")');
+    expect(header).toContain("订阅 RSS");
+    expect(header).toContain(">RSS</a>");
     expect(layout).toContain('rel="alternate"');
     expect(layout).toContain('type="application/rss+xml"');
-    expect(layout).toContain("site.demo");
-    expect(layout).toContain("生财AI情报未接入");
+    expect(layout).not.toContain("DemoBanner");
+    expect(layout).not.toContain("DemoSeal");
+    expect(layout).not.toContain("site.demo");
     expect(layout).not.toContain("演示数据 · 非实时情报 · 不预测收入");
+    expect(footer).toContain("生财AI情报未接入");
     expect(layout).not.toContain("set:html");
+    expect(header).not.toContain("set:html");
     expect(banner).toContain("演示数据 · 非实时情报 · 不预测收入");
     expect(endpoint).toContain("buildRssXml");
     expect(endpoint).toContain("escapeXml");

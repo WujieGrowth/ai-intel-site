@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 import { afterEach, describe, expect, it } from "vitest";
 import { run } from "../../cli/index";
 import { readRawFeed } from "../../src/bridge/raw-feed";
+import { canonicalPublicEvidenceUrl } from "../../src/bridge/evidence";
 import { acceptVerified, isReviewedArtifactPath, publicOriginId } from "../../src/bridge/verified";
 import { buildRssXml } from "../../src/contract/rss";
 import { signalToItem } from "../../src/collect/map";
@@ -50,6 +51,23 @@ describe("raw connector adapter", () => {
     expect(packed).not.toContain(MEMBER_TITLE);
     expect(packed).not.toContain(MEMBER_SUMMARY);
     expect(packed).not.toContain("2026");
+
+    const official = readRawFeed(rawFeed({ sourceUrl: "https://mistral.ai/news/synthetic-public-note" }));
+    expect(official.ok).toBe(true);
+    if (!official.ok) return;
+    expect(official.value.publishable).toBe(0);
+    expect(official.value.records[0]?.evidenceUrl).toBe("https://mistral.ai/news/synthetic-public-note");
+    expect(official.value.records[0]?.year).toBeNull();
+    expect(official.value.records[0]?.reasons).toContain("feed-date-has-no-year");
+    expect(JSON.stringify(official.value.records)).not.toContain(MEMBER_TITLE);
+    expect(JSON.stringify(official.value.records)).not.toContain(MEMBER_SUMMARY);
+    expect(JSON.stringify(official.value.records)).not.toContain("2026");
+
+    const community = readRawFeed(rawFeed({ sourceUrl: "https://huggingface.co/blog/SomeOrg/synthetic-post" }));
+    expect(community.ok).toBe(true);
+    if (!community.ok) return;
+    expect(community.value.records[0]?.evidenceUrl).toBeNull();
+    expect(community.value.refusalReasons).toContain("evidence-url-refused");
 
     const dated = readRawFeed(rawFeed({ publishedAt: "2026-11-20T16:57:13Z" }));
     expect(dated.ok).toBe(true);
@@ -102,6 +120,8 @@ describe("verified public artifact", () => {
     expect(post?.priority).toBe("P2");
     expect(post?.demo).toBe(false);
     expect(post?.sourceName).toBe("Anthropic");
+    expect(post?.sourceUrl).toBe("https://x.com/AnthropicAI/status/2123822989154369958");
+    expect(post?.id).toBe("origin-7e05f18a131f6778");
     expect(post?.id).toBe(publicOriginId(post?.sourceUrl ?? ""));
     expect(post?.sourcePublishedAt.certainty).toBe("complete");
     expect(post?.analysis).toContain("不是官方授权转载");
@@ -112,6 +132,11 @@ describe("verified public artifact", () => {
     expect(blog?.sourcePublishedAt.time).toBeNull();
     expect(blog?.sourcePublishedAt.timezone).toBeNull();
     expect(blog?.sourceName).toBe("Google");
+    expect(blog?.sourceUrl).toBe(
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
+    );
+    expect(blog?.id).toBe("origin-be0aed2f51056a6d");
+    expect(blog?.topics).toEqual(["官方博客"]);
 
     const xml = buildRssXml({
       title: "示界",
@@ -139,6 +164,77 @@ describe("verified public artifact", () => {
     expect(decision.errors.join("\n")).not.toContain(MEMBER_SUMMARY);
     expect(decision.errors.join("\n")).not.toContain(String(CANDIDATE_ID));
   });
+
+  it("accepts synthetic official origins and still rejects connector fields in full", () => {
+    const facts = ["这条事实是为测试新写的。"];
+    const accepted = acceptVerified(
+      verifiedFile([
+        publicItem("https://openai.com/index/synthetic-public-note?utm_source=newsletter"),
+        publicItem("https://platform.claude.com/docs/en/release-notes/overview#note-one"),
+        publicItem("https://platform.claude.com/docs/en/release-notes/overview#note-two"),
+        publicItem("https://www.anthropic.com/research/synthetic-public-note"),
+      ]),
+      ACCEPTED_AT,
+    );
+    expect(accepted.ok).toBe(true);
+    if (!accepted.ok) return;
+    expect(accepted.value.scheduled).toBe(false);
+    expect(accepted.value.endToEnd).toBe(false);
+    expect(accepted.value.refusals).toEqual([]);
+    expect(accepted.value.items.map((item) => item.sourceUrl)).toEqual([
+      "https://openai.com/index/synthetic-public-note",
+      "https://platform.claude.com/docs/en/release-notes/overview#note-one",
+      "https://platform.claude.com/docs/en/release-notes/overview#note-two",
+      "https://www.anthropic.com/research/synthetic-public-note",
+    ]);
+    expect(accepted.value.items[0]?.facts).toEqual(facts);
+    expect(accepted.value.items[0]?.topics).toEqual(["新闻"]);
+    expect(accepted.value.items[0]?.sourcePublishedAt).toMatchObject({
+      certainty: "date-only",
+      time: null,
+      year: 2026,
+    });
+    expect(accepted.value.items[1]?.id).not.toBe(accepted.value.items[2]?.id);
+    expect(accepted.value.items[3]?.topics).toEqual(["研究"]);
+    expect(JSON.stringify(accepted.value.items)).not.toContain("utm_source");
+    expect(JSON.stringify(accepted.value.items)).not.toContain("11-20 16:57");
+    expect(JSON.stringify(accepted.value.items)).not.toContain(MEMBER_SUMMARY);
+
+    const duplicate = acceptVerified(
+      verifiedFile([
+        publicItem("https://openai.com/index/synthetic-tracked"),
+        publicItem("https://openai.com/index/synthetic-tracked?utm_campaign=drop"),
+      ]),
+      ACCEPTED_AT,
+    );
+    expect(duplicate.ok).toBe(true);
+    if (!duplicate.ok) return;
+    expect(duplicate.value.items).toHaveLength(1);
+    expect(duplicate.value.refusals).toEqual([{ index: 1, reasons: ["duplicate-public-origin"] }]);
+
+    const mixed = acceptVerified(
+      verifiedFile([
+        publicItem("https://arxiv.org/abs/2611.00001v1", {
+          summary: MEMBER_SUMMARY,
+          detail: "合成会员正文不会公开",
+          candidateId: CANDIDATE_ID,
+          publishedAt: "11-20 16:57",
+        }),
+      ]),
+      ACCEPTED_AT,
+    );
+    expect(mixed.ok).toBe(false);
+    if (mixed.ok) return;
+    const errors = mixed.errors.join("\n");
+    expect(errors).toContain("private-field");
+    expect(errors).not.toContain(MEMBER_SUMMARY);
+    expect(errors).not.toContain("合成会员正文不会公开");
+    expect(errors).not.toContain(String(CANDIDATE_ID));
+    expect(errors).not.toContain("11-20 16:57");
+    expect(canonicalPublicEvidenceUrl("https://arxiv.org/abs/2611.00001v1")).toBe(
+      "https://arxiv.org/abs/2611.00001v1",
+    );
+  });
 });
 
 function blankSignal() {
@@ -157,6 +253,32 @@ function blankSignal() {
       timezone: null,
       certainty: "unknown" as const,
     },
+  };
+}
+
+function verifiedFile(items: Array<Record<string, unknown>>): string {
+  return JSON.stringify({ kind: "verified-public-origins", schemaVersion: 1, items });
+}
+
+function publicItem(evidenceUrl: string, extra?: Record<string, unknown>): Record<string, unknown> {
+  return {
+    evidenceUrl,
+    title: "合成公开标题一二",
+    facts: ["这条事实是为测试新写的。"],
+    sourceLabel: "合成来源",
+    discoveredVia: "scys-private-bridge",
+    verified: true,
+    endorsement: false,
+    sourcePublishedAt: {
+      raw: "2026-11-20",
+      year: 2026,
+      month: 11,
+      day: 20,
+      time: null,
+      timezone: null,
+      certainty: "date-only",
+    },
+    ...extra,
   };
 }
 

@@ -26,7 +26,7 @@
 - `discoveredVia` 是 `scys-private-bridge`
 - `verified` 是 `true`
 - `endorsement` 是 `false`
-- `evidenceUrl` 目前只接受 `https://x.com/<账号>/status/<数字>` 或 `https://blog.google/` 下至少两级路径
+- `evidenceUrl` 只接受下面「原文网址」里的 https 规范主机和路径
 
 出现 `candidateId`、`summary`、`detail`、`opportunity`、`signals`、`tag`、`publishedAt`、`memberSummary` 或其他未列出的键时，整份文件拒绝。
 
@@ -44,11 +44,29 @@
 
 `title` 4 到 180 字。`facts` 1 到 4 条，每条至少 4 字。`sourceLabel` 2 到 80 字。单文件最多 20 条，文件不超过 64 KB。
 
+## 原文网址
+
+`evidenceUrl` 必须是 https，不能带账号密码，也不能指向本机、内网或非 443 端口。主机按字面相等，没有通配符，也不自动加减 `www`。GitHub Actions 不请求这些网址，也不跟随跳转。会跳到另一台主机的地址一律拒绝，例如 `anthropic.com`、`nist.gov`、`www.openai.com`、`www.arxiv.org`。短链（`t.co`、`bit.ly`）和图片 CDN（`googleusercontent.com` 一类）不在名单里。
+
+比较前把主机改成小写，去掉路径末尾斜杠，去掉 `utm_*`、`fbclid`、`gclid`、`mc_cid`、`mc_eid`。去掉之后查询串里如果还有参数，整条拒绝，不用查询串区分原文。片段只保留 `#note-one` 这种小节编号，别的片段拒绝。
+
+路径段是字母或数字开头，后面只含字母、数字和连字符，至少两个字符。例外只有 X 的账号（可以有下划线）和 arXiv 编号（一个点，可选 `v` 加版本）。编码过的斜线、反斜线和 `.` / `..` 段拒绝。
+
+- `x.com`：`/<账号>/status/<5 到 20 位数字>`。账号 2 到 15 个字符，可以有下划线
+- `blog.google`：至少两级路径
+- `openai.com`：`/index/<一篇>` 或 `/research/<一篇>`。客户案例、`/business/learn` 和 `/ads/` 不接受。这和定时采集留下的官方帖是同一类页面
+- `deepmind.google`：`/blog/<一篇>`
+- `huggingface.co`：`/blog/<一篇>`。`/blog/<组织>/<一篇>` 是社区帖，不接受
+- `platform.claude.com`：`/docs/en/` 下至少再有一级。定时采集已经使用这个文档主机
+- `code.claude.com`：同样只接受 `/docs/en/` 下至少再有一级。这是 Claude Code 的官方文档。采集任务不抓它，这里只允许已核实的引用
+- `mistral.ai`：`/news/<一篇>`
+- `arxiv.org`：`/abs/<编号>`，例如 `2611.00001` 或 `2611.00001v1`。不接受 PDF、`export.arxiv.org`，也不接受带查询串的接口地址
+- `www.nist.gov`：`/news-events/news/<四位年>/<两位月>/<一篇>` 或把 `news` 换成 `events`。定时采集使用的就是这个主机
+- `www.anthropic.com`：`/news/<一篇>` 或 `/research/<一篇>`。`/research/team/` 这类多级目录不接受。Claude 平台发布说明不是 Anthropic 的全部新闻，所以新闻和研究页只用这个窄路径
+
+`deepmind.google` 和 `blog.google` 是不同网址，不能因为都提到 Google 就合成一条。`arxiv.org` 和 `export.arxiv.org`、`www.nist.gov` 和 `nist.gov`、`www.anthropic.com` 和 `anthropic.com` 也一样。
+
 ## 和已有记录比较
-
-比较前把网址规范成：`https`、主机小写、去掉 `utm_*` 和常见跟踪参数、去掉路径末尾斜杠。片段里的小节编号保留，例如 `#note-one`。
-
-`deepmind.google` 和 `blog.google` 是不同网址，不能因为都提到 Google 就合成一条。
 
 如果规范后的 `evidenceUrl` 已经出现在 `src/data/published/items.json` 或任一 `inbound/verified/*.json` 的 `sourceUrl` / `evidenceUrl` 里，就不要再提交这一条。全部都已存在时，不要做空提交。
 

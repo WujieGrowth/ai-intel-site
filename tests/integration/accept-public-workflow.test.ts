@@ -19,6 +19,8 @@ describe("accept-public workflow", () => {
     expect(workflow).not.toContain("pull_request");
     expect(workflow).not.toContain("listAiFeedItems");
     expect(workflow).not.toContain("candidateId");
+    expect(workflow).not.toContain("import-raw");
+    expect(workflow).not.toContain("scys");
   });
 
   it("does not add the connector to the daily collector", () => {

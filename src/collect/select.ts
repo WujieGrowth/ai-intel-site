@@ -15,10 +15,16 @@ export function selectSignals(source: SourceRecord, signals: readonly RawSignal[
   return selected;
 }
 
+const GITHUB_AI = /\b(?:copilots?|models?|llms?|gpts?|chatgpt|openai|claude|gemini|ai)\b/i;
+const NVIDIA_FOCUS = /\b(?:inference|training|fine-?tun(?:e|ing)|models?|llms?|transformers?|infrastructure|tensorrt(?:-llm)?|megatron|nemotron|nemo|triton|dynamo|nims?|nvlink)\b|\bai\s+factor(?:y|ies)\b/i;
+
 export function labelSignal(source: SourceRecord, signal: RawSignal): RawSignal | null {
   const url = canonicalEvidenceUrl(signal.url);
-  if (!url || !hostAllowed(url, source.allowedHosts)) return null;
+  const linkHosts = source.linkHosts && source.linkHosts.length > 0 ? source.linkHosts : source.allowedHosts;
+  if (!url || !hostAllowed(url, linkHosts)) return null;
   if (source.id === "openai-news" && !openaiNewsKeep(url)) return null;
+  if (source.id === "github-changelog" && !githubChangelogKeep(signal.title, signal.categories)) return null;
+  if (source.id === "nvidia-tech-blog" && !nvidiaTechnicalKeep(signal.title, signal.categories)) return null;
   if (source.id === "huggingface-blog") {
     const post = huggingfacePost(url);
     if (!post) return null;
@@ -38,6 +44,20 @@ export function openaiNewsKeep(url: string): boolean {
   if (path.startsWith("/business/learn")) return false;
   if (path.startsWith("/ads/")) return false;
   return path.startsWith("/index/") || path.startsWith("/research/");
+}
+
+/** Title and category labels only. Feed bodies are not consulted. */
+export function githubChangelogKeep(title: string, categories: readonly string[]): boolean {
+  return GITHUB_AI.test(joinLabels(title, categories));
+}
+
+/** Prefer inference, training, model, and infrastructure posts. A body mention does not qualify. */
+export function nvidiaTechnicalKeep(title: string, categories: readonly string[]): boolean {
+  return NVIDIA_FOCUS.test(joinLabels(title, categories));
+}
+
+function joinLabels(title: string, categories: readonly string[]): string {
+  return [title, ...categories].join("\n");
 }
 
 export function huggingfacePost(url: string): { kind: "official" } | { kind: "community"; org: string } | null {

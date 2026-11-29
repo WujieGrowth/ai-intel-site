@@ -18,9 +18,13 @@ export function presentResults(scope: ParentNode, visible: number, total: number
   const empty = scope.querySelector<HTMLElement>("[data-empty]");
   const searching = query.trim().length > 0;
   if (count) {
+    const resting = count.dataset.restingCount ?? "";
     if (searching && visible > 0) {
       count.hidden = false;
       count.textContent = resultCountText(visible, total);
+    } else if (!searching && resting.length > 0 && visible === total && total > 0) {
+      count.hidden = false;
+      count.textContent = resting;
     } else {
       count.hidden = true;
       count.textContent = "";

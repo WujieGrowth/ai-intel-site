@@ -1,12 +1,14 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ItemList from "../components/feed/ItemList.astro";
+import { orderedTopics } from "./archive/_present";
 import { homeSourceChips } from "../home/source-strip";
-import { getLatestItems, getSiteMeta } from "../data/public";
+import { getLatestItems, getPublishedItems, getSiteMeta } from "../data/public";
 import { withBase } from "../lib/paths";
 
 const site = getSiteMeta();
 const items = getLatestItems();
+const topics = orderedTopics(getPublishedItems().flatMap((item) => item.topics));
 const sourceChips = homeSourceChips();
 const positioning = "定时采集公开标题与链接，不转载正文。会员内容不在列表中。";
 ---
@@ -15,7 +17,12 @@ const positioning = "定时采集公开标题与链接，不转载正文。会�
   <div class="home">
     <h1 class="home-title">最新</h1>
     <p class="positioning">{positioning}</p>
-    <ItemList items={items} catalogEmptyText="最新列表还没有已发布条目。" />
+    <ItemList
+      items={items}
+      topics={topics}
+      restingCount={items.length > 0 ? `最近 ${items.length} 条` : undefined}
+      catalogEmptyText="最新列表还没有已发布条目。"
+    />
     <p class="archive-jump">
       <a href={withBase("archive/")}>查看本窗全部归档<span aria-hidden="true"> →</span></a>
     </p>

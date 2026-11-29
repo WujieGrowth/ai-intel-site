@@ -2,16 +2,19 @@
 import type { PublicItem } from "../../contract/types";
 import { withBase } from "../../lib/paths";
 import { displaySourceTime, displayTitle } from "./source-display";
-import "../../styles/pages.css";
 import "./feed.css";
 
 interface Props {
   items: PublicItem[];
   catalogEmptyText: string;
+  /** Topic chips. Defaults to the topics on `items`. */
+  topics?: string[];
+  /** Shown above the list when every item is visible and there is no query. */
+  restingCount?: string;
 }
 
-const { items, catalogEmptyText } = Astro.props;
-const topics = [...new Set(items.flatMap((item) => item.topics))];
+const { items, catalogEmptyText, topics, restingCount } = Astro.props;
+const topicList = topics ?? [...new Set(items.flatMap((item) => item.topics))];
 const priorities = ["P0", "P1", "P2"] as const;
 const archiveHref = withBase("archive/");
 ---
@@ -45,12 +48,12 @@ const archiveHref = withBase("archive/");
     </div>
     <div class="topic-row" role="group" aria-label="主题">
       <button type="button" data-topic="all" aria-pressed="true"><span>全部</span></button>
-      {topics.map((topic) => (
+      {topicList.map((topic) => (
         <button type="button" data-topic={topic} aria-pressed="false"><span>{topic}</span></button>
       ))}
     </div>
   </div>
-  <p class="count" data-count aria-live="polite" hidden></p>
+  <p class="count" data-count data-resting-count={restingCount} aria-live="polite" hidden={!restingCount}>{restingCount}</p>
   <div class="empty-state" data-empty hidden>
     <h2 class="empty-title">没有找到相符的条目</h2>
     <p class="empty-body" data-empty-body></p>

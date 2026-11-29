@@ -48,6 +48,7 @@ export function bindArchivePager(root: ParentNode = document): void {
 
     const query = input?.value ?? "";
     if (count) {
+      count.hidden = false;
       count.textContent = archiveCountText({
         page,
         filtered: matched.length,

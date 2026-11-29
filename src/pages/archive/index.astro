@@ -171,6 +171,7 @@ const pageNumbers = Array.from({ length: pages }, (_, index) => index + 1);
 
   .archive-intro {
     margin: 0;
+    max-width: none;
     color: var(--ink-soft);
     font-family: var(--sans);
     font-size: 0.8125rem;
@@ -383,21 +384,14 @@ const pageNumbers = Array.from({ length: pages }, (_, index) => index + 1);
   }
 
   .archive-empty h2 {
+    margin: 0;
+    max-width: none;
     color: var(--ink);
     font-family: var(--serif);
     font-size: 1.65rem;
     font-weight: 700;
     letter-spacing: normal;
     line-height: 1.35;
-  }
-
-  .archive-empty h2::after {
-    content: "";
-    display: block;
-    width: 1.65rem;
-    height: 2px;
-    margin-top: 0.7rem;
-    background: var(--accent, var(--ink));
   }
 
   .archive-empty p {

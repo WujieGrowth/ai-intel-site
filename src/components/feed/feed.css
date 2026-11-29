@@ -97,7 +97,6 @@
 
 [data-filter-root] .filters button {
   min-height: var(--hit);
-  min-width: var(--hit);
   max-width: 100%;
   margin: 0;
   padding: 0 0.35rem;
@@ -209,7 +208,7 @@
 }
 
 [data-filter-root] .empty-secondary {
-  border: 1px solid var(--line);
+  border: 1px solid var(--ink);
   background: transparent;
   color: var(--ink);
 }

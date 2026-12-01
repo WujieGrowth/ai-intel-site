@@ -3,6 +3,7 @@ import { formatSourceDate } from "../../contract/dates";
 import { formatPriority } from "../../contract/format";
 import type { Priority, PublicItem, SourcePublishedAt } from "../../contract/types";
 import { displaySourceLine } from "../feed/source-display";
+import { releaseNoteSectionTitle } from "../../lib/release-note-title";
 
 /** Used when a record has no editorial judgment of its own. */
 export const NO_ANALYSIS = "本站未对该条做交叉核验";
@@ -174,7 +175,7 @@ export function crumbLabel(title: string): string {
 }
 
 export function buildDetailBrief(item: PublicItem): DetailModel {
-  const title = texToUnicode(item.title);
+  const title = texToUnicode(releaseNoteSectionTitle(item) ?? item.title);
   const clock = shanghaiClock(item.sourcePublishedAt);
   const arxiv = arxivIdentity(item);
   const documentId = arxiv?.display ?? urlAnchor(item.sourceUrl);
@@ -188,7 +189,7 @@ export function buildDetailBrief(item: PublicItem): DetailModel {
     kickerTime: kickerTime(item.sourcePublishedAt, clock),
     timeDatetime: timeDatetime(item.sourcePublishedAt, clock),
     publicId,
-    subline: [...topics, ...(documentId ? [documentId] : [])].join(" · "),
+    subline: [...topics, ...(documentId && documentId !== title ? [documentId] : [])].join(" · "),
     sourceUrl: item.sourceUrl,
     host: sourceHost(item.sourceUrl),
     priority: item.priority,
@@ -335,6 +336,7 @@ function venueOf(item: PublicItem, arxiv: ArxivIdentity | null): string {
   const host = sourceHost(item.sourceUrl);
   if (host === "nist.gov" || host.endsWith(".nist.gov")) return "NIST 公开供稿";
   if (host === "platform.claude.com") {
+    if (releaseNoteSectionTitle(item)) return "Claude 平台发布说明";
     const anchor = urlAnchor(item.sourceUrl);
     return anchor ? `Claude 平台发布说明，锚点 ${anchor}` : "Claude 平台发布说明";
   }
@@ -409,6 +411,10 @@ function readingLine(item: PublicItem, title: string): string {
     return `从标题与主题看，这篇预印本处理的是「${subject}」${where}。仅凭标题不能确认方法或结果是否成立。`;
   }
   if (host === "platform.claude.com") {
+    const section = releaseNoteSectionTitle(item);
+    if (section) {
+      return `从标题看，「${section}」是原文里的小节锚点，不是整月说明的总题。说明正文没有入库，因此不能据此判断具体变更。`;
+    }
     return `从标题看，「${title}」只标出发布说明的日期，没有写出具体变更。不能据此判断哪个接口发生了变化。`;
   }
   if (host === "nist.gov" || host.endsWith(".nist.gov")) {

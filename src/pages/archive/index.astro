@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { displaySourceLine } from "../../components/feed/source-display";
+import { itemTitleForDisplay } from "../../lib/release-note-title";
 import { withBase } from "../../lib/paths";
 import { getPublishedItems } from "../../data/public";
 import {
@@ -28,7 +29,7 @@ const rendered = groups.map((group) => {
   const entries = group.entries.map((entry) => {
     const offpage = position >= ARCHIVE_PAGE_SIZE;
     position += 1;
-    return { ...entry, offpage, display: displayTitle(entry.item.title) };
+    return { ...entry, offpage, display: displayTitle(itemTitleForDisplay(entry.item)) };
   });
   return {
     ...group,

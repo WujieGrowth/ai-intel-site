@@ -11,15 +11,16 @@ permissions:
   contents: read
   pages: write
   id-token: write
+# Shared with the other Pages workflows. Leave an in-progress run alone
+# so a newer run cannot cancel the upload or the deploy.
 concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      pages_artifact: ${{ steps.pages-artifact.outputs.name }}
     env:
       ASTRO_TELEMETRY_DISABLED: "1"
       PUBLIC_BASE_PATH: ${{ inputs.base_path }}
@@ -35,8 +36,39 @@ jobs:
         with:
           enablement: true
       - run: npm run build
+      # Record the name before upload. A failed deploy job is re-run alone and
+      # still reads this output, so it does not build or upload again.
+      # Re-running this job uses a new attempt number and a new name.
+      - id: pages-artifact
+        name: Name this attempt's Pages artifact
+        run: echo "name=github-pages-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
+          name: ${{ steps.pages-artifact.outputs.name }}
           path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Require the artifact name recorded by the upload job
+        env:
+          PAGES_ARTIFACT: ${{ needs.build.outputs.pages_artifact }}
+        run: |
+          if [ -z "$PAGES_ARTIFACT" ]; then
+            echo "The upload job did not record a Pages artifact name."
+            exit 1
+          fi
+          echo "Deploying Pages artifact $PAGES_ARTIFACT"
+      # deploy-pages lists artifacts once. In this repo that list has been
+      # empty less than a second after a successful upload. This job does
+      # not upload, so a later re-run of the failed deploy cannot add a
+      # second artifact of the same name.
+      - name: Wait for the Pages artifact list
+        run: sleep 15
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        with:
+          artifact_name: ${{ needs.build.outputs.pages_artifact }}

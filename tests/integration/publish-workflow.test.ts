@@ -44,4 +44,15 @@ describe("publish workflow", () => {
     expect(publish).not.toMatch(/\brm\b/);
     expect(publish).not.toContain("continue-on-error");
   });
+
+  it("collects only in the upload job", () => {
+    const uploadAt = publish.indexOf("\n  publish:\n");
+    const deployAt = publish.indexOf("\n  deploy:\n");
+    expect(uploadAt).toBeGreaterThan(-1);
+    expect(deployAt).toBeGreaterThan(uploadAt);
+    const upload = publish.slice(uploadAt, deployAt);
+    const deploy = publish.slice(deployAt);
+    expect(upload).toContain("npm run collect");
+    expect(deploy).not.toContain("npm run collect");
+  });
 });

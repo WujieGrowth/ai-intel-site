@@ -19,10 +19,10 @@ const priorities = ["P0", "P1", "P2"] as const;
 const archiveHref = withBase("archive/");
 ---
 
-<div data-filter-root>
+<div data-filter-root data-archive-path={archiveHref}>
   <div class="filters">
     <div class="filter-bar">
-      <div class="search-field" role="search">
+      <form class="search-field" role="search" method="get" action={archiveHref}>
         <label class="visually-hidden" for="published-search">搜索标题、作者或来源</label>
         <input
           id="published-search"
@@ -35,7 +35,7 @@ const archiveHref = withBase("archive/");
           aria-controls="published-items"
           enterkeyhint="search"
         />
-      </div>
+      </form>
       <div class="filter-tools">
         <div class="priority-row" role="group" aria-label="优先级">
           <button type="button" data-priority="all" aria-pressed="true"><span>全部</span></button>
@@ -59,7 +59,7 @@ const archiveHref = withBase("archive/");
     <p class="empty-body" data-empty-body></p>
     <div class="empty-actions">
       <button type="button" class="empty-primary" data-reset>清除搜索</button>
-      <a class="empty-secondary" href={archiveHref}>查看归档</a>
+      <a class="empty-secondary" data-window-search href={archiveHref}>查看归档</a>
     </div>
   </div>
   <p class="catalog-empty" data-catalog-empty hidden={items.length > 0}>{catalogEmptyText}</p>
@@ -98,7 +98,12 @@ const archiveHref = withBase("archive/");
 
 <script>
   import { bindFilters } from "../../scripts/filter-ui";
-  import { bindSearch } from "../../scripts/search-ui";
+  import { bindHomeSearchHandoff } from "../../home/search-handoff";
+
+  // Cover cards are the latest few entries. Search opens the archive with the
+  // same q, because the archive reads the published window.
   bindFilters();
-  bindSearch();
+  const scope = document.querySelector<HTMLElement>("[data-filter-root]");
+  const archivePath = scope?.dataset.archivePath;
+  if (archivePath) bindHomeSearchHandoff(document, { archivePath });
 </script>

@@ -48,7 +48,7 @@
 
 `evidenceUrl` 必须是 https，不能带账号密码，也不能指向本机、内网或非 443 端口。主机按字面相等，没有通配符，也不自动加减 `www`。GitHub Actions 不请求这些网址，也不跟随跳转。会跳到另一台主机的地址一律拒绝，例如 `anthropic.com`、`nist.gov`、`www.openai.com`、`www.arxiv.org`。短链（`t.co`、`bit.ly`）和图片 CDN（`googleusercontent.com` 一类）不在名单里。
 
-比较前把主机改成小写，去掉路径末尾斜杠，去掉 `utm_*`、`fbclid`、`gclid`、`mc_cid`、`mc_eid`。去掉之后查询串里如果还有参数，整条拒绝，不用查询串区分原文。片段只保留 `#note-one` 这种小节编号，别的片段拒绝。
+比较前把主机改成小写，去掉路径末尾斜杠，去掉 `utm_*`、`fbclid`、`gclid`、`mc_cid`、`mc_eid`。去掉之后，除了 Hacker News 的 `/item?id=`，查询串里如果还有参数，整条拒绝。其它主机不用查询串区分原文。片段只保留 `#note-one` 这种小节编号，别的片段拒绝。Hacker News 讨论页不保留片段。
 
 路径段是字母或数字开头，后面只含字母、数字和连字符，至少两个字符。例外只有 X 的账号（可以有下划线）、arXiv 编号（一个点，可选 `v` 加版本），以及 `geohot.github.io` 上 `/blog/` 的最后一段可以在同样的名字后加 `.html`。编码过的斜线、反斜线和 `.` / `..` 段拒绝。`.xml`、`.css` 这类其它扩展名拒绝。
 
@@ -65,8 +65,9 @@
 - `www.anthropic.com`：`/news/<一篇>` 或 `/research/<一篇>`。`/research/team/` 这类多级目录不接受。Claude 平台发布说明不是 Anthropic 的全部新闻，所以新闻和研究页只用这个窄路径
 - `careersatdoordash.com`：`/blog/` 下至少再有一级。`/blog` 本身不接受。采集任务不抓这个博客，这里只允许已核实的引用。不接受 `www.careersatdoordash.com`
 - `geohot.github.io`：同样只接受 `/blog/` 下至少再有一级。最后一段可以带 `.html`，例如 `/blog/jekyll/update/<四位年>/<两位月>/<两位日>/<一篇>.html`。只这一台主机
+- `news.ycombinator.com`：只接受 `/item?id=<数字>`。数字是 1 到 16 位，不以 0 开头。规范结果是 `https://news.ycombinator.com/item?id=<数字>`。`www.news.ycombinator.com` 不是这个站点的主机，不接受。`/newest`、`/user`、`/from`、`/submit` 以及 `id` 以外的参数（包括 `goto`）不接受。片段不接受，`http` 不接受。采集任务不抓这个站点
 
-`deepmind.google` 和 `blog.google` 是不同网址，不能因为都提到 Google 就合成一条。`arxiv.org` 和 `export.arxiv.org`、`www.nist.gov` 和 `nist.gov`、`www.anthropic.com` 和 `anthropic.com` 也一样。`geohot.github.io` 不能扩大成所有 `github.io`。`rjcorwin.github.io` 和其他未列出的主机都不接受。`news.ycombinator.com` 不在名单里；`/item?id=` 这种带查询串的讨论页不能当作 `evidenceUrl`。事实句可以提到 HN，证据网址仍用文章自己的主机。
+`deepmind.google` 和 `blog.google` 是不同网址，不能因为都提到 Google 就合成一条。`arxiv.org` 和 `export.arxiv.org`、`www.nist.gov` 和 `nist.gov`、`www.anthropic.com` 和 `anthropic.com` 也一样。`geohot.github.io` 不能扩大成所有 `github.io`。`rjcorwin.github.io` 和其他未列出的主机都不接受。有官方文章主机时，`evidenceUrl` 仍用那篇文章，入库后的 `sourceUrl` 也是这篇文章。讨论或证据链接本身是 Hacker News 帖时，`evidenceUrl` 可以是上面的 `/item?id=`，入库后的 `sourceUrl` 就是这条讨论。事实句可以提到 HN。
 
 ## 和已有记录比较
 

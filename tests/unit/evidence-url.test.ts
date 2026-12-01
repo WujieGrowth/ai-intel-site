@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { canonicalPublicEvidenceUrl, evidenceHost, PUBLIC_EVIDENCE_HOSTS } from "../../src/bridge/evidence";
+import {
+  canonicalPublicEvidenceUrl,
+  evidenceHost,
+  evidenceTopics,
+  PUBLIC_EVIDENCE_HOSTS,
+} from "../../src/bridge/evidence";
 import { acceptVerified } from "../../src/bridge/verified";
 import { enabledSources } from "../../src/data/sources/registry";
 
@@ -21,10 +26,15 @@ describe("verified public evidence urls", () => {
       "www.anthropic.com",
       "careersatdoordash.com",
       "geohot.github.io",
+      "news.ycombinator.com",
     ]);
-    expect(PUBLIC_EVIDENCE_HOSTS).not.toContain("news.ycombinator.com");
+    expect(PUBLIC_EVIDENCE_HOSTS).not.toContain("www.news.ycombinator.com");
     expect(PUBLIC_EVIDENCE_HOSTS).not.toContain("github.io");
     expect(PUBLIC_EVIDENCE_HOSTS).not.toContain("rjcorwin.github.io");
+    expect(PUBLIC_EVIDENCE_HOSTS).not.toContain("producthunt.com");
+    expect(PUBLIC_EVIDENCE_HOSTS).not.toContain("aeosome.com");
+    expect(PUBLIC_EVIDENCE_HOSTS).not.toContain("fastn.ai");
+    expect(PUBLIC_EVIDENCE_HOSTS).not.toContain("playcouchclash.com");
     expect(PUBLIC_EVIDENCE_HOSTS.every((host) => !host.includes("*") && !host.startsWith("."))).toBe(true);
     const hosts: readonly string[] = PUBLIC_EVIDENCE_HOSTS;
     expect(hosts.filter((host) => host === "github.io" || host.endsWith(".github.io"))).toEqual(["geohot.github.io"]);
@@ -165,7 +175,6 @@ describe("verified public evidence urls", () => {
       "https://openai.com/index/%2e%2e/research/synthetic-public-note",
       "https://openai.com/index/../research/synthetic-public-note",
       "https://example.org/post/1",
-      "https://news.ycombinator.com/item?id=10000001",
       "https://news.ycombinator.com/item",
       "https://rjcorwin.github.io/blog/synthetic-public-note",
       "https://example.github.io/blog/jekyll/update/2026/12/01/synthetic-public-note.html",
@@ -181,6 +190,81 @@ describe("verified public evidence urls", () => {
       "https://careersatdoordash.com/blog/synthetic-public-note.html",
       "https://careersatdoordash.com/blog/synthetic-public-note?id=1",
       "https://example.org/blog/synthetic-public-note",
+    ];
+    for (const raw of refused) {
+      expect(canonicalPublicEvidenceUrl(raw), raw).toBeNull();
+      expect(evidenceHost(raw), raw).toBeNull();
+    }
+  });
+
+  it("accepts only a numeric Hacker News item id", () => {
+    const accepted = [
+      ["https://news.ycombinator.com/item?id=1", "https://news.ycombinator.com/item?id=1"],
+      ["https://news.ycombinator.com/item?id=10000001", "https://news.ycombinator.com/item?id=10000001"],
+      ["https://news.ycombinator.com/item?id=1234567890123456", "https://news.ycombinator.com/item?id=1234567890123456"],
+      ["https://News.Ycombinator.com/item/?id=10000001", "https://news.ycombinator.com/item?id=10000001"],
+      ["https://news.ycombinator.com:443/item?id=10000001", "https://news.ycombinator.com/item?id=10000001"],
+      ["https://news.ycombinator.com./item?utm_source=a&id=10000001&fbclid=b", "https://news.ycombinator.com/item?id=10000001"],
+      ["https://news.ycombinator.com/item?id=1%30%30", "https://news.ycombinator.com/item?id=100"],
+    ] as const;
+    for (const [raw, canonical] of accepted) {
+      expect(canonicalPublicEvidenceUrl(raw), raw).toBe(canonical);
+      expect(evidenceHost(raw), raw).toBe("news.ycombinator.com");
+    }
+    expect(evidenceTopics("news.ycombinator.com", "https://news.ycombinator.com/item?id=10000001")).toEqual(["讨论"]);
+    expect(evidenceTopics("careersatdoordash.com", "https://careersatdoordash.com/blog/synthetic-public-note")).toEqual([
+      "官方博客",
+    ]);
+    expect(evidenceTopics("geohot.github.io", "https://geohot.github.io/blog/synthetic-public-note")).toEqual(["官方博客"]);
+
+    const refused = [
+      "http://news.ycombinator.com/item?id=10000001",
+      "https://user:pass@news.ycombinator.com/item?id=10000001",
+      "https://news.ycombinator.com:8443/item?id=10000001",
+      "https://www.news.ycombinator.com/item?id=10000001",
+      "https://news.ycombinator.com.evil.example/item?id=10000001",
+      "https://news.ycombinator.com/item",
+      "https://news.ycombinator.com/item?id=",
+      "https://news.ycombinator.com/item?id=0",
+      "https://news.ycombinator.com/item?id=010000001",
+      "https://news.ycombinator.com/item?id=12345678901234567",
+      "https://news.ycombinator.com/item?id=10000001abc",
+      "https://news.ycombinator.com/item?id=1e5",
+      "https://news.ycombinator.com/item?ID=10000001",
+      "https://news.ycombinator.com/item?id=10000001&goto=https://evil.example",
+      "https://news.ycombinator.com/item?id=10000001&next=https://evil.example",
+      "https://news.ycombinator.com/item?id=10000001&id=10000001",
+      "https://news.ycombinator.com/item?id=10000001&id=10000002",
+      "https://news.ycombinator.com/item?id=1@evil.example",
+      "https://news.ycombinator.com/item?id=10000001&utm_source=a&goto=https://evil.example",
+      "https://news.ycombinator.com/item?id=https://evil.example",
+      "https://news.ycombinator.com/item?id=1%26goto=https://evil.example",
+      "https://news.ycombinator.com/item?id=10000001#https://evil.example",
+      "https://news.ycombinator.com/item?id=10000001#//evil.example",
+      "https://news.ycombinator.com/item?id=10000001#note-one",
+      "https://news.ycombinator.com/newest",
+      "https://news.ycombinator.com/ITEM?id=10000001",
+      "https://news.ycombinator.com/item/10000001",
+      "https://news.ycombinator.com/?id=10000001",
+      "https://news.ycombinator.com/user?id=pg",
+      "https://news.ycombinator.com/vote?id=10000001&how=up",
+      "https://news.ycombinator.com/reply?id=10000001",
+      "https://news.ycombinator.com/context?id=10000001",
+      "https://news.ycombinator.com/from?site=example.com",
+      "https://news.ycombinator.com/submit",
+      "https://news.ycombinator.com/login?goto=https://evil.example",
+      "https://hn.algolia.com/?query=item&id=10000001",
+      "https://www.producthunt.com/posts/example",
+      "https://apps.apple.com/app/example",
+      "https://aeosome.com/example",
+      "https://fastn.ai/example",
+      "https://playcouchclash.com/example",
+      "https://rjcorwin.github.io/blog/synthetic-public-note",
+      "https://example.github.io/blog/synthetic-public-note",
+      "https://openai.com/index/synthetic-public-note?id=10000001",
+      "https://careersatdoordash.com/blog/synthetic-public-note?id=1",
+      "https://geohot.github.io/blog/synthetic-public-note?id=1",
+      "https://geohot.github.io/blog/synthetic-public-note.html?id=1",
     ];
     for (const raw of refused) {
       expect(canonicalPublicEvidenceUrl(raw), raw).toBeNull();

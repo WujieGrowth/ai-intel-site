@@ -364,10 +364,11 @@ describe("detail brief", () => {
     expect(preprint.inferences.join("\n")).not.toContain("LipiMix");
 
     const note = buildDetailBrief(published("claude-platform-notes-001b0c96563ccb2e"));
+    expect(note.title).toBe("analytics-api-new-projects-experience");
     expect(note.inferences[0]).toBe(
-      "这条发布说明的标题只标出日期，没有写出具体变更。不能据此判断哪个接口发生了变化。",
+      "这条记录的可见标题是原文里的小节锚点，不是整月说明的总题。说明正文没有入库，因此不能据此判断具体变更。",
     );
-    expect(note.inferences[1]).toContain("analytics-api-new-projects-experience");
+    expect(note.inferences.join("\n")).not.toContain(note.title);
     expect(note.inferences.join("\n")).not.toContain("Claude Platform release notes");
     expect(note.inferences.at(-1)).toContain("优先级保持 P2");
 

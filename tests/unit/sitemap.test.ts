@@ -3,7 +3,7 @@ import type { PublicItem, SourcePublishedAt } from "../../src/contract/types";
 import { canonicalFromPathname, publicPageUrl } from "../../src/lib/public-url";
 import { getPublishedItems } from "../../src/data/public";
 import { PAGES_BASE_PATH, PAGES_SITE_ORIGIN, resolveFeedTarget } from "../../src/pages/rss.xml";
-import { aboutPagePresent, renderSitemap } from "../../src/pages/sitemap.xml";
+import { aboutPagePresent, backIssuesPagePresent, renderSitemap } from "../../src/pages/sitemap.xml";
 
 describe("sitemap", () => {
   it("lists home, archive, and item pages on the public base", () => {
@@ -53,6 +53,30 @@ describe("sitemap", () => {
       includeAbout: true,
     });
     expect(xml).toContain("<loc>https://wujiegrowth.github.io/ai-intel-site/about/</loc>");
+    expect(xml).not.toContain("/back-issues/");
+  });
+
+  it("adds the back-issue index as a URL only, same rules as about", () => {
+    const xml = renderSitemap({
+      siteOrigin: PAGES_SITE_ORIGIN,
+      basePath: PAGES_BASE_PATH,
+      items: [sample({ title: "不应出现在站点地图里的标题" })],
+      includeAbout: true,
+      includeBackIssues: true,
+    });
+    const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1] ?? "");
+    expect(locs).toEqual([
+      "https://wujiegrowth.github.io/ai-intel-site/",
+      "https://wujiegrowth.github.io/ai-intel-site/archive/",
+      "https://wujiegrowth.github.io/ai-intel-site/about/",
+      "https://wujiegrowth.github.io/ai-intel-site/back-issues/",
+      "https://wujiegrowth.github.io/ai-intel-site/items/arxiv-cs-sample/",
+    ]);
+    expect(xml).not.toContain("<priority>");
+    expect(xml).not.toContain("<changefreq>");
+    expect(xml).not.toContain("<lastmod>");
+    expect(xml).not.toContain("不应出现在站点地图里的标题");
+    expect(backIssuesPagePresent()).toBe(true);
   });
 
   it("escapes a hostile item id inside the public base", () => {

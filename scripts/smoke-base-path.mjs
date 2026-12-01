@@ -22,9 +22,11 @@ if (build.status !== 0) {
 const indexPath = path.join(outDir, "index.html");
 const archivePath = path.join(outDir, "archive", "index.html");
 const aboutPath = path.join(outDir, "about", "index.html");
+const backIssuesPath = path.join(outDir, "back-issues", "index.html");
 const index = await readFile(indexPath, "utf8");
 const archive = await readFile(archivePath, "utf8");
 const about = await readFile(aboutPath, "utf8").catch(() => "");
+const backIssues = await readFile(backIssuesPath, "utf8").catch(() => "");
 const errors = [];
 
 function expectIncludes(text, snippet, label) {
@@ -78,10 +80,31 @@ expectIncludes(about, 'href="/ai-intel-site/about/"', "about footer link");
 expectAbsent(about, 'href="/about/"', "unprefixed about href");
 expectAbsent(about, 'href="/archive/"', "unprefixed about archive href");
 expectAbsent(about, 'aria-current="page"', "about current nav item");
+if (!backIssues) errors.push("missing back-issues/index.html");
+expectIncludes(index, 'href="/ai-intel-site/back-issues/"', "footer back-issues link");
+expectIncludes(archive, 'href="/ai-intel-site/back-issues/"', "archive back-issues link");
+expectIncludes(backIssues, "<title>过刊", "back-issues title");
+expectIncludes(backIssues, "已退出本窗的公开来源", "back-issues intro");
+expectIncludes(
+  backIssues,
+  "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents",
+  "nvidia official link",
+);
+expectIncludes(backIssues, "μ-Bench", "rolled-off display title");
+expectIncludes(backIssues, 'rel="canonical" href="https://wujiegrowth.github.io/ai-intel-site/back-issues/"', "back-issues canonical");
+expectAbsent(backIssues, "$μ$", "raw tex title");
+expectAbsent(backIssues, "MUBENCH_RECORD", "test fixture name");
+expectAbsent(backIssues, "演示数据", "back-issues demo banner");
+expectAbsent(backIssues, "论文全文版权仍归作者或出版方", "back-issues analysis");
+expectAbsent(backIssues, "nist-it-https-www-nist-gov-node-1923236", "future quarantine id");
+expectAbsent(backIssues, "og:see_also", "back-issues single official meta");
+expectAbsent(directoryNav(backIssues), "aria-current", "back-issues masthead current");
+if (live[0] && backIssues.includes(`data-id="${live[0].id}"`)) errors.push("back-issues lists a live window id");
 for (const [label, html] of [
   ["index", index],
   ["archive", archive],
   ["about", about],
+  ["back-issues", backIssues],
 ]) {
   const nav = directoryNav(html);
   if (!nav) errors.push(`${label} missing directory nav`);
@@ -89,7 +112,9 @@ for (const [label, html] of [
   expectIncludes(nav, ">归档<", `${label} nav archive`);
   expectIncludes(nav, ">RSS<", `${label} nav rss`);
   expectAbsent(nav, "本刊说明", `${label} nav colophon`);
+  expectAbsent(nav, "过刊", `${label} nav back issues`);
   expectAbsent(nav, "/about/", `${label} nav about href`);
+  expectAbsent(nav, "/back-issues/", `${label} nav back-issues href`);
   const links = nav.match(/<a\b/g) ?? [];
   if (links.length !== 3) errors.push(`${label} directory nav has ${links.length} links`);
 }
@@ -151,11 +176,17 @@ const aboutCandidates = [
   "src/pages/about/index.md",
 ];
 const includeAbout = aboutCandidates.some((file) => existsSync(file));
+const backIssueCandidates = [
+  "src/pages/back-issues.astro",
+  "src/pages/back-issues/index.astro",
+];
+const includeBackIssues = backIssueCandidates.some((file) => existsSync(file));
 const visible = live.filter((item) => item.publication?.confirmed === true);
 const expectedLocs = new Set([
   "https://wujiegrowth.github.io/ai-intel-site/",
   "https://wujiegrowth.github.io/ai-intel-site/archive/",
   ...(includeAbout ? ["https://wujiegrowth.github.io/ai-intel-site/about/"] : []),
+  ...(includeBackIssues ? ["https://wujiegrowth.github.io/ai-intel-site/back-issues/"] : []),
   ...visible.map((item) => `https://wujiegrowth.github.io/ai-intel-site/items/${item.id}/`),
 ]);
 if (!includeAbout && sitemap.includes("/about/")) errors.push("sitemap lists an about page that is not on this branch");
@@ -164,8 +195,8 @@ for (const loc of locs) {
   if (!loc.includes("/ai-intel-site/")) errors.push(`sitemap url missing public base: ${loc}`);
   if (!expectedLocs.has(loc)) errors.push(`unexpected sitemap url ${loc}`);
 }
-if (sitemap.includes("<priority>") || sitemap.includes("<changefreq>")) {
-  errors.push("sitemap invents priority or change frequency");
+if (sitemap.includes("<priority>") || sitemap.includes("<changefreq>") || sitemap.includes("<lastmod>")) {
+  errors.push("sitemap invents priority, change frequency, or last modified");
 }
 expectAbsent(sitemap, "demo-p0-batch-api", "sitemap demo id");
 expectAbsent(sitemap, "demo-retracted-revenue-claim", "sitemap retracted id");

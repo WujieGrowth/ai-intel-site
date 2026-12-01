@@ -1,12 +1,14 @@
 ---
+import { BACK_ISSUE_PAGE } from "../../data/history-ledger";
 import { withBase } from "../../lib/paths";
 
 const aboutHref = withBase("about/");
+const backIssuesHref = withBase(BACK_ISSUE_PAGE);
 ---
 
 <footer class="site-footer">
   <p>定时采集只保存标题、时间和官方链接，不转载正文。来源包括 arXiv、NIST、OpenAI、Google DeepMind、Hugging Face（官方与「社区」分开标明）、Claude 平台发布说明、Mistral、GitHub 变更日志（github.blog，只留 AI、Copilot 或 models）、Claude Code（code.claude.com）、HF 每日论文和 NVIDIA 技术博客（developer.nvidia.com，最多 10 条）。PyTorch GitHub Atom 不采集。生财AI情报未接入，不在 Actions 里抓取，也没有供稿地址，会员内容不会入库。</p>
-  <p class="colophon-link"><a href={aboutHref}>本刊说明</a></p>
+  <p class="colophon-link"><a href={backIssuesHref}>过刊</a><a href={aboutHref}>本刊说明</a></p>
 </footer>
 
 <style>
@@ -26,6 +28,9 @@ const aboutHref = withBase("about/");
   }
 
   .site-footer .colophon-link {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 1.25rem;
     margin-top: 0.35rem;
   }
 

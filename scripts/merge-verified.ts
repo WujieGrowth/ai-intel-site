@@ -5,6 +5,7 @@ import { acceptVerified, isReviewedArtifactPath, retainAcceptedWindow } from "..
 import { parsePublicItem } from "../src/contract/schema";
 import { isUpdatedAt } from "../src/contract/dates";
 import type { PublicItem } from "../src/contract/types";
+import { parseHistoryLedger, retainHistoryEntries, serializeHistoryLedger } from "../src/data/history-ledger";
 
 const root = path.resolve(fileURLToPath(new URL("..", import.meta.url)));
 
@@ -68,15 +69,18 @@ export function acceptPublished(rootDir: string, argv: readonly string[]): Accep
     if (!result.ok) return fail(1, "published-items-invalid");
     parsedPrevious.push(result.value);
   }
-  const history = JSON.parse(readFileSync(historyPath, "utf8")) as { ids?: unknown };
-  const existingHistory = Array.isArray(history.ids)
-    ? history.ids.filter((id): id is string => typeof id === "string")
-    : [];
-  const windowed = retainAcceptedWindow(parsedPrevious, accepted, existingHistory);
+  let ledger;
+  try {
+    ledger = parseHistoryLedger(JSON.parse(readFileSync(historyPath, "utf8")));
+  } catch {
+    return fail(1, "history-ledger-invalid");
+  }
+  const windowed = retainAcceptedWindow(parsedPrevious, accepted, ledger.ids);
+  const entries = retainHistoryEntries(windowed.historyIds, ledger.entries, [...parsedPrevious, ...accepted]);
   const site = JSON.parse(readFileSync(sitePath, "utf8")) as { updatedAt: string };
   site.updatedAt = args.at;
   writeFileSync(itemsPath, `${JSON.stringify(windowed.published, null, 2)}\n`);
-  writeFileSync(historyPath, `${JSON.stringify({ ids: windowed.historyIds }, null, 2)}\n`);
+  writeFileSync(historyPath, serializeHistoryLedger(windowed.historyIds, entries));
   writeFileSync(sitePath, `${JSON.stringify(site, null, 2)}\n`);
   return okRun({
     ok: true,

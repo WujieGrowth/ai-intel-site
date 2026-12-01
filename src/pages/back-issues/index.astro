@@ -1,0 +1,325 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { displaySourceLine } from "../../components/feed/source-display";
+import { itemTitleForDisplay } from "../../lib/release-note-title";
+import { withBase } from "../../lib/paths";
+import { getPublishedItems } from "../../data/public";
+import historyJson from "../../data/published/history.json";
+import healthJson from "../../data/published/health.json";
+import {
+  BACK_ISSUE_PAGE_SIZE,
+  backIssueHref,
+  parseHistoryLedger,
+  quarantineIds,
+  rolledOffEntries,
+} from "../../data/history-ledger";
+import { archiveCountText, displayTitle, groupForArchive, pageCount, pageStatus } from "../archive/_present";
+
+const ledger = parseHistoryLedger(historyJson);
+const liveIds = new Set(getPublishedItems().map((item) => item.id));
+const rolled = rolledOffEntries(ledger.ids, ledger.entries, liveIds, quarantineIds(healthJson));
+const rows = rolled.map((entry) => {
+  const href = backIssueHref(entry, liveIds);
+  const external = href.startsWith("https://");
+  return {
+    ...entry,
+    href: external ? href : withBase(href),
+    external,
+    display: displayTitle(itemTitleForDisplay(entry)),
+    sourceLine: displaySourceLine(entry.sourceName, entry.sourceUrl),
+  };
+});
+const groups = groupForArchive(rows);
+const total = rows.length;
+const pages = pageCount(total, BACK_ISSUE_PAGE_SIZE);
+const countText = archiveCountText({
+  page: 1,
+  filtered: total,
+  windowTotal: total,
+  query: "",
+  pageSize: BACK_ISSUE_PAGE_SIZE,
+});
+const statusText = pageStatus(1, pages, BACK_ISSUE_PAGE_SIZE);
+let position = 0;
+const rendered = groups.map((group) => {
+  const entries = group.entries.map((entry) => {
+    const offpage = position >= BACK_ISSUE_PAGE_SIZE;
+    position += 1;
+    return { ...entry, offpage };
+  });
+  return {
+    ...group,
+    entries,
+    offpage: entries.every((entry) => entry.offpage),
+    visibleCount: entries.filter((entry) => !entry.offpage).length,
+  };
+});
+const pageNumbers = Array.from({ length: pages }, (_, index) => index + 1);
+const description = "已退出本窗的公开来源，按上海日期列出标题和官方链接。会员内容不在此列。";
+---
+
+<BaseLayout title="过刊" description={description} current="back-issues" measure="archive">
+  <div class="back-issues">
+    <h1 class="back-issues-intro">已退出本窗的公开来源，按上海时间的日期分组。只有日期的条目不补时刻。标题链到官方页面。会员内容不在此列。</h1>
+    {total === 0 ? (
+      <p class="back-issues-empty">还没有退出本窗的过刊条目。</p>
+    ) : (
+      <div data-back-issues data-page-size={BACK_ISSUE_PAGE_SIZE}>
+        <p class="back-issues-count" data-count aria-live="polite">{countText}</p>
+        <div class="back-issues-list">
+          {rendered.map((group) => (
+            <section class="back-issues-day" data-day={group.dayKey} hidden={group.offpage}>
+              <div class="back-issues-day-head">
+                <h2>{group.label}</h2>
+                <p class="back-issues-day-count" data-day-count>{group.visibleCount} 条</p>
+              </div>
+              {group.entries.map((entry) => (
+                <article class="back-issues-row" data-row data-id={entry.item.id} hidden={entry.offpage}>
+                  <p class="back-issues-source">{entry.item.sourceLine}</p>
+                  <h3 class="back-issues-title">
+                    <a href={entry.item.href} rel={entry.item.external ? "noopener noreferrer" : undefined}>{entry.item.display}</a>
+                  </h3>
+                  <p class="back-issues-time">
+                    {entry.stamp.timeLabel ? (
+                      <time datetime={entry.item.sourcePublishedAt.raw ?? undefined}>{entry.stamp.timeLabel}</time>
+                    ) : (
+                      <span class="visually-hidden">{entry.stamp.timeNote}</span>
+                    )}
+                  </p>
+                </article>
+              ))}
+            </section>
+          ))}
+        </div>
+        <nav class="back-issues-pager" data-pager aria-label="分页">
+          <p class="back-issues-page-status" data-page-status>{statusText}</p>
+          <div class="back-issues-pages" data-page-links>
+            {pageNumbers.map((number) => (
+              <a href={number === 1 ? "?" : `?page=${number}`} data-page={number} aria-current={number === 1 ? "page" : undefined}>{number}</a>
+            ))}
+            {pages > 1 && <a href="?page=2" data-page="2">下一页</a>}
+          </div>
+        </nav>
+      </div>
+    )}
+  </div>
+</BaseLayout>
+
+<script>
+  import { bindBackIssuePager } from "./_pager";
+
+  bindBackIssuePager();
+</script>
+
+<style>
+  .back-issues {
+    min-width: 0;
+    color: var(--ink);
+    font-family: var(--sans);
+    letter-spacing: normal;
+  }
+
+  .back-issues-intro {
+    margin: 0;
+    max-width: none;
+    color: var(--ink-soft);
+    font-family: var(--sans);
+    font-size: 0.8125rem;
+    font-weight: 400;
+    letter-spacing: normal;
+    line-height: 1.6;
+  }
+
+  .back-issues p,
+  .back-issues h2,
+  .back-issues h3 {
+    margin: 0;
+  }
+
+  .back-issues-count {
+    margin-top: 0.85rem;
+    color: var(--ink-faint, var(--ink-soft));
+    font-size: 0.75rem;
+  }
+
+  .back-issues-day + .back-issues-day {
+    margin-top: 2rem;
+  }
+
+  .back-issues-day-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--ink);
+  }
+
+  .back-issues-day-head h2 {
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: normal;
+    line-height: 1.3;
+  }
+
+  .back-issues-day-count {
+    color: var(--ink-faint, var(--ink-soft));
+    font-family: var(--sans);
+    font-size: 0.75rem;
+    font-weight: 400;
+  }
+
+  .back-issues-row {
+    display: grid;
+    grid-template-columns: 9.75rem minmax(0, 1fr) 3rem;
+    column-gap: 1.25rem;
+    align-items: baseline;
+    padding: 1.35rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .back-issues-source {
+    color: var(--ink);
+    font-size: 0.875rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .back-issues-title {
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: normal;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+
+  .back-issues-title a {
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .back-issues-title a:hover {
+    color: var(--link-hover, var(--ink));
+  }
+
+  .back-issues-time {
+    color: var(--ink-faint, var(--ink-soft));
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  .back-issues :global([hidden]) {
+    display: none !important;
+  }
+
+  .back-issues-pager {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 1.5rem;
+    flex-wrap: wrap;
+    margin-top: 1.25rem;
+  }
+
+  .back-issues-page-status {
+    color: var(--ink-soft);
+    font-size: 0.8125rem;
+  }
+
+  .back-issues-pages {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.05rem;
+  }
+
+  .back-issues-pages :global(a) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: var(--hit);
+    min-height: var(--hit);
+    padding: 0 0.35rem;
+    color: var(--ink);
+    font-size: 0.875rem;
+    text-decoration: none;
+  }
+
+  .back-issues-pages :global(a[aria-current="page"]) {
+    color: var(--accent, var(--ink));
+    text-decoration: underline;
+    text-decoration-color: var(--accent, var(--ink));
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.28em;
+  }
+
+  .back-issues-pages :global(a:hover) {
+    color: var(--link-hover, var(--ink));
+  }
+
+  .back-issues-empty {
+    margin-top: 1.5rem;
+    color: var(--ink-soft);
+    font-size: 0.9375rem;
+  }
+
+  .back-issues :global(a) {
+    transition: color 160ms ease;
+  }
+
+  .back-issues :global(a:focus-visible) {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  @media (max-width: 720px) {
+    .back-issues-row {
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-areas:
+        "source time"
+        "title title";
+      row-gap: 0.4rem;
+    }
+
+    .back-issues-source {
+      grid-area: source;
+      white-space: normal;
+    }
+
+    .back-issues-time {
+      grid-area: time;
+    }
+
+    .back-issues-title {
+      grid-area: title;
+    }
+
+    .back-issues-pager {
+      align-items: flex-start;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .back-issues :global(a) {
+      transition: none;
+    }
+  }
+</style>

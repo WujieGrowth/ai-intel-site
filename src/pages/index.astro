@@ -3,28 +3,29 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import ItemList from "../components/feed/ItemList.astro";
 import { orderedTopics } from "./archive/_present";
 import { homeSourceChips } from "../home/source-strip";
-import { getLatestItems, getPublishedItems, getSiteMeta } from "../data/public";
+import { getPublishedItems, getSiteMeta } from "../data/public";
 import { withBase } from "../lib/paths";
 
 const site = getSiteMeta();
-const items = getLatestItems();
-const topics = orderedTopics(getPublishedItems().flatMap((item) => item.topics));
+const items = getPublishedItems();
+const topics = orderedTopics(items.flatMap((item) => item.topics));
 const sourceChips = homeSourceChips();
-const positioning = "定时采集公开标题与链接，不转载正文。会员内容不在列表中。";
+const positioning = "当前发布窗口，按来源日期排列。定时采集公开标题与链接，不转载正文。会员内容不在列表中。";
+const digestHeading = items.length > 0 ? `本窗 ${items.length} 条` : "本窗简报";
 ---
 
-<BaseLayout title={site.name} description={site.description} current="latest">
+<BaseLayout title={site.name} description={site.description} current="latest" measure="archive">
   <div class="home">
-    <h1 class="home-title">最新</h1>
+    <h1 class="home-title">本窗简报</h1>
+    <h2 class="digest-heading">{digestHeading}</h2>
     <p class="positioning">{positioning}</p>
     <ItemList
       items={items}
       topics={topics}
-      restingCount={items.length > 0 ? `最近 ${items.length} 条` : undefined}
-      catalogEmptyText="最新列表还没有已发布条目。"
+      catalogEmptyText="本窗还没有已发布条目。"
     />
     <p class="archive-jump">
-      <a data-window-search href={withBase("archive/")}>查看本窗全部归档<span aria-hidden="true"> →</span></a>
+      <a data-window-search href={withBase("archive/")}>按页查看归档<span aria-hidden="true"> →</span></a>
     </p>
     <section class="source-strip" data-source-status aria-labelledby="sources-title">
       <h2 id="sources-title">来源状态</h2>
@@ -72,8 +73,18 @@ const positioning = "定时采集公开标题与链接，不转载正文。会�
 <style>
   .home {
     position: relative;
-    max-width: var(--max);
     min-width: 0;
+  }
+
+  .digest-heading {
+    margin: 0 0 0.35rem;
+    max-width: none;
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: normal;
+    line-height: 1.35;
   }
 
   .home-title {

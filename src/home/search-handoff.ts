@@ -1,8 +1,8 @@
 /**
  * Home search leaves for the archive.
- * The cover renders only the latest cards, so filtering those cards reports
- * an empty result for items that are still in the published window.
- * The archive searches that window and keeps `q` in the URL.
+ * The home digest already lists the current window. Typing still opens the
+ * paginated archive with the same `q`, topic, and priority, instead of
+ * turning the digest into a second search result.
  */
 
 /** Idle time after the last keystroke before a home query opens the archive. */
@@ -50,11 +50,11 @@ export function archiveSearchHref(
 }
 
 /**
- * Send a home query to the archive instead of hiding cover cards.
+ * Send a home query to the archive instead of filtering the digest.
  * Enter leaves immediately. Typing leaves after a short pause so a word
  * is not cut off on the first character. A shared `/?q=` link is replaced
- * so Back does not return to a cover that cannot answer it.
- * Back from a typed search restores the cover and does not bounce forward.
+ * so Back does not return to a digest that was not asked to answer it.
+ * Back from a typed search restores the digest and does not bounce forward.
  */
 export function bindHomeSearchHandoff(
   root: ParentNode = document,

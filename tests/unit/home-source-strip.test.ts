@@ -14,6 +14,10 @@ describe("homepage source strip", () => {
       "Hugging Face 定时采集",
       "Claude 平台 定时采集",
       "Mistral 定时采集",
+      "GitHub 定时采集",
+      "Claude Code 定时采集",
+      "HF 每日论文 定时采集",
+      "NVIDIA 定时采集",
       "生财AI情报 未接入",
       "PyTorch Atom 不采集",
     ]);

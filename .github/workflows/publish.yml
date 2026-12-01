@@ -1,4 +1,12 @@
 name: Publish
+# Full collect, build, and deploy of the scheduled sources.
+# The 00:00 UTC cron (08:00 Asia/Shanghai) and workflow_dispatch always collect.
+# A push to main also collects, except a commit that only changes
+# src/data/published/** (this job pushes those files) or inbound/verified/**
+# (accept-public.yml imports, builds, and deploys that push without a full collect).
+# A push that also changes any other file still collects. If the path filter
+# does not skip the run, the step below asks scripts/publish-scope.mjs; an
+# unreadable diff collects, so a code push is not dropped.
 on:
   schedule:
     # 00:00 UTC, 08:00 Asia/Shanghai.
@@ -6,15 +14,18 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    # A commit that only touches collected data must not start another run.
+    # Published-data commits must not start another collect.
+    # Reviewed inbound files are imported by accept-public.yml, not recrawled here.
     paths-ignore:
       - src/data/published/**
+      - inbound/verified/**
 permissions:
   contents: write
   pages: write
   id-token: write
 # Shared with the other Pages workflows. Leave an in-progress run alone
 # so a newer run cannot cancel the upload or the deploy.
+# An inbound-only push does not start this workflow, so it does not queue a full collect.
 concurrency:
   group: pages
   cancel-in-progress: false
@@ -23,6 +34,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       pages_artifact: ${{ steps.pages-artifact.outputs.name }}
+      collect: ${{ steps.scope.outputs.collect }}
     env:
       ASTRO_TELEMETRY_DISABLED: "1"
     steps:
@@ -33,10 +45,50 @@ jobs:
         with:
           node-version-file: .nvmrc
           cache: npm
+      - name: Decide whether this push needs a full collect
+        id: scope
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.event.after }}
+        run: |
+          set -euo pipefail
+          # Cron and workflow_dispatch always collect. Path filters do not apply to them.
+          if [ "$EVENT_NAME" != "push" ]; then
+            echo "collect=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          is_sha() {
+            case "$1" in
+              *[!0-9a-f]*|"") return 1 ;;
+            esac
+            [ "${#1}" -eq 40 ]
+          }
+          if ! is_sha "$BEFORE" || ! is_sha "$AFTER" || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+            echo "collect=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if ! git fetch --no-tags --depth=1 origin "$BEFORE" || ! git fetch --no-tags --depth=1 origin "$AFTER"; then
+            echo "collect=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          files="$(git diff --name-only "$BEFORE" "$AFTER")"
+          if ! decision="$(printf '%s\n' "$files" | node scripts/publish-scope.mjs)"; then
+            echo "collect=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          case "$decision" in
+            true|false) ;;
+            *) decision=true ;;
+          esac
+          echo "collect=$decision" >> "$GITHUB_OUTPUT"
       - run: npm ci
+        if: steps.scope.outputs.collect == 'true'
       # Collect updates src/data/published in place. A thrown collect stops the job, so the previous files stay.
       - run: npm run collect
+        if: steps.scope.outputs.collect == 'true'
       - name: Commit published data when it changed
+        if: steps.scope.outputs.collect == 'true'
         run: |
           git add -- src/data/published
           if git diff --cached --quiet -- src/data/published; then
@@ -48,9 +100,11 @@ jobs:
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+        if: steps.scope.outputs.collect == 'true'
         with:
           enablement: true
       - run: npm run build
+        if: steps.scope.outputs.collect == 'true'
         env:
           PUBLIC_BASE_PATH: /ai-intel-site/
           PUBLIC_SITE_URL: https://wujiegrowth.github.io
@@ -59,13 +113,16 @@ jobs:
       # Re-running this job uses a new attempt number and a new name.
       - id: pages-artifact
         name: Name this attempt's Pages artifact
+        if: steps.scope.outputs.collect == 'true'
         run: echo "name=github-pages-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        if: steps.scope.outputs.collect == 'true'
         with:
           name: ${{ steps.pages-artifact.outputs.name }}
           path: dist
   deploy:
     needs: publish
+    if: needs.publish.outputs.collect == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

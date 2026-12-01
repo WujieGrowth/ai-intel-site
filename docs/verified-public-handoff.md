@@ -2,7 +2,7 @@
 
 这个文件只描述数据。私人连接器留在仓库外的主机上，按工作日白天的节奏整理候选。GitHub Actions 不调用它，也不保存会员正文、会员摘要或 `candidateId`。
 
-本仓库接受的是已经单独核实过的公开原文。校验通过后，只把一个 JSON 文件提交到 `main` 的 `inbound/verified/`。现有的 `accept-public` 工作流会导入并部署。
+本仓库接受的是已经单独核实过的公开原文。校验通过后，只把一个 JSON 文件提交到 `main` 的 `inbound/verified/`。`accept-public` 会导入、构建并部署，不运行全量 `npm run collect`。每天 00:00 UTC 的 Publish 仍完整采集定时来源。导入时，规范网址已经在 `items.json` 里的条目会跳过，不改那一行已写字段，也不改其它来源行的 `updatedAt`。新的 origin 行补进现有窗口。
 
 ## 路径
 
@@ -70,7 +70,7 @@
 
 ## 和已有记录比较
 
-如果规范后的 `evidenceUrl` 已经出现在 `src/data/published/items.json` 或任一 `inbound/verified/*.json` 的 `sourceUrl` / `evidenceUrl` 里，就不要再提交这一条。全部都已存在时，不要做空提交。
+如果规范后的 `evidenceUrl` 已经出现在 `src/data/published/items.json` 或任一 `inbound/verified/*.json` 的 `sourceUrl` / `evidenceUrl` 里，就不要再提交这一条。全部都已存在时，不要做空提交。工作流若再次读到同一规范网址，会跳过该条，而不是再插一行。
 
 ## 命令
 

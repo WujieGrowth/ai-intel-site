@@ -19,7 +19,15 @@ describe("verified public evidence urls", () => {
       "code.claude.com",
       "mistral.ai",
       "www.anthropic.com",
+      "careersatdoordash.com",
+      "geohot.github.io",
     ]);
+    expect(PUBLIC_EVIDENCE_HOSTS).not.toContain("news.ycombinator.com");
+    expect(PUBLIC_EVIDENCE_HOSTS).not.toContain("github.io");
+    expect(PUBLIC_EVIDENCE_HOSTS).not.toContain("rjcorwin.github.io");
+    expect(PUBLIC_EVIDENCE_HOSTS.every((host) => !host.includes("*") && !host.startsWith("."))).toBe(true);
+    const hosts: readonly string[] = PUBLIC_EVIDENCE_HOSTS;
+    expect(hosts.filter((host) => host === "github.io" || host.endsWith(".github.io"))).toEqual(["geohot.github.io"]);
     expect(new Set(PUBLIC_EVIDENCE_HOSTS).size).toBe(PUBLIC_EVIDENCE_HOSTS.length);
     expect(enabledSources().map((source) => source.id)).toEqual([
       "arxiv-cs",
@@ -38,6 +46,9 @@ describe("verified public evidence urls", () => {
     expect(claudeCode.map((source) => source.id)).toEqual(["claude-code-changelog"]);
     expect(claudeCode[0]?.allowedHosts).toEqual(["code.claude.com"]);
     expect(enabledSources().every((source) => !source.allowedHosts.includes("www.anthropic.com"))).toBe(true);
+    expect(enabledSources().every((source) => !source.allowedHosts.includes("careersatdoordash.com"))).toBe(true);
+    expect(enabledSources().every((source) => !source.allowedHosts.includes("geohot.github.io"))).toBe(true);
+    expect(enabledSources().every((source) => !source.allowedHosts.includes("news.ycombinator.com"))).toBe(true);
     expect(enabledSources().some((source) => source.id.includes("pytorch") || source.feedUrl?.includes("scys"))).toBe(
       false,
     );
@@ -77,6 +88,22 @@ describe("verified public evidence urls", () => {
       ],
       ["https://openai.com./index/synthetic-public-note", "https://openai.com/index/synthetic-public-note"],
       ["https://openai.com:443/index/synthetic-public-note", "https://openai.com/index/synthetic-public-note"],
+      [
+        "https://careersatdoordash.com/blog/synthetic-public-note/",
+        "https://careersatdoordash.com/blog/synthetic-public-note",
+      ],
+      [
+        "https://CareersAtDoorDash.com/blog/synthetic-public-note?utm_source=a",
+        "https://careersatdoordash.com/blog/synthetic-public-note",
+      ],
+      [
+        "https://geohot.github.io/blog/synthetic-public-note",
+        "https://geohot.github.io/blog/synthetic-public-note",
+      ],
+      [
+        "https://geohot.github.io/blog/jekyll/update/2026/12/01/synthetic-public-note.html",
+        "https://geohot.github.io/blog/jekyll/update/2026/12/01/synthetic-public-note.html",
+      ],
     ] as const;
     for (const [raw, canonical] of accepted) {
       expect(canonicalPublicEvidenceUrl(raw), raw).toBe(canonical);
@@ -138,6 +165,22 @@ describe("verified public evidence urls", () => {
       "https://openai.com/index/%2e%2e/research/synthetic-public-note",
       "https://openai.com/index/../research/synthetic-public-note",
       "https://example.org/post/1",
+      "https://news.ycombinator.com/item?id=10000001",
+      "https://news.ycombinator.com/item",
+      "https://rjcorwin.github.io/blog/synthetic-public-note",
+      "https://example.github.io/blog/jekyll/update/2026/12/01/synthetic-public-note.html",
+      "https://github.io/blog/synthetic-public-note",
+      "https://www.geohot.github.io/blog/synthetic-public-note",
+      "https://geohot.github.io/blog",
+      "https://geohot.github.io/blog/feed.xml",
+      "https://geohot.github.io/blog/assets/main.css",
+      "https://geohot.github.io/about/synthetic-public-note",
+      "https://www.careersatdoordash.com/blog/synthetic-public-note",
+      "https://careersatdoordash.com/blog",
+      "https://careersatdoordash.com/jobs/synthetic-public-note",
+      "https://careersatdoordash.com/blog/synthetic-public-note.html",
+      "https://careersatdoordash.com/blog/synthetic-public-note?id=1",
+      "https://example.org/blog/synthetic-public-note",
     ];
     for (const raw of refused) {
       expect(canonicalPublicEvidenceUrl(raw), raw).toBeNull();

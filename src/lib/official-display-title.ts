@@ -4,6 +4,8 @@ import overlayJson from "../data/display-titles.json";
  * Hand-written Chinese display titles, keyed by the stable public id.
  * Edit this map to add or change a title. Collection does not call a
  * translation API. The source `title` stays the original string.
+ * Keys stay after an id leaves the published window: 过刊 still resolves
+ * them by id. Do not drop a key only because it is absent from items.json.
  */
 const HAN = /[\u4e00-\u9fff]/;
 const PUBLIC_ID = /^[a-z][a-z0-9-]{2,78}$/;

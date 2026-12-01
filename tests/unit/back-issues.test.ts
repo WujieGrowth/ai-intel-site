@@ -15,6 +15,8 @@ import {
   rolledOffEntries,
 } from "../../src/data/history-ledger";
 import { getPublishedItems } from "../../src/data/public";
+import { containsHan, displayTitleOverlay, isOfficialNewsItem } from "../../src/lib/official-display-title";
+import { itemTitleForDisplay, releaseNoteSectionTitle } from "../../src/lib/release-note-title";
 import { archiveStamp, displayTitle, groupForArchive } from "../../src/pages/archive/_present";
 
 const root = path.resolve(fileURLToPath(new URL("../..", import.meta.url)));
@@ -163,6 +165,46 @@ describe("过刊 page", () => {
     expect(nav).not.toContain("过刊");
     expect(nav).not.toContain("back-issues");
     expect(header).not.toContain("过刊");
+  });
+
+  it("shows written Chinese titles for official rows and leaves other rows on the source title", () => {
+    expect(page).toContain("itemTitleForDisplay");
+    const ledger = parseHistoryLedger(JSON.parse(readFileSync(path.join(root, "src/data/published/history.json"), "utf8")));
+    const health = JSON.parse(readFileSync(path.join(root, "src/data/published/health.json"), "utf8"));
+    const liveIds = new Set(getPublishedItems().map((item) => item.id));
+    const withheld = quarantineIds(health);
+    const rolled = rolledOffEntries(ledger.ids, ledger.entries, liveIds, withheld);
+    const items = JSON.parse(readFileSync(path.join(root, "src/data/published/items.json"), "utf8")) as Array<{ id: string }>;
+    expect(rolled.some((entry) => isOfficialNewsItem(entry))).toBe(true);
+    expect(rolled.some((entry) => !isOfficialNewsItem(entry))).toBe(true);
+    for (const entry of rolled) {
+      const shown = displayTitle(itemTitleForDisplay(entry));
+      if (isOfficialNewsItem(entry)) {
+        expect(shown, entry.id).toBe(displayTitleOverlay[entry.id]);
+        expect(containsHan(shown), entry.id).toBe(true);
+        expect(shown, entry.id).not.toBe(entry.title);
+        expect(shown, entry.id).not.toBe(releaseNoteSectionTitle(entry));
+        expect(shown, entry.id).not.toMatch(/^[a-z0-9]+(?:-[a-z0-9]+)+$/);
+        expect(containsHan(entry.title), entry.id).toBe(false);
+      } else {
+        expect(displayTitleOverlay[entry.id], entry.id).toBeUndefined();
+        expect(itemTitleForDisplay(entry), entry.id).toBe(entry.title);
+      }
+      expect(items.some((item) => item.id === entry.id), entry.id).toBe(false);
+    }
+    for (const id of withheld) {
+      expect(rolled.some((entry) => entry.id === id)).toBe(false);
+      const entry = ledger.entries.find((row) => row.id === id);
+      expect(entry).toBeTruthy();
+      if (!entry) continue;
+      expect(isOfficialNewsItem(entry)).toBe(true);
+      expect(itemTitleForDisplay(entry)).toBe(displayTitleOverlay[id]);
+      expect(containsHan(displayTitleOverlay[id] ?? "")).toBe(true);
+      expect(items.some((item) => item.id === id)).toBe(false);
+    }
+    const allow = rolled.find((entry) => entry.id === "claude-platform-notes-5e9f0dc8ea10d633");
+    expect(allow?.title).toBe("Claude Platform release notes — November 5, 2026");
+    expect(displayTitle(itemTitleForDisplay(allow ?? { title: "", sourceUrl: "" }))).toBe("IP 允许列表");
   });
 
   it("shows the recorded title without the test-fixture analysis", () => {

@@ -40,8 +40,14 @@ describe("feed fact sentence", () => {
   });
 
   it("writes an author line from metadata and does not restate the title", () => {
-    const item = published("arxiv-cs-2611-41887v1");
-    expect(feedFactSentence(item)).toBe("公开记录中的作者为 Dravyansh Sharma。");
+    const item = getPublishedItems().find(
+      (entry) =>
+        (entry.id.startsWith("arxiv-cs-") || entry.id.startsWith("huggingface-daily-papers-")) &&
+        entry.facts.some((fact) => /^作者[:：]/.test(fact) && !fact.includes("来源未提供")),
+    );
+    if (!item) throw new Error("missing preprint");
+    const authors = item.facts.find((fact) => /^作者[:：]/.test(fact))?.replace(/^作者[:：]\s*/, "");
+    expect(feedFactSentence(item)).toBe(`公开记录中的作者为 ${authors}。`);
     expect(feedFactSentence(item)).not.toContain(item.title);
     expect(feedFactSentence(item)).not.toMatch(/收入|买方|付款|美元/);
     expect(feedFactSentence(item)).not.toMatch(/\d{4}年|\d{2}:\d{2}/);

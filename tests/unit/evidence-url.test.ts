@@ -6,7 +6,7 @@ import { enabledSources } from "../../src/data/sources/registry";
 const ACCEPTED_AT = "2026-11-22T11:20:00Z";
 
 describe("verified public evidence urls", () => {
-  it("keeps an exact host list and does not schedule new collectors", () => {
+  it("keeps an exact host list and schedules only the registered collectors", () => {
     expect(PUBLIC_EVIDENCE_HOSTS).toEqual([
       "x.com",
       "blog.google",
@@ -29,9 +29,18 @@ describe("verified public evidence urls", () => {
       "huggingface-blog",
       "claude-platform-notes",
       "mistral-news",
+      "github-changelog",
+      "claude-code-changelog",
+      "huggingface-daily-papers",
+      "nvidia-tech-blog",
     ]);
-    expect(enabledSources().every((source) => !source.allowedHosts.includes("code.claude.com"))).toBe(true);
+    const claudeCode = enabledSources().filter((source) => source.allowedHosts.includes("code.claude.com"));
+    expect(claudeCode.map((source) => source.id)).toEqual(["claude-code-changelog"]);
+    expect(claudeCode[0]?.allowedHosts).toEqual(["code.claude.com"]);
     expect(enabledSources().every((source) => !source.allowedHosts.includes("www.anthropic.com"))).toBe(true);
+    expect(enabledSources().some((source) => source.id.includes("pytorch") || source.feedUrl?.includes("scys"))).toBe(
+      false,
+    );
   });
 
   it("accepts official pages and canonicalizes tracking, slashes, and section ids", () => {

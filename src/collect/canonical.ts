@@ -34,3 +34,17 @@ export function canonicalEvidenceUrl(raw: string): string | null {
   if (url.port === "443") url.port = "";
   return url.toString();
 }
+
+const ARXIV_ABS = /^https:\/\/arxiv\.org\/abs\/(\d{4}\.\d{4,5})(?:v\d+)?$/i;
+const HF_PAPER = /^https:\/\/huggingface\.co\/papers\/(\d{4}\.\d{4,5})$/i;
+
+/** Canonical URL. The same arXiv id also matches a version suffix and the Hugging Face papers path. */
+export function evidenceDedupKey(raw: string): string | null {
+  const canonical = canonicalEvidenceUrl(raw);
+  if (!canonical) return null;
+  const arxiv = canonical.match(ARXIV_ABS);
+  if (arxiv?.[1]) return `arxiv:${arxiv[1]}`;
+  const daily = canonical.match(HF_PAPER);
+  if (daily?.[1]) return `arxiv:${daily[1]}`;
+  return canonical;
+}

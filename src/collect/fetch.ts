@@ -1,8 +1,11 @@
 import { isAllowedFetchUrl } from "../contract/ssrf";
 
-const MAX_BYTES = 800_000;
+/** Stop reading once a feed exceeds this. A large Atom document is truncated to complete entries. */
+export const MAX_FEED_BYTES = 800_000;
 const MAX_REDIRECTS = 3;
 const TIMEOUT_MS = 12_000;
+
+export type FeedBodyKind = "xml" | "json";
 
 export interface FeedFetch {
   status: number;
@@ -14,12 +17,46 @@ export interface FeedFetch {
 export interface FeedRequest {
   etag?: string | null;
   lastModified?: string | null;
+  bodyKind?: FeedBodyKind;
 }
 
 /** XML is recognized from the body. A text/plain MIME type is not a reason to reject it. */
 export function looksLikeFeed(body: string): boolean {
   const start = body.trimStart().slice(0, 300).toLowerCase();
   return start.startsWith("<?xml") || start.startsWith("<rss") || start.startsWith("<feed") || start.startsWith("<rdf");
+}
+
+export function looksLikeJson(body: string): boolean {
+  const start = body.trimStart()[0];
+  return start === "{" || start === "[";
+}
+
+/** Next hop must stay on the allowlist. Off-list and insecure redirects are rejected. */
+export function resolveAllowedRedirect(currentUrl: string, location: string, allowedHosts: readonly string[]): string {
+  let next: URL;
+  try {
+    next = new URL(location, currentUrl);
+  } catch {
+    throw new Error("redirect-rejected");
+  }
+  const href = next.toString();
+  if (!isAllowedFetchUrl(href, allowedHosts)) throw new Error(`blocked-redirect:${href}`);
+  return href;
+}
+
+export function acceptFeedBody(body: string, byteLength: number, kind: FeedBodyKind): string {
+  if (byteLength > MAX_FEED_BYTES) {
+    if (kind === "json") throw new Error("response-too-large");
+    const truncated = truncateToLastEntry(body);
+    if (!truncated) throw new Error("response-too-large");
+    return truncated;
+  }
+  if (kind === "json") {
+    if (!looksLikeJson(body)) throw new Error("not-json");
+    return body;
+  }
+  if (!looksLikeFeed(body)) throw new Error("not-a-feed");
+  return body;
 }
 
 export async function fetchAllowlisted(
@@ -44,12 +81,11 @@ export async function fetchAllowlisted(
     });
     if (response.status >= 300 && response.status < 400) {
       if ((request.etag || request.lastModified) && attempt === 0) {
-        return fetchAllowlisted(url, allowedHosts, {}, attempt + 1);
+        return fetchAllowlisted(url, allowedHosts, { bodyKind: request.bodyKind }, attempt + 1);
       }
       const location = response.headers.get("location");
       if (!location || attempt >= MAX_REDIRECTS) throw new Error("redirect-rejected");
-      const next = new URL(location, url).toString();
-      if (!isAllowedFetchUrl(next, allowedHosts)) throw new Error(`blocked-redirect:${next}`);
+      const next = resolveAllowedRedirect(url, location, allowedHosts);
       return fetchAllowlisted(next, allowedHosts, request, attempt + 1);
     }
     if (response.status === 304) {
@@ -62,9 +98,9 @@ export async function fetchAllowlisted(
     }
     if (!response.ok) throw new Error(`http-${response.status}`);
     const length = Number(response.headers.get("content-length") ?? "0");
-    if (length > MAX_BYTES * 4) throw new Error("response-too-large");
-    const body = await readCapped(response, MAX_BYTES);
-    if (!looksLikeFeed(body)) throw new Error("not-a-feed");
+    if (length > MAX_FEED_BYTES * 4) throw new Error("response-too-large");
+    const received = await readAtMost(response, MAX_FEED_BYTES);
+    const body = acceptFeedBody(received.text, received.bytes, request.bodyKind ?? "xml");
     return {
       status: response.status,
       body,
@@ -76,29 +112,23 @@ export async function fetchAllowlisted(
   }
 }
 
-/** Keep the newest complete items when a feed is larger than the read cap. */
-async function readCapped(response: Response, maxBytes: number): Promise<string> {
+/** Read until the cap. The caller decides whether a truncated buffer can be kept. */
+async function readAtMost(response: Response, maxBytes: number): Promise<{ text: string; bytes: number }> {
   const reader = response.body?.getReader();
-  if (!reader) return "";
+  if (!reader) return { text: "", bytes: 0 };
   const chunks: Uint8Array[] = [];
   let received = 0;
-  let overflow = false;
   while (true) {
     const step = await reader.read();
     if (step.done) break;
     received += step.value.byteLength;
     chunks.push(step.value);
     if (received > maxBytes) {
-      overflow = true;
       await reader.cancel();
       break;
     }
   }
-  const body = new TextDecoder().decode(concat(chunks));
-  if (!overflow) return body;
-  const truncated = truncateToLastEntry(body);
-  if (!truncated) throw new Error("response-too-large");
-  return truncated;
+  return { text: new TextDecoder().decode(concat(chunks)), bytes: received };
 }
 
 export function truncateToLastEntry(body: string): string | null {

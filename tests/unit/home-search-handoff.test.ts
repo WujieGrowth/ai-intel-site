@@ -1,7 +1,7 @@
 // @vitest-environment happy-dom
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { getLatestItems, getPublishedItems } from "../../src/data/public";
+import { getPublishedItems } from "../../src/data/public";
 import {
   archiveSearchHref,
   bindHomeSearchHandoff,
@@ -25,16 +25,12 @@ describe("archiveSearchHref", () => {
     expect(params.get("page")).toBeNull();
   });
 
-  it("forwards a published title that is outside the cover", () => {
-    const latest = getLatestItems();
-    const published = getPublishedItems();
-    const outside = published.find((item) => !latest.some((cover) => cover.id === item.id));
-    expect(published.length).toBeGreaterThan(latest.length);
-    expect(outside).toBeTruthy();
-    const href = archiveSearchHref("/archive/", outside?.title ?? "");
+  it("forwards a published title into the archive query", () => {
+    const sample = getPublishedItems().find((item) => item.title.trim().length > 0);
+    expect(sample).toBeTruthy();
+    const href = archiveSearchHref("/archive/", sample?.title ?? "");
     const params = new URLSearchParams(href?.slice(href.indexOf("?")) ?? "");
-    expect(params.get("q")).toBe(outside?.title ?? "");
-    expect(latest.some((item) => item.title === outside?.title)).toBe(false);
+    expect(params.get("q")).toBe(sample?.title ?? "");
   });
 });
 
@@ -191,17 +187,24 @@ describe("bindHomeSearchHandoff", () => {
 });
 
 describe("home search wiring", () => {
-  it("keeps the cover on the latest cards and the empty-state title", () => {
+  it("keeps search on the archive and the digest on the published window", () => {
     const list = readFileSync("src/components/feed/ItemList.astro", "utf8");
     const home = readFileSync("src/pages/index.astro", "utf8");
     expect(list).toContain("bindHomeSearchHandoff");
+    expect(list).toContain("bindDigestDays");
+    expect(list).toContain("groupForArchive");
     expect(list).not.toContain("bindSearch");
     expect(list).toContain("没有找到相符的条目");
     expect(list).toContain('method="get"');
     expect(list).toContain('name="q"');
-    expect(home).toContain("const items = getLatestItems()");
+    expect(home).toContain("const items = getPublishedItems()");
+    expect(home).not.toContain("getLatestItems");
+    expect(home).not.toContain("最近");
+    expect(home).toContain("本窗简报");
+    expect(home).toContain("本窗 ${items.length} 条");
     expect(home).toContain("data-window-search");
-    expect(home).toContain("查看本窗全部归档");
+    expect(home).toContain("按页查看归档");
+    expect(home).not.toContain("查看本窗全部归档");
   });
 });
 
@@ -218,7 +221,7 @@ function stage(search: string): void {
       <button type="button" data-priority="all" aria-pressed="true"><span>全部</span></button>
       <button type="button" data-priority="P1" aria-pressed="false"><span>P1</span></button>
       <button type="button" data-reset><span>重置</span></button>
-      <p data-count data-resting-count="最近 1 条">最近 1 条</p>
+      <p data-count data-resting-count="本窗 1 条">本窗 1 条</p>
       <div data-empty hidden>
         <h2>没有找到相符的条目</h2>
         <p data-empty-body></p>
@@ -228,7 +231,7 @@ function stage(search: string): void {
         <li data-card data-priority="P2" data-topics="新闻" data-title="封面条目">封面条目</li>
       </ul>
     </div>
-    <a data-window-search href="/archive/">查看本窗全部归档</a>
+    <a data-window-search href="/archive/">按页查看归档</a>
   `;
 }
 

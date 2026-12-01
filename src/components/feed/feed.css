@@ -1,0 +1,397 @@
+[data-filter-root] {
+  max-width: 100%;
+  min-width: 0;
+}
+
+[data-filter-root] .filters {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 0.1rem;
+  width: 100%;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  border: 0;
+  max-width: 100%;
+  min-width: 0;
+}
+
+[data-filter-root] .filter-bar {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: 1rem 1.75rem;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+
+[data-filter-root] .filters .search-field {
+  position: relative;
+  display: block;
+  flex: 1 1 auto;
+  width: auto;
+  min-width: 0;
+  max-width: none;
+  margin: 0;
+}
+
+[data-filter-root] .filters .search-field input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  min-height: var(--hit);
+  margin: 0;
+  padding: 0.35rem 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  background-color: transparent;
+  box-shadow: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.9375rem;
+  letter-spacing: normal;
+  appearance: none;
+}
+
+[data-filter-root] .search-field input::placeholder {
+  color: var(--ink-faint, var(--ink-soft));
+  opacity: 1;
+}
+
+[data-filter-root] .filter-tools {
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.1rem 0.15rem;
+  width: auto;
+  min-width: 0;
+  max-width: 100%;
+}
+
+[data-filter-root] .priority-row,
+[data-filter-root] .topic-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.05rem 0.2rem;
+  width: auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+  max-width: 100%;
+}
+
+[data-filter-root] .topic-row {
+  width: 100%;
+}
+
+[data-filter-root] .filters button {
+  min-height: var(--hit);
+  max-width: 100%;
+  margin: 0;
+  padding: 0 0.35rem;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 1.3;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+[data-filter-root] .filters button span {
+  border-bottom: 1px solid transparent;
+  padding-bottom: 0.12rem;
+}
+
+[data-filter-root] .filters button[aria-pressed="true"] {
+  background: transparent;
+  background-color: transparent;
+  color: var(--accent, var(--ink));
+  font-weight: 400;
+}
+
+[data-filter-root] .filters button[aria-pressed="true"] span {
+  border-bottom-color: var(--accent, currentColor);
+}
+
+[data-filter-root] .filters button:hover {
+  color: var(--link-hover, var(--ink));
+}
+
+[data-filter-root] .filters button[aria-pressed="true"]:hover {
+  color: var(--accent, var(--ink));
+}
+
+[data-filter-root] .count {
+  margin: 0.85rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+  letter-spacing: normal;
+}
+
+[data-filter-root] .catalog-empty {
+  margin: 1rem 0;
+  padding: 0;
+  color: var(--ink-soft);
+}
+
+[data-filter-root] .empty-state {
+  max-width: 36rem;
+  padding: 2.25rem 0 1rem;
+}
+
+[data-filter-root] .empty-title {
+  margin: 0 0 0.75rem;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: 1.35;
+}
+
+[data-filter-root] .empty-body {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+
+[data-filter-root] .empty-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.35rem;
+}
+
+[data-filter-root] .empty-primary,
+[data-filter-root] .empty-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--hit);
+  padding: 0 1.15rem;
+  border-radius: 0;
+  box-shadow: none;
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+[data-filter-root] .empty-primary {
+  border: 1px solid var(--accent, var(--ink));
+  background-color: var(--accent, var(--ink));
+  color: var(--on-accent, var(--bg));
+}
+
+[data-filter-root] .empty-secondary {
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+}
+
+[data-filter-root] .empty-primary:hover {
+  border-color: var(--link-hover, var(--ink));
+  background: var(--link-hover, var(--ink));
+  color: var(--on-accent, var(--bg));
+}
+
+[data-filter-root] .empty-secondary:hover {
+  border-color: var(--link-hover, var(--ink));
+  color: var(--link-hover, var(--ink));
+}
+
+[data-filter-root] .feed {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+[data-filter-root] .feed:empty,
+[data-filter-root] .feed:not(:has(li:not([hidden]))) {
+  display: none;
+}
+
+[data-filter-root] .feed li {
+  margin: 0;
+  padding: 1.35rem 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+[data-filter-root] .item-kicker {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+[data-filter-root] .item-source {
+  margin: 0;
+  color: var(--ink);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: normal;
+  overflow-wrap: anywhere;
+}
+
+[data-filter-root] .item-when {
+  display: flex;
+  align-items: baseline;
+  gap: 0.85rem;
+  margin: 0 0 0 auto;
+  color: var(--ink-faint, var(--ink-soft));
+  font-size: 0.75rem;
+  letter-spacing: normal;
+  white-space: nowrap;
+}
+
+[data-filter-root] .item-title {
+  margin: 0.4rem 0 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.32rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+[data-filter-root] .item-title a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+[data-filter-root] .item-title a:hover {
+  color: var(--link-hover, var(--ink));
+}
+
+[data-filter-root] .item-topics {
+  margin: 0.4rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+  letter-spacing: normal;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+[data-filter-root] .item-priority[data-level="P0"],
+[data-filter-root] .item-priority[data-level="P1"] {
+  color: var(--accent, var(--ink));
+  font-weight: 700;
+}
+
+[data-filter-root] .item-priority[data-level="P2"] {
+  color: var(--ink-faint, var(--ink-soft));
+  font-weight: 400;
+}
+
+[data-filter-root] mark.query-hit {
+  background-color: var(--accent, var(--ink));
+  color: var(--on-accent, var(--bg));
+  font: inherit;
+  padding: 0 0.08em;
+}
+
+[data-filter-root] .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+[data-filter-root] :focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+[data-filter-root] .filters button,
+[data-filter-root] .item-title a,
+[data-filter-root] .empty-primary,
+[data-filter-root] .empty-secondary {
+  transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
+}
+
+@media (max-width: 720px) {
+  [data-filter-root] .filter-bar {
+    flex-direction: column;
+    align-items: stretch;
+    flex-wrap: nowrap;
+    gap: 0;
+  }
+
+  [data-filter-root] .filters .search-field,
+  [data-filter-root] .filter-tools,
+  [data-filter-root] .topic-row {
+    flex: 1 1 auto;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  [data-filter-root] .filter-tools {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  [data-filter-root] .priority-row {
+    flex: 0 1 auto;
+    width: auto;
+    max-width: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  [data-filter-root] .filters [data-reset] {
+    flex: 0 0 auto;
+    width: auto;
+    max-width: 100%;
+  }
+
+  [data-filter-root] .item-title {
+    font-size: 1.32rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-filter-root] .filters button,
+  [data-filter-root] .item-title a,
+  [data-filter-root] .empty-primary,
+  [data-filter-root] .empty-secondary {
+    transition: none;
+  }
+}

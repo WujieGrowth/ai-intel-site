@@ -1,0 +1,94 @@
+{
+  "kind": "verified-public-origins",
+  "schemaVersion": 1,
+  "items": [
+    {
+      "evidenceUrl": "https://x.com/gregisenberg/status/2126701240675443159",
+      "title": "Greg Isenberg 公开列出 47 个去订阅的 AI 产品构想",
+      "facts": [
+        "2026年11月28日，X 用户 @gregisenberg 发帖称，常见做法是把已有人喜欢的产品去掉订阅制，并用 AI 代理来做。",
+        "该帖列出了 47 个一次性付费或按次付费的产品构想，并分别对照了现有订阅产品。",
+        "作者还写道，这类现有公司已花多年验证需求，但去掉月费是否可行仍取决于具体品类。"
+      ],
+      "sourceLabel": "X · @gregisenberg",
+      "discoveredVia": "scys-private-bridge",
+      "verified": true,
+      "endorsement": false,
+      "sourcePublishedAt": {
+        "raw": "2026-11-28T15:34:22.000Z",
+        "year": 2026,
+        "month": 11,
+        "day": 28,
+        "time": "15:34",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "evidenceUrl": "https://x.com/marclou/status/2126331968292102498",
+      "title": "Marc Lou 宣布黑客松现金奖池增至 15 万美元",
+      "facts": [
+        "2026年11月27日，X 用户 @marclou 发帖称，其主办的黑客松现金奖池由 10 万美元增至 15 万美元，并称 @higgsfield_ai 为黑色星期五追加了 5 万美元。",
+        "该帖列出的现金奖金为第 1 名 45,000 美元、第 2 名 30,000 美元、第 3 名 15,000 美元，第 10 名仍有 7,500 美元，目标仍是做出最赚钱的生意。",
+        "作者称当时可免费参加，且还剩 19 天。截止日期与报名规则应以主办方页面为准，本条证据仅限该则帖文。"
+      ],
+      "sourceLabel": "X · @marclou",
+      "discoveredVia": "scys-private-bridge",
+      "verified": true,
+      "endorsement": false,
+      "sourcePublishedAt": {
+        "raw": "2026-11-27T15:07:01.000Z",
+        "year": 2026,
+        "month": 11,
+        "day": 27,
+        "time": "15:07",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "evidenceUrl": "https://x.com/gregisenberg/status/2126004403052445733",
+      "title": "有帖文称用 Claude 和低成本芯片读取吉普车发动机电脑",
+      "facts": [
+        "2026年11月26日，X 用户 @gregisenberg 发帖称，有人通过约 3 美元的芯片让 Claude 读取一辆 1994 年 Jeep 的发动机电脑。",
+        "帖文还称该方案找出了车辆反复无法通过尾气检测的原因，当事人表示后来已通过，全部零件约 15 美元，并说项目在 GitHub 上免费公开。",
+        "本条只依据帖文文字核实；帖内附有视频，本轮未观看，帖文也未给出可核对的 GitHub 地址。"
+      ],
+      "sourceLabel": "X · @gregisenberg",
+      "discoveredVia": "scys-private-bridge",
+      "verified": true,
+      "endorsement": false,
+      "sourcePublishedAt": {
+        "raw": "2026-11-26T17:25:23.000Z",
+        "year": 2026,
+        "month": 11,
+        "day": 26,
+        "time": "17:25",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "evidenceUrl": "https://x.com/marclou/status/2125919752631796083",
+      "title": "Marc Lou 对比其通讯工具与网站分析产品的增长差异",
+      "facts": [
+        "2026年11月26日，X 用户 @marclou 发帖，自称其通讯产品 MailCheap 为每月经常性收入 3,500 美元，网站分析产品 DataFast 为 28,000 美元。",
+        "作者称，通讯产品对用户是业务刚需，MailCheap 为保障送达率会拒绝约一半发信人，转化更高；网站分析则被视为“锦上添花”，转化更低。",
+        "作者还称，DataFast 用了 10 个月才达到 MailCheap 用 1.5 个月达到的阶段。上述收入与周期数字均来自作者自述，未经独立账目核实。"
+      ],
+      "sourceLabel": "X · @marclou",
+      "discoveredVia": "scys-private-bridge",
+      "verified": true,
+      "endorsement": false,
+      "sourcePublishedAt": {
+        "raw": "2026-11-26T11:49:01.000Z",
+        "year": 2026,
+        "month": 11,
+        "day": 26,
+        "time": "11:49",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    }
+  ]
+}

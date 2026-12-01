@@ -33,6 +33,17 @@ function expectAbsent(text, snippet, label) {
   if (text.includes(snippet)) errors.push(`${label} unexpectedly contains ${snippet}`);
 }
 
+function linkedItemIds(text) {
+  const ids = [];
+  const seen = new Set();
+  for (const match of text.matchAll(/\/ai-intel-site\/items\/([^/]+)\//g)) {
+    if (seen.has(match[1])) continue;
+    seen.add(match[1]);
+    ids.push(match[1]);
+  }
+  return ids;
+}
+
 const published = JSON.parse(readFileSync("src/data/published/items.json", "utf8"));
 const live = published.filter((item) => item.demo === false && item.status === "published");
 if (live.length === 0) errors.push("published dataset is empty");
@@ -40,20 +51,25 @@ expectIncludes(index, "/ai-intel-site/", "index");
 expectIncludes(index, "/ai-intel-site/archive/", "index archive link");
 expectIncludes(index, "/ai-intel-site/favicon.svg", "favicon");
 expectIncludes(index, "生财AI情报未接入", "bridge disclosure");
-expectIncludes(index, "定时公开采集", "native collector status");
+expectIncludes(index, "查看本窗全部归档", "archive jump");
+expectIncludes(index, "data-source-status", "source strip");
+expectIncludes(index, "定时采集", "collector status");
+expectIncludes(index, "PyTorch Atom", "idle source");
+expectAbsent(index, "定时公开采集", "old collector status");
+expectAbsent(index, "最新列表只展示 4 条", "homepage limit note");
 expectIncludes(index, "application/rss+xml", "rss autodiscovery");
 expectIncludes(index, "/ai-intel-site/rss.xml", "rss href");
 expectAbsent(index, "演示数据", "demo banner");
 expectAbsent(index, "合成示例", "synthetic claim");
 expectAbsent(index, "示例来源均指向 example.com", "fake source footer");
-if (live[0]) expectIncludes(index, live[0].title.slice(0, 12), "latest title");
 expectAbsent(index, "demo-retracted-revenue-claim", "index retracted id");
 expectAbsent(index, "demo-p0-batch-api", "demo id");
 expectAbsent(index, "已撤下的示例", "index retracted title");
 expectAbsent(index, 'href="/archive/"', "unprefixed archive href");
 expectAbsent(index, 'src="/_astro/', "unprefixed asset");
 expectAbsent(index, 'href="/_astro/', "unprefixed stylesheet");
-expectIncludes(archive, "没有同时符合当前主题与优先级的示例。", "filter zero copy");
+expectIncludes(archive, "没有找到相符的条目", "filter zero copy");
+expectAbsent(archive, "没有同时符合当前主题与优先级的示例", "retired filter copy");
 expectAbsent(archive, "demo-retracted-revenue-claim", "archive retracted id");
 
 const rssPath = path.join(outDir, "rss.xml");
@@ -64,6 +80,14 @@ expectIncludes(rss, "https://wujiegrowth.github.io/ai-intel-site/", "rss absolut
 expectAbsent(rss, "demo-p0-batch-api", "rss demo id");
 expectAbsent(rss, "demo-retracted-revenue-claim", "rss retracted id");
 if (live[0]) expectIncludes(rss, `/ai-intel-site/items/${live[0].id}/`, "rss item link");
+const coverIds = linkedItemIds(index);
+const feedIds = linkedItemIds(rss);
+if (live.length >= 4 && coverIds.length !== 4) errors.push(`homepage cover has ${coverIds.length} items`);
+if (coverIds.length === 0 || feedIds.slice(0, coverIds.length).join("\n") !== coverIds.join("\n")) {
+  errors.push("homepage cover does not match the leading RSS items");
+}
+const cover = live.find((item) => item.id === coverIds[0]);
+if (cover) expectIncludes(index, cover.title.slice(0, 12), "latest title");
 
 const detailDir = path.join(outDir, "items");
 let details = [];

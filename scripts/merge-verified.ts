@@ -1,129 +1,129 @@
-import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { readdirSync, readFileSync, realpathSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
-import { acceptVerified, isReviewedArtifactPath, mergeAccepted } from "../src/bridge/verified";
-import { retainHistoryIds } from "../src/collect/run";
-import { PUBLIC_FEED_CAP } from "../src/contract/limits";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { acceptVerified, isReviewedArtifactPath, retainAcceptedWindow } from "../src/bridge/verified";
 import { parsePublicItem } from "../src/contract/schema";
 import { isUpdatedAt } from "../src/contract/dates";
 import type { PublicItem } from "../src/contract/types";
 
 const root = path.resolve(fileURLToPath(new URL("..", import.meta.url)));
-const args = readArgs(process.argv.slice(2));
-if (!args.ok) {
-  process.stderr.write(`${args.error}\n`);
-  process.exit(2);
-}
-if (!isUpdatedAt(args.at)) {
-  process.stderr.write("bad-updatedAt\n");
-  process.exit(1);
+
+export interface AcceptRun {
+  code: number;
+  stdout: string;
+  stderr: string;
 }
 
-const rels = args.allInbound ? listInbound() : [repoRelative(args.input)];
-if (rels.some((rel) => !rel || !isReviewedArtifactPath(rel))) {
-  process.stderr.write("refused-path\n");
-  process.exit(1);
-}
+/** Validate a reviewed artifact and, with --write-published, fold it into the live window. */
+export function acceptPublished(rootDir: string, argv: readonly string[]): AcceptRun {
+  const args = readArgs(argv);
+  if (!args.ok) return fail(2, args.error);
+  if (!isUpdatedAt(args.at)) return fail(1, "bad-updatedAt");
 
-const accepted: PublicItem[] = [];
-for (const rel of rels) {
-  if (!rel) continue;
-  let text = "";
-  try {
-    text = readFileSync(path.join(root, rel), "utf8");
-  } catch {
-    process.stderr.write("missing-file\n");
-    process.exit(1);
-  }
-  if (text.length > 64_000) {
-    process.stderr.write("file-too-large\n");
-    process.exit(1);
-  }
-  const decided = acceptVerified(text, args.at);
-  if (!decided.ok) {
-    process.stderr.write(`${decided.errors.join("\n")}\n`);
-    process.exit(1);
-  }
-  if (decided.value.refusals.length > 0) {
-    const reasons = [...new Set(decided.value.refusals.flatMap((row) => row.reasons))];
-    process.stderr.write(`${reasons.join("\n")}\n`);
-    process.exit(1);
-  }
-  accepted.push(...decided.value.items);
-}
+  const listed = args.allInbound ? listInbound(rootDir) : { ok: true as const, rels: [repoRelative(rootDir, args.input)] };
+  if (!listed.ok) return fail(1, listed.error);
+  const rels = listed.rels;
+  if (rels.some((rel) => !rel || !isReviewedArtifactPath(rel))) return fail(1, "refused-path");
 
-if (!args.writePublished) {
-  process.stdout.write(`${JSON.stringify({
+  const accepted: PublicItem[] = [];
+  for (const rel of rels) {
+    if (!rel) continue;
+    let text = "";
+    try {
+      text = readFileSync(path.join(rootDir, rel), "utf8");
+    } catch {
+      return fail(1, "missing-file");
+    }
+    if (text.length > 64_000) return fail(1, "file-too-large");
+    const decided = acceptVerified(text, args.at);
+    if (!decided.ok) return fail(1, decided.errors.join("\n"));
+    if (decided.value.refusals.length > 0) {
+      const reasons = [...new Set(decided.value.refusals.flatMap((row) => row.reasons))];
+      return fail(1, reasons.join("\n"));
+    }
+    accepted.push(...decided.value.items);
+  }
+
+  if (!args.writePublished) {
+    return okRun({
+      ok: true,
+      scheduled: false,
+      count: accepted.length,
+      ids: accepted.map((item) => item.id),
+    });
+  }
+
+  if (accepted.length === 0) {
+    return okRun({ ok: true, scheduled: false, unchanged: true, count: 0 });
+  }
+
+  const itemsPath = path.join(rootDir, "src/data/published/items.json");
+  const historyPath = path.join(rootDir, "src/data/published/history.json");
+  const sitePath = path.join(rootDir, "src/data/published/site.json");
+  const previous = JSON.parse(readFileSync(itemsPath, "utf8")) as unknown;
+  if (!Array.isArray(previous)) return fail(1, "published-items-invalid");
+  const parsedPrevious: PublicItem[] = [];
+  for (const entry of previous) {
+    const result = parsePublicItem(entry);
+    if (!result.ok) return fail(1, "published-items-invalid");
+    parsedPrevious.push(result.value);
+  }
+  const history = JSON.parse(readFileSync(historyPath, "utf8")) as { ids?: unknown };
+  const existingHistory = Array.isArray(history.ids)
+    ? history.ids.filter((id): id is string => typeof id === "string")
+    : [];
+  const windowed = retainAcceptedWindow(parsedPrevious, accepted, existingHistory);
+  const site = JSON.parse(readFileSync(sitePath, "utf8")) as { updatedAt: string };
+  site.updatedAt = args.at;
+  writeFileSync(itemsPath, `${JSON.stringify(windowed.published, null, 2)}\n`);
+  writeFileSync(historyPath, `${JSON.stringify({ ids: windowed.historyIds }, null, 2)}\n`);
+  writeFileSync(sitePath, `${JSON.stringify(site, null, 2)}\n`);
+  return okRun({
     ok: true,
     scheduled: false,
     count: accepted.length,
     ids: accepted.map((item) => item.id),
-  })}\n`);
-  process.exit(0);
+  });
 }
 
-if (accepted.length === 0) {
-  process.stdout.write(`${JSON.stringify({ ok: true, scheduled: false, unchanged: true, count: 0 })}\n`);
-  process.exit(0);
-}
-
-const itemsPath = path.join(root, "src/data/published/items.json");
-const historyPath = path.join(root, "src/data/published/history.json");
-const sitePath = path.join(root, "src/data/published/site.json");
-const previous = JSON.parse(readFileSync(itemsPath, "utf8")) as unknown;
-if (!Array.isArray(previous)) {
-  process.stderr.write("published-items-invalid\n");
-  process.exit(1);
-}
-const parsedPrevious: PublicItem[] = [];
-for (const entry of previous) {
-  const result = parsePublicItem(entry);
-  if (!result.ok) {
-    process.stderr.write("published-items-invalid\n");
-    process.exit(1);
-  }
-  parsedPrevious.push(result.value);
-}
-const merged = mergeAccepted(parsedPrevious, accepted);
-if (merged.length > PUBLIC_FEED_CAP) {
-  process.stderr.write("over-cap\n");
-  process.exit(1);
-}
-
-const history = JSON.parse(readFileSync(historyPath, "utf8")) as { ids?: unknown };
-const ids = retainHistoryIds(
-  Array.isArray(history.ids) ? history.ids.filter((id): id is string => typeof id === "string") : [],
-  merged.map((item) => item.id),
-);
-const site = JSON.parse(readFileSync(sitePath, "utf8")) as { updatedAt: string };
-site.updatedAt = args.at;
-writeFileSync(itemsPath, `${JSON.stringify(merged, null, 2)}\n`);
-writeFileSync(historyPath, `${JSON.stringify({ ids }, null, 2)}\n`);
-writeFileSync(sitePath, `${JSON.stringify(site, null, 2)}\n`);
-process.stdout.write(`${JSON.stringify({
-  ok: true,
-  scheduled: false,
-  count: accepted.length,
-  ids: accepted.map((item) => item.id),
-})}\n`);
-
-function listInbound(): string[] {
-  const dir = path.join(root, "inbound/verified");
-  let names: string[] = [];
+function listInbound(rootDir: string): { ok: true; rels: string[] } | { ok: false; error: string } {
+  const dir = path.join(rootDir, "inbound/verified");
   try {
-    names = readdirSync(dir);
+    const names = readdirSync(dir);
+    return {
+      ok: true,
+      rels: names.filter((name) => name.endsWith(".json")).map((name) => `inbound/verified/${name}`).sort(),
+    };
   } catch {
-    process.stderr.write("missing-file\n");
-    process.exit(1);
+    return { ok: false, error: "missing-file" };
   }
-  return names.filter((name) => name.endsWith(".json")).map((name) => `inbound/verified/${name}`).sort();
 }
 
-function repoRelative(input: string): string | null {
-  const abs = path.resolve(root, input);
-  const relative = path.relative(root, abs);
+function repoRelative(rootDir: string, input: string): string | null {
+  const abs = path.resolve(rootDir, input);
+  const relative = path.relative(rootDir, abs);
   if (relative.startsWith("..") || path.isAbsolute(relative)) return null;
   return relative.split(path.sep).join("/");
+}
+
+function fail(code: number, error: string): AcceptRun {
+  return { code, stdout: "", stderr: `${error}\n` };
+}
+
+function okRun(payload: unknown): AcceptRun {
+  return { code: 0, stdout: `${JSON.stringify(payload)}\n`, stderr: "" };
+}
+
+function invokedDirectly(): boolean {
+  const entry = process.argv[1];
+  if (!entry) return false;
+  try {
+    const entryUrl = pathToFileURL(realpathSync(entry)).href;
+    const moduleUrl = pathToFileURL(realpathSync(fileURLToPath(import.meta.url))).href;
+    return entryUrl === moduleUrl;
+  } catch {
+    return false;
+  }
 }
 
 function readArgs(
@@ -156,4 +156,11 @@ function readArgs(
   if (!allInbound && !input) return { ok: false, error: "missing-flag:--input" };
   if (!at) return { ok: false, error: "missing-flag:--at" };
   return { ok: true, input, allInbound, at, writePublished };
+}
+
+if (invokedDirectly()) {
+  const result = acceptPublished(root, process.argv.slice(2));
+  if (result.stdout) process.stdout.write(result.stdout);
+  if (result.stderr) process.stderr.write(result.stderr);
+  process.exit(result.code);
 }

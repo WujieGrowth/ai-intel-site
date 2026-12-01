@@ -1,69 +1,110 @@
 ---
 import type { PublicItem } from "../../contract/types";
-import { formatCoverage, formatPriority } from "../../contract/format";
+import { itemTitleForDisplay } from "../../lib/release-note-title";
 import { withBase } from "../../lib/paths";
-import "../../styles/pages.css";
+import { displaySourceLine, displaySourceTime, displayTitle } from "./source-display";
+import "./feed.css";
 
 interface Props {
   items: PublicItem[];
   catalogEmptyText: string;
+  /** Topic chips. Defaults to the topics on `items`. */
+  topics?: string[];
+  /** Shown above the list when every item is visible and there is no query. */
+  restingCount?: string;
 }
 
-const { items, catalogEmptyText } = Astro.props;
-const topics = [...new Set(items.flatMap((item) => item.topics))];
+const { items, catalogEmptyText, topics, restingCount } = Astro.props;
+const topicList = topics ?? [...new Set(items.flatMap((item) => item.topics))];
 const priorities = ["P0", "P1", "P2"] as const;
+const archiveHref = withBase("archive/");
 ---
 
-<div data-filter-root>
+<div data-filter-root data-archive-path={archiveHref}>
   <div class="filters">
-    <div class="search-field" role="search">
-      <label for="published-search">搜索</label>
-      <input id="published-search" type="search" name="q" data-search autocomplete="off" spellcheck="false" aria-controls="published-items" />
+    <div class="filter-bar">
+      <form class="search-field" role="search" method="get" action={archiveHref}>
+        <label class="visually-hidden" for="published-search">搜索标题、作者或来源</label>
+        <input
+          id="published-search"
+          type="search"
+          name="q"
+          placeholder="搜索标题、作者或来源"
+          data-search
+          autocomplete="off"
+          spellcheck="false"
+          aria-controls="published-items"
+          enterkeyhint="search"
+        />
+      </form>
+      <div class="filter-tools">
+        <div class="priority-row" role="group" aria-label="优先级">
+          <button type="button" data-priority="all" aria-pressed="true"><span>全部</span></button>
+          {priorities.map((priority) => (
+            <button type="button" data-priority={priority} aria-pressed="false"><span>{priority}</span></button>
+          ))}
+        </div>
+        <button type="button" data-reset><span>重置</span></button>
+      </div>
     </div>
-    <fieldset>
-      <legend>主题</legend>
-      <button type="button" data-topic="all" aria-pressed="true">全部</button>
-      {topics.map((topic) => (
-        <button type="button" data-topic={topic} aria-pressed="false">{topic}</button>
+    <div class="topic-row" role="group" aria-label="主题">
+      <button type="button" data-topic="all" aria-pressed="true"><span>全部</span></button>
+      {topicList.map((topic) => (
+        <button type="button" data-topic={topic} aria-pressed="false"><span>{topic}</span></button>
       ))}
-    </fieldset>
-    <fieldset>
-      <legend>优先级</legend>
-      <button type="button" data-priority="all" aria-pressed="true">全部</button>
-      {priorities.map((priority) => (
-        <button type="button" data-priority={priority} aria-pressed="false">{priority}</button>
-      ))}
-    </fieldset>
-    <button type="button" data-reset>重置</button>
+    </div>
   </div>
-  <p class="script-note">不运行脚本时，下面列出当前范围的全部已发布条目。</p>
-  <p class="count" data-count aria-live="polite">显示 {items.length} / {items.length}</p>
-  <p class="filter-zero" data-empty hidden>没有同时符合当前主题与优先级的示例。</p>
+  <p class="count" data-count data-resting-count={restingCount} aria-live="polite" hidden={!restingCount}>{restingCount}</p>
+  <div class="empty-state" data-empty hidden>
+    <h2 class="empty-title">没有找到相符的条目</h2>
+    <p class="empty-body" data-empty-body></p>
+    <div class="empty-actions">
+      <button type="button" class="empty-primary" data-reset>清除搜索</button>
+      <a class="empty-secondary" data-window-search href={archiveHref}>查看归档</a>
+    </div>
+  </div>
   <p class="catalog-empty" data-catalog-empty hidden={items.length > 0}>{catalogEmptyText}</p>
-  <ul class="cards" id="published-items">
-    {items.map((item) => (
-      <li
-        data-card
-        data-priority={item.priority}
-        data-topics={item.topics.join(",")}
-        data-title={item.title}
-        data-source-name={item.sourceName}
-        data-facts={JSON.stringify(item.facts)}
-        data-analysis={item.analysis}
-      >
-        <p class="demo-pill">{item.demo ? "演示" : "公开来源"}</p>
-        <h2><a href={withBase(`items/${item.id}/`)}>{item.title}</a></h2>
-        <p class="priority" data-level={item.priority}>{formatPriority(item.priority)}</p>
-        <p class="meta">来源：{item.sourceName} · 主题：{item.topics.join("、")}</p>
-        <p class="coverage-line">{formatCoverage(item.coverage)}</p>
-      </li>
-    ))}
+  <ul class="feed" id="published-items">
+    {items.map((item) => {
+      const shown = displaySourceTime(item.sourcePublishedAt);
+      const title = displayTitle(itemTitleForDisplay(item));
+      return (
+        <li
+          data-card
+          data-priority={item.priority}
+          data-topics={item.topics.join(",")}
+          data-title={title}
+          data-source-name={item.sourceName}
+          data-facts={JSON.stringify(item.facts)}
+          data-analysis={item.analysis}
+        >
+          <div class="item-kicker">
+            <p class="item-source">{displaySourceLine(item.sourceName, item.sourceUrl)}</p>
+            <p class="item-when">
+              {shown.dateTime ? (
+                <time datetime={shown.dateTime}>{shown.text}</time>
+              ) : (
+                <span class="item-time">{shown.text}</span>
+              )}
+              <span class="item-priority" data-level={item.priority}>{item.priority}</span>
+            </p>
+          </div>
+          <h2 class="item-title"><a data-title-link href={withBase(`items/${item.id}/`)}>{title}</a></h2>
+          {item.topics.length > 0 && <p class="item-topics">{item.topics.join(" · ")}</p>}
+        </li>
+      );
+    })}
   </ul>
 </div>
 
 <script>
   import { bindFilters } from "../../scripts/filter-ui";
-  import { bindSearch } from "../../scripts/search-ui";
+  import { bindHomeSearchHandoff } from "../../home/search-handoff";
+
+  // Cover cards are the latest few entries. Search opens the archive with the
+  // same q, because the archive reads the published window.
   bindFilters();
-  bindSearch();
+  const scope = document.querySelector<HTMLElement>("[data-filter-root]");
+  const archivePath = scope?.dataset.archivePath;
+  if (archivePath) bindHomeSearchHandoff(document, { archivePath });
 </script>

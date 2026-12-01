@@ -355,13 +355,13 @@ describe("detail brief", () => {
   });
 
   it("does not restate a collected title inside 推断", () => {
-    const preprint = buildDetailBrief(published("arxiv-cs-2611-41692v1"));
+    const preprint = buildDetailBrief(published("arxiv-cs-2611-41901v1"));
     expect(preprint.inferences).toEqual([
-      "从已保存的元数据看，只能确认这是一篇预印本，主题落在语言。标题里的方法或结果还没有被这条记录核实。",
+      "从已保存的元数据看，只能确认这是一篇预印本，主题落在人工智能。标题里的方法或结果还没有被这条记录核实。",
       "元数据中未见任务规模、数据许可或官方代码仓，因此还不能判断能否复现，也不能作为采购或选型依据。",
       "在只有一条来源、证据等级为观察记录的情况下，优先级保持 P2。",
     ]);
-    expect(preprint.inferences.join("\n")).not.toContain("LipiMix");
+    expect(preprint.inferences.join("\n")).not.toContain("EnvOpt");
 
     const note = buildDetailBrief(published("claude-platform-notes-001b0c96563ccb2e"));
     expect(note.title).toBe("analytics-api-new-projects-experience");

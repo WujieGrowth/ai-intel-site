@@ -40,11 +40,11 @@ describe("feed fact sentence", () => {
   });
 
   it("writes an author line from metadata and does not restate the title", () => {
-    const item = published("arxiv-cs-2611-41692v1");
+    const item = published("arxiv-cs-2611-41901v1");
     expect(feedFactSentence(item)).toBe(
-      "公开记录中的作者为 Saksham Sapkota、Sagar Giri、Nabin Ranabhat、Aman Shakya。",
+      "公开记录中的作者为 Zisu Huang、Zicong Zhang、Jingwen Xu、Rui Wang、Yifan Yang、Muzhao Tian、Xuemei Gao、Qi Dai。",
     );
-    expect(feedFactSentence(item)).not.toContain("LipiMix");
+    expect(feedFactSentence(item)).not.toContain("EnvOpt");
     expect(feedFactSentence(item)).not.toContain(item.title);
     expect(feedFactSentence(item)).not.toMatch(/收入|买方|付款|美元/);
     expect(feedFactSentence(item)).not.toMatch(/\d{4}年|\d{2}:\d{2}/);
@@ -70,7 +70,7 @@ describe("feed fact sentence", () => {
   });
 
   it("stays quiet when metadata has no written fact, authors, anchor, or URL id", () => {
-    for (const id of ["nist-it-https-www-nist-gov-node-1922036", "openai-news-184d931227f2504d", "huggingface-blog-819f2bb8e324e5e7"]) {
+    for (const id of ["nist-it-https-www-nist-gov-node-1922036", "deepmind-blog-616293296550946f", "huggingface-blog-819f2bb8e324e5e7"]) {
       const item = published(id);
       expect(feedFactSentence(item)).toBeNull();
       expect(rssFactDescription(item)).toBe(MODEST_FEED_FACT);
@@ -175,7 +175,7 @@ describe("feed fact sentence", () => {
     const origin = published("origin-7e05f18a131f6778");
     expect(xml).toContain("Anthropic 官方 X 账号发布了一条公开帖。");
     expect(itemBlock(xml, origin.id)).not.toContain("没有观看视频");
-    const thin = published("openai-news-184d931227f2504d");
+    const thin = published("deepmind-blog-616293296550946f");
     const thinDescription = descriptionOf(xml, thin.id);
     expect(thinDescription).toContain(MODEST_FEED_FACT);
     expect(thinDescription).not.toContain(thin.title);

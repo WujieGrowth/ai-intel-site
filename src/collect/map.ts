@@ -77,7 +77,11 @@ function topicsFor(source: SourceRecord, categories: string[]): string[] {
   if (source.id === "openai-news" || source.id === "mistral-news") topics.add("新闻");
   if (source.id === "deepmind-blog") topics.add("研究");
   if (source.id === "huggingface-blog") topics.add("模型");
-  if (source.id === "claude-platform-notes") topics.add("发布说明");
+  if (source.id === "claude-platform-notes" || source.id === "claude-code-changelog" || source.id === "github-changelog") {
+    topics.add("发布说明");
+  }
+  if (source.id === "huggingface-daily-papers") topics.add("预印本");
+  if (source.id === "nvidia-tech-blog") topics.add("模型");
   for (const category of categories) {
     const mapped = CATEGORY_TOPIC[category];
     if (mapped) topics.add(mapped);
@@ -91,10 +95,11 @@ export function emptyDate(): SourcePublishedAt {
 }
 
 export function dateFromIso(raw: string): SourcePublishedAt {
-  const match = raw.trim().match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})(?::\d{2})?(Z|[+-]\d{2}:\d{2})$/);
-  if (!match) return { ...emptyDate(), raw: sanitizeText(raw, 80) || null };
+  const trimmed = raw.trim();
+  const match = trimmed.match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})(?::\d{2}(?:\.\d+)?)?(Z|[+-]\d{2}:\d{2})$/);
+  if (!match) return { ...emptyDate(), raw: sanitizeText(trimmed, 80) || null };
   return {
-    raw: raw.trim(),
+    raw: trimmed,
     year: Number(match[1]),
     month: Number(match[2]),
     day: Number(match[3]),

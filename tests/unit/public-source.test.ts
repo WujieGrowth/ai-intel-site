@@ -21,6 +21,10 @@ describe("public source gate", () => {
       "huggingface-blog",
       "claude-platform-notes",
       "mistral-news",
+      "github-changelog",
+      "claude-code-changelog",
+      "huggingface-daily-papers",
+      "nvidia-tech-blog",
     ]);
     expect(enabledSources().every((item) => item.channel === "native-public" && item.scheduled === true)).toBe(true);
     const bridge = SOURCE_REGISTRY.find((item) => item.id === "scys-private");

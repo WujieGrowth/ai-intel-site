@@ -2,6 +2,7 @@
 import type { PublicItem } from "../../contract/types";
 import { itemTitleForDisplay } from "../../lib/release-note-title";
 import { withBase } from "../../lib/paths";
+import { feedFactSentence } from "./fact-line";
 import { displaySourceLine, displaySourceTime, displayTitle } from "./source-display";
 import "./feed.css";
 
@@ -68,6 +69,7 @@ const archiveHref = withBase("archive/");
     {items.map((item) => {
       const shown = displaySourceTime(item.sourcePublishedAt);
       const title = displayTitle(itemTitleForDisplay(item));
+      const fact = feedFactSentence(item);
       return (
         <li
           data-card
@@ -90,6 +92,7 @@ const archiveHref = withBase("archive/");
             </p>
           </div>
           <h2 class="item-title"><a data-title-link href={withBase(`items/${item.id}/`)}>{title}</a></h2>
+          {fact && <p class="item-fact">{fact}</p>}
           {item.topics.length > 0 && <p class="item-topics">{item.topics.join(" · ")}</p>}
         </li>
       );

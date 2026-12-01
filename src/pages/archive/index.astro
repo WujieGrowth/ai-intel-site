@@ -2,6 +2,7 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { withBase } from "../../lib/paths";
 import { getPublishedItems } from "../../data/public";
+import { feedFactSentence } from "../../components/feed/fact-line";
 import {
   ARCHIVE_PAGE_SIZE,
   archiveCountText,
@@ -27,7 +28,7 @@ const rendered = groups.map((group) => {
   const entries = group.entries.map((entry) => {
     const offpage = position >= ARCHIVE_PAGE_SIZE;
     position += 1;
-    return { ...entry, offpage, display: displayTitle(entry.item.title) };
+    return { ...entry, offpage, display: displayTitle(entry.item.title), fact: feedFactSentence(entry.item) };
   });
   return {
     ...group,
@@ -118,6 +119,7 @@ const pageNumbers = Array.from({ length: pages }, (_, index) => index + 1);
                     <h3 class="archive-title">
                       <a href={withBase(`items/${entry.item.id}/`)} data-display-title={entry.display}>{entry.display}</a>
                     </h3>
+                    {entry.fact && <p class="archive-fact">{entry.fact}</p>}
                     {entry.item.topics.length > 0 && <p class="archive-topics-line">{entry.item.topics.join(" · ")}</p>}
                   </div>
                   <p class="archive-time">
@@ -351,6 +353,17 @@ const pageNumbers = Array.from({ length: pages }, (_, index) => index + 1);
 
   .archive-title a:hover {
     color: var(--link-hover, var(--ink));
+  }
+
+  .archive-fact {
+    margin: 0.35rem 0 0;
+    color: var(--ink-soft);
+    font-family: var(--sans);
+    font-size: 0.8125rem;
+    font-weight: 400;
+    letter-spacing: normal;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
   }
 
   .archive-topics-line {

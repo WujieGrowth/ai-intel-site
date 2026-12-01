@@ -15,6 +15,47 @@ import { getItemById, getPublishedItems } from "../../src/data/public";
 const POLICY = /会员|生财|收入预测|规则说明/;
 const OLD_INFERENCE = "仅凭这条元数据，不能判断买方、付款、交付或可复现性。";
 
+function mubenchItem(): PublicItem {
+  return {
+    id: "arxiv-cs-2611-34920v1",
+    title: "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+    topics: ["预印本", "语言", "人工智能"],
+    priority: "P2",
+    facts: [
+      "标题：$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+      "作者：Qihao Lin、Guanxu Chen、Shuhang Zheng、Xiaoya Lu、Jingyi Yang、Terumi Chiba、Wenyi Yu、Chao Zhang",
+      "来源页：https://arxiv.org/abs/2611.34920v1",
+    ],
+    inferences: ["仅凭这条元数据，不能判断买方、付款、交付或可复现性。"],
+    analysis:
+      "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    sourceName: "arXiv",
+    sourceUrl: "https://arxiv.org/abs/2611.34920v1",
+    sourcePublishedAt: {
+      raw: "2026-11-25T18:58:42Z",
+      year: 2026,
+      month: 11,
+      day: 25,
+      time: "18:58",
+      timezone: "Z",
+      certainty: "complete",
+    },
+    updatedAt: "2026-11-30T00:39:52Z",
+    coverage: {
+      completeness: "partial",
+      examinedCount: 1,
+      completeCount: 1,
+      warnings: ["只核过这一条来源记录，没有对照其他来源。"],
+    },
+    status: "published",
+    demo: false,
+    publication: {
+      confirmed: true,
+      note: "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。",
+    },
+  };
+}
+
 function published(id: string): PublicItem {
   const item = getItemById(id);
   if (!item) throw new Error(`missing ${id}`);
@@ -126,7 +167,7 @@ describe("Shanghai display", () => {
 });
 
 describe("detail brief", () => {
-  const bench = buildDetailBrief(published("arxiv-cs-2611-34920v1"));
+  const bench = buildDetailBrief(mubenchItem());
 
   it("matches the approved μ-Bench brief", () => {
     expect(bench.title).toBe(
@@ -174,7 +215,7 @@ describe("detail brief", () => {
   });
 
   it("does not fill a missing year or an unknown time", () => {
-    const base = published("arxiv-cs-2611-34920v1");
+    const base = mubenchItem();
     const missing = buildDetailBrief(
       withDate(
         base,
@@ -241,6 +282,12 @@ describe("detail brief", () => {
       expect(brief.facts.every((fact) => !/https?:\/\//.test(fact.value))).toBe(true);
       expect(brief.inferences.length).toBeGreaterThan(0);
       expect(brief.inferences.every((line) => line.length > 12)).toBe(true);
+      if (!item.id.startsWith("origin-")) {
+        const inferenceText = brief.inferences.join("\n");
+        expect(inferenceText).not.toContain(`「${brief.title}」`);
+        expect(inferenceText).not.toContain("从标题看，");
+        expect(inferenceText.includes(brief.title)).toBe(false);
+      }
       expect(brief.host).not.toContain("/");
       expect(brief.coverageNote.startsWith("覆盖：")).toBe(true);
       if (item.id === "arxiv-cs-2611-34920v1") {
@@ -265,6 +312,29 @@ describe("detail brief", () => {
       analysis: "这份征求意见值得在截止日期前读原文。会员内容不在这里讨论。",
     });
     expect(brief.analysis).toEqual(["这份征求意见值得在截止日期前读原文。"]);
+  });
+
+  it("does not restate a collected title inside 推断", () => {
+    const preprint = buildDetailBrief(published("arxiv-cs-2611-41692v1"));
+    expect(preprint.inferences).toEqual([
+      "从已保存的元数据看，只能确认这是一篇预印本，主题落在语言。标题里的方法或结果还没有被这条记录核实。",
+      "元数据中未见任务规模、数据许可或官方代码仓，因此还不能判断能否复现，也不能作为采购或选型依据。",
+      "在只有一条来源、证据等级为观察记录的情况下，优先级保持 P2。",
+    ]);
+    expect(preprint.inferences.join("\n")).not.toContain("LipiMix");
+
+    const note = buildDetailBrief(published("claude-platform-notes-001b0c96563ccb2e"));
+    expect(note.inferences[0]).toBe(
+      "这条发布说明的标题只标出日期，没有写出具体变更。不能据此判断哪个接口发生了变化。",
+    );
+    expect(note.inferences[1]).toContain("analytics-api-new-projects-experience");
+    expect(note.inferences.join("\n")).not.toContain("Claude Platform release notes");
+    expect(note.inferences.at(-1)).toContain("优先级保持 P2");
+
+    const community = buildDetailBrief(published("huggingface-blog-0077e07924e43bf7"));
+    expect(community.inferences[0]).toContain("ibm-research");
+    expect(community.inferences[0]).not.toContain("「");
+    expect(community.inferences.join("\n")).not.toContain("An Indic Voice Agent");
   });
 });
 

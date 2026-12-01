@@ -1,0 +1,35 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const description =
+  "示界记录公开来源：官方元数据与已核实的公开原文，新写的中文短事实，并链回官方页面。不是生财会员动态。";
+---
+
+<BaseLayout title="本刊说明" description={description} current="about">
+  <article class="colophon">
+    <h1>本刊说明</h1>
+    <p>
+      示界是一份面向公众的公开来源期刊。它采用官方公开的元数据，以及另行核实的公开原文；事实是新写的中文短句，并链回官方页面。
+    </p>
+    <p>它不是生财（scys）会员动态的实时列表，也不转载会员内容。</p>
+    <p>没有买方或收入证据时，优先级保持 P2。</p>
+    <p>来源日期保留原文给出的精度。只有日期就不写时刻，缺少年份、时刻或时区也不补。</p>
+  </article>
+</BaseLayout>
+
+<style>
+  .colophon {
+    max-width: 40rem;
+  }
+
+  .colophon p {
+    margin: 0 0 1rem;
+    color: var(--ink);
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+
+  .colophon p:last-child {
+    margin-bottom: 0;
+  }
+</style>

@@ -56,7 +56,7 @@
 - `blog.google`：至少两级路径
 - `openai.com`：`/index/<一篇>` 或 `/research/<一篇>`。客户案例、`/business/learn` 和 `/ads/` 不接受。这和定时采集留下的官方帖是同一类页面
 - `deepmind.google`：`/blog/<一篇>`
-- `huggingface.co`：`/blog/<一篇>`。`/blog/<组织>/<一篇>` 是社区帖，不接受
+- `huggingface.co`：本交接只接受 `/blog/<一篇>`。定时采集把 `/blog/<一篇>` 和 `/blog/huggingface/<一篇>` 标为 Hugging Face；其他 `/blog/<组织>/<一篇>` 标为「Hugging Face 社区」。组织目录（包括 `huggingface`）不作为已核实原文接受
 - `platform.claude.com`：`/docs/en/` 下至少再有一级。定时采集已经使用这个文档主机
 - `code.claude.com`：同样只接受 `/docs/en/` 下至少再有一级。这是 Claude Code 的官方文档。采集任务不抓它，这里只允许已核实的引用
 - `mistral.ai`：`/news/<一篇>`

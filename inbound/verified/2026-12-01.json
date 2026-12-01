@@ -1,0 +1,51 @@
+{
+  "kind": "verified-public-origins",
+  "schemaVersion": 1,
+  "items": [
+    {
+      "evidenceUrl": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "title": "George Hotz 发文称 Astra 6.2 在编程微操上首次超过他",
+      "facts": [
+        "博文标题为 AI is Now Smarter than Me，页面标注日期为 2026年11月30日，未写具体时刻。",
+        "作者称 Astra 6.2 是他首次见到在小段代码编写上超过自己的模型，并称在某课程第一周 10-411 作业中，该模型是唯一通过全部隐藏测试的，代码长度约为 Kimi、Opus 或 GLM 的三分之一。",
+        "作者又称 Gemini Neon 是第一个能在 GPU kernel 编写上超过他的模型，并称曾用 Fable 5.2 调度多个 Opus，开发基于 tinygrad、用于托管 freegpt 聚会的服务器。"
+      ],
+      "sourceLabel": "George Hotz 博客",
+      "discoveredVia": "scys-private-bridge",
+      "verified": true,
+      "endorsement": false,
+      "sourcePublishedAt": {
+        "raw": "Nov 30, 2026",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "time": null,
+        "timezone": null,
+        "certainty": "date-only"
+      }
+    },
+    {
+      "evidenceUrl": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+      "title": "DoorDash 称解耦搜索接地层在查询意图任务上把搜索成本降低逾 98%",
+      "facts": [
+        "DoorDash 工程博客于 2026年10月29日发布文章，介绍名为 Decoupled Search Grounding（DSG）的共享搜索网关；页面未写更精确时刻。",
+        "文中称在 7,988 条一般非食品零售查询和 2,335 条合成长尾查询上，DSG 准确率与原生搜索相当或略高，同时搜索成本降低超过 98%；所列成本只含搜索服务商费用，不含模型推理。",
+        "文中给出零售集数字：原生搜索准确率 93.40%、每千次成本 7.90 美元，DSG 为 93.90%、0.110 美元。",
+        "文中也写到，在偏重时效的 FreshQA 上，原生搜索在全部五个被测模型上优于 DSG，并指出第三方服务商价格变动可能改变这一权衡。"
+      ],
+      "sourceLabel": "DoorDash 工程博客",
+      "discoveredVia": "scys-private-bridge",
+      "verified": true,
+      "endorsement": false,
+      "sourcePublishedAt": {
+        "raw": "October 29, 2026",
+        "year": 2026,
+        "month": 10,
+        "day": 29,
+        "time": null,
+        "timezone": null,
+        "certainty": "date-only"
+      }
+    }
+  ]
+}

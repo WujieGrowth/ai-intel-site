@@ -2,6 +2,7 @@ import { readFileSync, realpathSync, writeFileSync } from "node:fs";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { PUBLIC_FEED_CAP } from "../contract/limits";
 import { parsePublicItem, type PublicItem } from "../contract/index";
+import { parseHistoryLedger, retainHistoryEntries, serializeHistoryLedger, type HistoryIndexEntry } from "../data/history-ledger";
 import { enabledSources } from "../data/sources/registry";
 import { evidenceDedupKey } from "./canonical";
 import { parseDailyPapers } from "./daily-papers";
@@ -29,10 +30,6 @@ interface HealthRow {
 
 interface FeedCache {
   sources: Record<string, { etag: string | null; lastModified: string | null }>;
-}
-
-interface IdLedger {
-  ids: string[];
 }
 
 export function merge(previous: PublicItem[], fresh: PublicItem[]): PublicItem[] {
@@ -102,14 +99,16 @@ async function main(): Promise<void> {
     row.skippedFuture = dated.quarantined.filter((record) => record.id.startsWith(`${row.id}-`)).length;
   }
   const published = stampOfficialDisplayTitles(capPublished(dated.keep, PUBLIC_FEED_CAP));
+  const ledger = readHistoryLedger();
   const historyIds = retainHistoryIds(
-    readHistoryIds(),
+    ledger.ids,
     merged.map((item) => item.id),
   );
+  const historyEntries = retainHistoryEntries(historyIds, ledger.entries, merged);
   const next = `${JSON.stringify(published, null, 2)}\n`;
   const current = readFileSync(itemsPath, "utf8");
   if (next !== current) writeFileSync(itemsPath, next);
-  writeHistory(historyIds);
+  writeHistory(historyIds, historyEntries);
   const site = JSON.parse(readFileSync(sitePath, "utf8")) as { updatedAt: string };
   if (anyOk) site.updatedAt = fetchedAt;
   writeFileSync(sitePath, `${JSON.stringify(site, null, 2)}\n`);
@@ -172,23 +171,19 @@ function readItems(): PublicItem[] {
   });
 }
 
-function readHistoryIds(): string[] {
+function readHistoryLedger(): { ids: string[]; entries: HistoryIndexEntry[] } {
   let raw: string;
   try {
     raw = readFileSync(historyPath, "utf8");
   } catch (error) {
-    if (isMissing(error)) return [];
+    if (isMissing(error)) return { ids: [], entries: [] };
     throw error;
   }
-  const parsed = JSON.parse(raw) as unknown;
-  if (typeof parsed !== "object" || parsed === null || !Array.isArray((parsed as IdLedger).ids)) {
-    throw new Error("history-ledger-invalid");
-  }
-  return (parsed as IdLedger).ids.filter((id): id is string => typeof id === "string" && id.length > 0);
+  return parseHistoryLedger(JSON.parse(raw));
 }
 
-function writeHistory(ids: string[]): void {
-  const next = `${JSON.stringify({ ids }, null, 2)}\n`;
+function writeHistory(ids: string[], entries: readonly HistoryIndexEntry[]): void {
+  const next = serializeHistoryLedger(ids, entries);
   let current = "";
   try {
     current = readFileSync(historyPath, "utf8");

@@ -8,6 +8,7 @@ import { PUBLIC_ITEM_KEYS } from "../src/contract/fields";
 import { findForbiddenKeys, isPlainObject, unsafeTextIssues } from "../src/contract/inspect";
 import { parsePublicItem } from "../src/contract/schema";
 import type { PublicItem } from "../src/contract/types";
+import { parseHistoryLedger, retainHistoryEntries, serializeHistoryLedger } from "../src/data/history-ledger";
 
 const root = path.resolve(fileURLToPath(new URL("..", import.meta.url)));
 
@@ -116,6 +117,7 @@ interface LoadedPublished {
   parsed: PublicItem[];
   rawById: Map<string, unknown>;
   historyIds: string[];
+  historyEntries: ReturnType<typeof parseHistoryLedger>["entries"];
   site: Record<string, unknown>;
 }
 
@@ -199,8 +201,12 @@ function foldAccepted(loaded: LoadedPublished, accepted: readonly PublicItem[]):
     if (raw !== undefined) return raw;
     return pending.get(item.id) ?? item;
   });
-  const historyText = `${JSON.stringify({ ids: windowed.historyIds }, null, 2)}\n`;
-  const historyChanged = windowed.historyIds.join("\n") !== loaded.historyIds.join("\n");
+  const historyEntries = retainHistoryEntries(windowed.historyIds, loaded.historyEntries, [
+    ...base,
+    ...pending.values(),
+  ]);
+  const historyText = serializeHistoryLedger(windowed.historyIds, historyEntries);
+  const historyChanged = historyText !== serializeHistoryLedger(loaded.historyIds, loaded.historyEntries);
   return {
     changed: true,
     itemsText: `${JSON.stringify(publishedRaw, null, 2)}\n`,
@@ -240,10 +246,13 @@ function loadPublished(
     parsed.push(result.value);
     rawById.set(result.value.id, entry);
   }
-  const ids = isPlainObject(history) && Array.isArray(history.ids)
-    ? history.ids.filter((id): id is string => typeof id === "string")
-    : [];
-  return { ok: true, rawItems, parsed, rawById, historyIds: ids, site };
+  let ledger;
+  try {
+    ledger = parseHistoryLedger(history);
+  } catch {
+    return { ok: false, error: "history-ledger-invalid" };
+  }
+  return { ok: true, rawItems, parsed, rawById, historyIds: ledger.ids, historyEntries: ledger.entries, site };
 }
 
 function projectPublicItem(value: unknown): unknown {

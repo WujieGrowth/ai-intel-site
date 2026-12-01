@@ -28,7 +28,7 @@ GitHub 项目页的 base 是 `/ai-intel-site/`，站点源是 `https://wujiegrow
 
 页面是否已经能打开，以该地址的 HTTP 响应为准。本文件不把某一次构建写成已经上线。
 
-页脚链到「本刊说明」（base 下的 `about/`）。主导航只有最新、归档和 RSS。
+页脚链到「本刊说明」（base 下的 `about/`）和「过刊」（base 下的 `back-issues/`）。主导航只有最新、归档和 RSS。
 
 ## 本地检查
 
@@ -109,4 +109,5 @@ npm run accept-verified -- --input inbound/verified/2026-11-22.json --at 2026-11
 - 没有付费 API，没有账号注册，没有自定义域名。
 - 搜索在已经生成的页面里完成，包括中文查询。空查询显示全部。
 - RSS 只包含当前公开条目。来源时间不完整时不写 `pubDate`。
+- 过刊只列出已经退出发布窗口、并且记在 `history.json` 里的标题和官方链接，不恢复详情页，也不写回 `items.json`。
 - 会员内容、撤下条目和合成夹具不会进入公开列表。`src/data/fixtures/` 里的例子只给测试用。

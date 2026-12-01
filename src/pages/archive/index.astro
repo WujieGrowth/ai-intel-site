@@ -2,6 +2,7 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { displaySourceLine } from "../../components/feed/source-display";
 import { itemTitleForDisplay } from "../../lib/release-note-title";
+import { BACK_ISSUE_PAGE } from "../../data/history-ledger";
 import { withBase } from "../../lib/paths";
 import { getPublishedItems } from "../../data/public";
 import { feedFactSentence } from "../../components/feed/fact-line";
@@ -25,6 +26,7 @@ const pages = pageCount(total);
 const countText = archiveCountText({ page: 1, filtered: total, windowTotal: total, query: "" });
 const statusText = pageStatus(1, pages);
 const archiveHref = withBase("archive/");
+const backIssuesHref = withBase(BACK_ISSUE_PAGE);
 let position = 0;
 const rendered = groups.map((group) => {
   const entries = group.entries.map((entry) => {
@@ -54,6 +56,7 @@ const pageNumbers = Array.from({ length: pages }, (_, index) => index + 1);
 >
   <div class="archive">
     <h1 class="archive-intro">本窗已发布的公开来源条目，按日分组。会员内容不在此列。</h1>
+    <p class="archive-past">已退出本窗的标题见<a href={backIssuesHref}>过刊</a>。</p>
     {total === 0 ? (
       <p class="archive-catalog-empty">本窗还没有已发布的公开来源条目。</p>
     ) : (
@@ -187,6 +190,17 @@ const pageNumbers = Array.from({ length: pages }, (_, index) => index + 1);
     font-weight: 400;
     letter-spacing: normal;
     line-height: 1.6;
+  }
+
+  .archive-past {
+    margin: 0.45rem 0 0;
+    color: var(--ink-soft);
+    font-size: 0.8125rem;
+    line-height: 1.6;
+  }
+
+  .archive-past a {
+    color: var(--link);
   }
 
   .archive p,

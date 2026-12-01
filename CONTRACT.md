@@ -6,7 +6,7 @@ This file is frozen during the five worktree streams. Do not edit it in a featur
 
 ## Visibility
 
-A published item is visible only when `visibleOnSite` is true: `demo === false`, `status === "published"`, and `publication.confirmed === true`. Synthetic fixtures stay in `src/data/fixtures/` and are not the live feed. Retracted ids must not appear in `dist/`.
+A published item is visible only when `visibleOnSite` is true: `demo === false`, `status === "published"`, and `publication.confirmed === true`. Synthetic fixtures stay in `src/data/fixtures/` and are not the live feed. Retracted ids must not appear in `dist/`. Ids that leave the published window stay in `src/data/published/history.json`. The public 过刊 page lists those rolled-off ids with the recorded title and official link, and does not write them back into `items.json`.
 
 `LATEST_FEED_LIMIT` is 4. `paginationAvailable` is false. Search and RSS read the same visible items. RSS `pubDate` uses a complete source time, or is omitted.
 

@@ -121,9 +121,12 @@ describe("masthead current item", () => {
     expect(currentNavId("archive")).toBe("archive");
     expect(currentNavId("detail")).toBe("archive");
     expect(currentNavId("about")).toBeNull();
+    expect(currentNavId("back-issues")).toBeNull();
     expect(resolveMeasure("archive")).toBe("archive");
     expect(resolveMeasure("detail")).toBe("page");
     expect(resolveMeasure("about")).toBe("page");
+    expect(resolveMeasure("back-issues")).toBe("page");
+    expect(resolveMeasure("back-issues", "archive")).toBe("archive");
     expect(resolveMeasure("latest", "archive")).toBe("archive");
   });
 });

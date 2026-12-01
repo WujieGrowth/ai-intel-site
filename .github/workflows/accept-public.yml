@@ -1,4 +1,7 @@
 name: Accept public originals
+# Import allowlisted inbound/verified JSON into src/data/published, then build and deploy.
+# Does not collect scheduled sources and does not call Shengcai MCP.
+# The daily Publish cron (0 0 * * * UTC) remains the full collect.
 on:
   push:
     branches: [main]
@@ -16,6 +19,7 @@ permissions:
   id-token: write
 # Shared with the other Pages workflows. Leave an in-progress run alone
 # so a newer run cannot cancel the upload or the deploy.
+# This push does not start Publish, so the import does not queue a full collect.
 concurrency:
   group: pages
   cancel-in-progress: false

@@ -1,4 +1,8 @@
 import type { SourcePublishedAt } from "../../contract/types";
+import { huggingfacePost } from "../../collect/select";
+
+const HF_OFFICIAL_LINE = "Hugging Face";
+const HF_COMMUNITY_LINE = "Hugging Face 社区";
 
 const SHANGHAI_OFFSET_MS = 8 * 60 * 60 * 1000;
 
@@ -23,6 +27,19 @@ const TEX_SYMBOLS: Record<string, string> = {
   Phi: "Φ",
   Omega: "Ω",
 };
+
+/**
+ * Source line for a card or detail kicker.
+ * Official Hugging Face org posts (`/blog/huggingface/…`) use the same line as other official posts.
+ * Personal org posts stay on the community line. Other sources are left as stored.
+ */
+export function displaySourceLine(sourceName: string, sourceUrl: string): string {
+  const post = huggingfacePost(sourceUrl);
+  if (!post) return sourceName;
+  const generic = sourceName === HF_OFFICIAL_LINE || sourceName === HF_COMMUNITY_LINE;
+  if (!generic) return sourceName;
+  return post.kind === "official" ? HF_OFFICIAL_LINE : HF_COMMUNITY_LINE;
+}
 
 /** Build-time title display. `$μ$-Bench` and `$\mu$-Bench` both become μ-Bench. */
 export function displayTitle(title: string): string {

@@ -63,6 +63,10 @@ describe("feed fact sentence", () => {
     const capitalOrg = published("huggingface-blog-6852b0c2f6764cdd");
     expect(feedFactSentence(capitalOrg)).toBe("网址中的作者标识是 Arm。");
     expect(capitalOrg.sourceName).toBe("Hugging Face 社区");
+
+    const officialOrg = published("huggingface-blog-10d2162787d225eb");
+    expect(officialOrg.sourceUrl).toContain("/blog/huggingface/");
+    expect(feedFactSentence(officialOrg)).toBeNull();
   });
 
   it("stays quiet when metadata has no written fact, authors, anchor, or URL id", () => {

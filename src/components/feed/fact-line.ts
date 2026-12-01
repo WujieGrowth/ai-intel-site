@@ -1,5 +1,5 @@
 import type { PublicItem } from "../../contract/types";
-import { displayTitle } from "./source-display";
+import { displaySourceLine, displayTitle } from "./source-display";
 
 /**
  * RSS fallback when a row has no written fact and no distinctive metadata.
@@ -64,7 +64,9 @@ function derivedFact(item: FeedFactSource): string | null {
   const anchor = claudeAnchor(item.sourceUrl);
   if (anchor) return `官方链接的锚点是 ${anchor}。`;
   const org = huggingfaceOrg(item.sourceUrl);
-  if (org && item.sourceName.includes("社区")) return `网址中的作者标识是 ${org}。`;
+  if (org && displaySourceLine(item.sourceName, item.sourceUrl) === "Hugging Face 社区") {
+    return `网址中的作者标识是 ${org}。`;
+  }
   const arxiv = arxivId(item.sourceUrl);
   if (arxiv) return `arXiv 编号为 ${arxiv}。`;
   return null;

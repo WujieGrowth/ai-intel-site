@@ -67,6 +67,37 @@ describe("official feed adapters", () => {
     expect(JSON.stringify(community)).not.toContain("COMMUNITY BODY STAYS OUT");
   });
 
+  it("treats /blog/huggingface/ as official and leaves personal orgs as community", () => {
+    expect(huggingfacePost("https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026")).toEqual({
+      kind: "official",
+    });
+    expect(huggingfacePost("https://huggingface.co/blog/HuggingFace/State-Note")).toEqual({ kind: "official" });
+    expect(huggingfacePost("https://huggingface.co/blog/nvidia/autofa")).toEqual({ kind: "community", org: "nvidia" });
+    const signals = parseRss(`<rss><channel>
+      <item><title>State of Open Source on Hugging Face: Fall 2026</title><link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link><description>OFFICIAL BODY STAYS OUT</description><pubDate>Mon, 30 Nov 2026 22:15:02 GMT</pubDate></item>
+      <item><title>Community post title</title><link>https://huggingface.co/blog/nvidia/autofa</link><description>COMMUNITY BODY STAYS OUT</description><pubDate>Mon, 30 Nov 2026 13:56:10 GMT</pubDate></item>
+    </channel></rss>`);
+    const selected = selectSignals(hugging, signals);
+    expect(selected[0]?.sourceLabel).toBeUndefined();
+    expect(selected[0]?.scopeNote).toBeUndefined();
+    expect(selected[1]?.sourceLabel).toBe("Hugging Face 社区");
+    expect(selected[1]?.scopeNote).toContain("nvidia");
+    const official = signalToItem(hugging, selected[0]!, "2026-12-01T08:12:19Z");
+    const community = signalToItem(hugging, selected[1]!, "2026-12-01T08:12:19Z");
+    expect(official?.sourceName).toBe("Hugging Face");
+    expect(official?.facts).toEqual([
+      "标题：State of Open Source on Hugging Face: Fall 2026",
+      "作者：来源未提供",
+      "来源页：https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    ]);
+    expect(official?.analysis).not.toContain("社区");
+    expect(JSON.stringify(official)).not.toContain("OFFICIAL BODY STAYS OUT");
+    expect(community?.sourceName).toBe("Hugging Face 社区");
+    expect(community?.facts[0]).toBe("标题：Community post title");
+    expect(community?.analysis).toContain("社区帖");
+    expect(JSON.stringify(community)).not.toContain("COMMUNITY BODY STAYS OUT");
+  });
+
   it("keeps Claude release-note fragments and does not treat them as one URL", () => {
     const signals = parseRss(`<rss><channel>
       <item><title>Release note one</title><link>https://platform.claude.com/docs/en/release-notes/overview#note-one</link><description>NOTE BODY ONE STAYS PRIVATE</description><pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate></item>

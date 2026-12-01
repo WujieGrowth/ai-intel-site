@@ -55,17 +55,33 @@ describe("docs match the sources enabled on main", () => {
     }
     expect(readme).toContain("Claude 平台");
     expect(contract).toContain("Claude platform release notes");
-    expect(readme).toContain("PyTorch GitHub Atom 保持关闭");
-    expect(contract).toContain("PyTorch GitHub Atom stays disabled");
+    expect(readme).toContain("github.blog");
+    expect(readme).toContain("HF 每日论文");
+    expect(readme).toContain("developer.nvidia.com");
+    expect(readme).toContain("code.claude.com");
+    expect(contract).toContain("github.blog");
+    expect(contract).toContain("Hugging Face Daily Papers");
+    expect(contract).toContain("developer.nvidia.com");
+    expect(contract).toContain("`code.claude.com`, scheduled, not citation-only");
+    expect(contract).not.toContain("verified-citation host only");
     expect(contract).not.toContain("Scheduled collectors are arXiv and NIST only");
+    expect(description).toContain("GitHub 变更日志");
+    expect(description).toContain("Claude Code");
+    expect(description).toContain("HF 每日论文");
+    expect(description).toContain("NVIDIA");
     expect(description).toContain("PyTorch 关闭");
     expect(description).toContain("生财桥未接入");
-    expect(description).not.toContain("arXiv 与 NIST 的公开来源");
-    for (const doc of [readme, contract, handoff]) {
-      expect(doc).not.toContain("github.blog");
-      expect(doc).not.toContain("Daily Papers");
-      expect(doc).not.toContain("nvidia.com");
-    }
+    const footer = read("src/components/chrome/SiteFooter.astro");
+    expect(footer).toContain("github.blog");
+    expect(footer).toContain("code.claude.com");
+    expect(footer).toContain("HF 每日论文");
+    expect(footer).toContain("developer.nvidia.com");
+    expect(footer).toContain("官方与「社区」");
+    expect(footer).toContain("生财AI情报未接入");
+    expect(footer).toContain("PyTorch GitHub Atom 不采集");
+    expect(readme).toContain("PyTorch GitHub Atom 保持关闭");
+    expect(contract).toContain("PyTorch GitHub Atom stays disabled");
+    expect(handoff).not.toContain("采集任务不抓它");
   });
 
   it("distinguishes official and community Hugging Face labels", () => {
@@ -76,7 +92,7 @@ describe("docs match the sources enabled on main", () => {
     expect(contract).toContain("still accepts only `/blog/<slug>`");
     expect(handoff).toContain("本交接只接受 `/blog/<一篇>`");
     expect(handoff).toContain("标为「Hugging Face 社区」");
-    expect(readme).toContain("定时采集不抓它");
-    expect(contract).toContain("`code.claude.com` is a verified-citation host only, not a scheduled collector");
+    expect(readme).toContain("已经排进定时采集");
+    expect(readme).not.toContain("定时采集不抓它");
   });
 });

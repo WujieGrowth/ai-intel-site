@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T09:26:58Z",
+  "fetchedAt": "2026-12-01T09:40:51Z",
   "sources": [
     {
       "id": "arxiv-cs",
@@ -51,6 +51,38 @@
     },
     {
       "id": "mistral-news",
+      "ok": true,
+      "fetched": 10,
+      "error": null,
+      "notModified": false,
+      "skippedFuture": 0
+    },
+    {
+      "id": "github-changelog",
+      "ok": true,
+      "fetched": 3,
+      "error": null,
+      "notModified": false,
+      "skippedFuture": 0
+    },
+    {
+      "id": "claude-code-changelog",
+      "ok": true,
+      "fetched": 10,
+      "error": null,
+      "notModified": false,
+      "skippedFuture": 0
+    },
+    {
+      "id": "huggingface-daily-papers",
+      "ok": true,
+      "fetched": 10,
+      "error": null,
+      "notModified": false,
+      "skippedFuture": 0
+    },
+    {
+      "id": "nvidia-tech-blog",
       "ok": true,
       "fetched": 10,
       "error": null,

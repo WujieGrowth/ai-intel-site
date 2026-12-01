@@ -1,8 +1,10 @@
 ---
 import "../styles/global.css";
 import { displayTitle } from "../lib/display-title";
+import { canonicalFromPathname, httpsUrl } from "../lib/public-url";
 import { getSiteMeta } from "../data/public";
 import { withBase } from "../lib/paths";
+import { resolveFeedTarget } from "../pages/rss.xml";
 import { resolveMeasure, type NavCurrent, type PageMeasure } from "../components/chrome/nav";
 import SiteFooter from "../components/chrome/SiteFooter.astro";
 import SiteHeader from "../components/chrome/SiteHeader.astro";
@@ -11,19 +13,24 @@ import SkipLink from "../components/chrome/SkipLink.astro";
 interface Props {
   title: string;
   description: string;
+  /** Official https source for an item page. Home and archive omit this. */
+  officialUrl?: string;
   /** `detail` marks 归档 as the current masthead item. */
   current?: NavCurrent;
   /** Defaults to the archive column only when `current` is `archive`. */
   measure?: PageMeasure;
 }
 
-const { title, description, current = "latest", measure } = Astro.props;
+const { title, description, officialUrl, current = "latest", measure } = Astro.props;
 const site = getSiteMeta();
 const column = resolveMeasure(current, measure);
 const visibleTitle = displayTitle(title);
 const fullTitle = visibleTitle === site.name ? `${site.name} · ${site.tagline}` : `${visibleTitle} · ${site.name}`;
-const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString() : undefined;
+const target = resolveFeedTarget(import.meta.env.SITE, import.meta.env.BASE_URL);
+const canonical = canonicalFromPathname(target.siteOrigin, target.basePath, Astro.url.pathname);
+const officialHref = httpsUrl(officialUrl);
 const rssHref = withBase("rss.xml");
+const sitemapHref = withBase("sitemap.xml");
 ---
 
 <!doctype html>
@@ -38,7 +45,15 @@ const rssHref = withBase("rss.xml");
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="zh_CN" />
-    {canonical && <link rel="canonical" href={canonical} />}
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:url" content={canonical} />
+    {officialHref && <meta property="og:see_also" content={officialHref} />}
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:url" content={canonical} />
+    <link rel="canonical" href={canonical} />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href={sitemapHref} />
     <link rel="alternate" type="application/rss+xml" title={site.name} href={rssHref} />
     <link rel="icon" href={withBase("favicon.svg")} />
     <slot name="head" />

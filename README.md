@@ -1,6 +1,6 @@
 # 示界
 
-示界是一个静态站点。定时公开采集只包括注册表里已经开启、并且排进定时任务的来源：
+示界是一个静态站点。定时公开采集读取注册表里已经开启、并且排进定时任务的来源。只保存标题、来源时间、官方链接和最少量的事实元数据，不转载正文：
 
 - **arXiv**：描述性元数据（标题、作者、分类、标识和摘要页链接）。不保存摘要正文，也不保存 PDF。
 - **NIST**：公开 RSS 的标题、链接和来源时间。不抓文章正文。
@@ -9,12 +9,16 @@
 - **Hugging Face**：博客混有官方帖和社区帖。`/blog/<一篇>` 以及官方组织路径 `/blog/huggingface/<一篇>` 标为 Hugging Face。其他 `/blog/<组织>/<一篇>` 标为「Hugging Face 社区」，作者标识取自网址，不写成官方公告。不转载正文。
 - **Claude 平台**：`platform.claude.com` 上的产品与 API 发布说明，不是 Anthropic 的全部新闻。不转载说明正文。
 - **Mistral**：只保存标题、时间和官方链接。供稿的 HTTP 类型可能是 text/plain，只根据正文是否为 XML 接收。不转载正文。
+- **GitHub 变更日志**：`github.blog` 的 RSS。只保留标题或分类明确涉及 AI、Copilot 或 models 的条目。不转载正文。
+- **Claude Code**：`code.claude.com` 上的工具发布说明，已经排进定时采集，不是只作引用的主机，也不是 Anthropic 的全部新闻。不转载说明正文。
+- **HF 每日论文**：JSON 接口只取第一页。保存标题、作者、规范链接和来源日期。不保存摘要或 PDF。同一篇 arXiv 论文只保留一条。
+- **NVIDIA 技术博客**：`developer.nvidia.com` 的 Atom。只保留最近 10 条与推理、训练、模型或基础设施相关的标题、时间和官方链接。不转载正文。
 
 **PyTorch GitHub Atom 保持关闭。** 公开 Atom 里混有提交说明，提交正文的再分发范围没有按仓库许可证逐条确认，所以不采集。
 
 页面、RSS 和搜索都只渲染已经发布的公开条目。优先级默认是 P2：没有买方或付款证据时，不把观察写成收入。来源日期保留原文的精度，不补年份、时刻或时区。
 
-**生财AI情报不是上面的列表。** 这些定时来源不能代替它。生财桥是本地文件适配器，还没有接通，也没有排进定时任务。仓库里没有生财的接口、登录或令牌。会员内容不会入库。
+**生财AI情报不是上面的列表。** 这些定时来源不能代替它。生财桥是本地文件适配器，还没有接通，也没有排进定时任务，也没有供稿地址。仓库里没有生财的接口、登录或令牌。定时任务和 Actions 不调用这条桥。会员内容不会入库。
 
 代码按 [MIT](LICENSE) 授权。
 
@@ -82,7 +86,7 @@ PUBLIC_BASE_PATH=/ai-intel-site/ PUBLIC_SITE_URL=https://wujiegrowth.github.io n
 }
 ```
 
-`evidenceUrl` 只接受 https 规范主机上的稳定原文：`x.com` 状态帖、`blog.google` 至少两级路径，以及 OpenAI 的 `/index` 与 `/research`、DeepMind 的 `/blog`、Hugging Face 的 `/blog/<一篇>`（组织目录不接受）、`platform.claude.com` 与 `code.claude.com` 的 `/docs/en/`、Mistral 的 `/news`、arXiv 的 `/abs`、`www.nist.gov` 的新闻与活动、`www.anthropic.com` 的 `/news` 与 `/research`。短链、图片 CDN、查询串身份，以及会跳到另一台主机的地址，都不接受。`code.claude.com` 只出现在这条已核实原文的名单里，定时采集不抓它。Hugging Face 的组织目录也不在这条名单里：定时采集会把 `/blog/huggingface/<一篇>` 标成官方，把其他组织标成「Hugging Face 社区」，但已核实交接不收这些地址。`verified` 必须是 true，`endorsement` 必须是 false。出现 `candidateId`、`summary`、`detail`、`opportunity`、`signals`、`tag`、`publishedAt` 或其它未列出的字段时，整份文件被拒绝，不会入库。连接器的 `MM-DD HH:mm` 不能当作公开日期。完整时间或仅日期必须来自公开原文本身。字段和时间的完整约定在 [docs/verified-public-handoff.md](docs/verified-public-handoff.md)。
+`evidenceUrl` 只接受 https 规范主机上的稳定原文：`x.com` 状态帖、`blog.google` 至少两级路径，以及 OpenAI 的 `/index` 与 `/research`、DeepMind 的 `/blog`、Hugging Face 的 `/blog/<一篇>`（组织目录不接受）、`platform.claude.com` 与 `code.claude.com` 的 `/docs/en/`、Mistral 的 `/news`、arXiv 的 `/abs`、`www.nist.gov` 的新闻与活动、`www.anthropic.com` 的 `/news` 与 `/research`。短链、图片 CDN、查询串身份，以及会跳到另一台主机的地址，都不接受。`code.claude.com` 也是定时采集里 Claude Code 变更日志的主机；已核实原文仍只接受它的 `/docs/en/`。Hugging Face 的组织目录不在已核实名单里：定时采集会把 `/blog/huggingface/<一篇>` 标成官方，把其他组织标成「Hugging Face 社区」，但已核实交接不收这些地址。`verified` 必须是 true，`endorsement` 必须是 false。出现 `candidateId`、`summary`、`detail`、`opportunity`、`signals`、`tag`、`publishedAt` 或其它未列出的字段时，整份文件被拒绝，不会入库。连接器的 `MM-DD HH:mm` 不能当作公开日期。完整时间或仅日期必须来自公开原文本身。字段和时间的完整约定在 [docs/verified-public-handoff.md](docs/verified-public-handoff.md)。
 
 ```bash
 npm run cli -- import-raw --input ./private/feed.json --private-out ./private/dedup.json --write

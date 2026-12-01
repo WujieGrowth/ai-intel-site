@@ -3,10 +3,11 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { PUBLIC_FEED_CAP } from "../contract/limits";
 import { parsePublicItem, type PublicItem } from "../contract/index";
 import { enabledSources } from "../data/sources/registry";
-import { canonicalEvidenceUrl } from "./canonical";
+import { evidenceDedupKey } from "./canonical";
+import { parseDailyPapers } from "./daily-papers";
 import { fetchAllowlisted } from "./fetch";
 import { signalToItem } from "./map";
-import { parseArxiv, parseRss } from "./parse";
+import { parseArxiv, parseFeed } from "./parse";
 import { selectSignals } from "./select";
 import { splitFutureItems } from "./future";
 
@@ -63,6 +64,7 @@ async function main(): Promise<void> {
       const fetched = await fetchAllowlisted(source.feedUrl, source.allowedHosts, {
         etag: prior?.etag,
         lastModified: prior?.lastModified,
+        bodyKind: source.kind === "json" ? "json" : "xml",
       });
       cache.sources[source.id] = { etag: fetched.etag, lastModified: fetched.lastModified };
       if (fetched.status === 304) {
@@ -75,7 +77,11 @@ async function main(): Promise<void> {
           skippedFuture: 0,
         });
       } else {
-        const parsed = source.kind === "arxiv-api" ? parseArxiv(fetched.body) : parseRss(fetched.body);
+        const parsed = source.kind === "arxiv-api"
+          ? parseArxiv(fetched.body)
+          : source.kind === "json"
+            ? parseDailyPapers(fetched.body)
+            : parseFeed(fetched.body);
         const mapped = selectSignals(source, parsed)
           .map((signal) => signalToItem(source, signal, fetchedAt))
           .filter((item): item is PublicItem => item !== null);
@@ -111,17 +117,18 @@ async function main(): Promise<void> {
   console.log(JSON.stringify({ fetchedAt, anyOk, count: published.length, health }));
 }
 
-/** Drop a second copy of a canonical URL. A different host is a different record. */
+/** One row per canonical URL. The same arXiv id collapses across a version suffix and the HF papers path. */
 export function dedupAgainst(previous: readonly PublicItem[], fresh: readonly PublicItem[]): PublicItem[] {
   const owned = new Map<string, string>();
   for (const item of previous) {
-    const key = canonicalEvidenceUrl(item.sourceUrl);
+    const key = evidenceDedupKey(item.sourceUrl);
     if (key) owned.set(key, item.id);
   }
   const seen = new Set<string>();
   const out: PublicItem[] = [];
-  for (const item of fresh) {
-    const key = canonicalEvidenceUrl(item.sourceUrl) ?? item.sourceUrl;
+  const ordered = [...fresh].sort((a, b) => sourceRank(a.id) - sourceRank(b.id));
+  for (const item of ordered) {
+    const key = evidenceDedupKey(item.sourceUrl) ?? item.sourceUrl;
     if (seen.has(key)) continue;
     seen.add(key);
     const owner = owned.get(key);
@@ -129,6 +136,10 @@ export function dedupAgainst(previous: readonly PublicItem[], fresh: readonly Pu
     out.push(item);
   }
   return out;
+}
+
+function sourceRank(id: string): number {
+  return id.startsWith("arxiv-cs-") ? 0 : 1;
 }
 
 /** Reviewed public originals stay even when newer collector rows fill the window. */

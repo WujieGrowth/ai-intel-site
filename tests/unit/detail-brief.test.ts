@@ -285,6 +285,12 @@ describe("detail brief", () => {
       expect(brief.facts.every((fact) => !/https?:\/\//.test(fact.value))).toBe(true);
       expect(brief.inferences.length).toBeGreaterThan(0);
       expect(brief.inferences.every((line) => line.length > 12)).toBe(true);
+      if (!item.id.startsWith("origin-")) {
+        const inferenceText = brief.inferences.join("\n");
+        expect(inferenceText).not.toContain(`「${brief.title}」`);
+        expect(inferenceText).not.toContain("从标题看，");
+        expect(inferenceText.includes(brief.title)).toBe(false);
+      }
       expect(brief.host).not.toContain("/");
       expect(brief.coverageNote.startsWith("覆盖：")).toBe(true);
       if (item.id === "arxiv-cs-2611-34920v1") {
@@ -346,6 +352,30 @@ describe("detail brief", () => {
       analysis: "这份征求意见值得在截止日期前读原文。会员内容不在这里讨论。",
     });
     expect(brief.analysis).toEqual(["这份征求意见值得在截止日期前读原文。"]);
+  });
+
+  it("does not restate a collected title inside 推断", () => {
+    const preprint = buildDetailBrief(published("arxiv-cs-2611-41887v1"));
+    expect(preprint.inferences).toEqual([
+      "从已保存的元数据看，只能确认这是一篇预印本，主题落在机器学习。标题里的方法或结果还没有被这条记录核实。",
+      "元数据中未见任务规模、数据许可或官方代码仓，因此还不能判断能否复现，也不能作为采购或选型依据。",
+      "在只有一条来源、证据等级为观察记录的情况下，优先级保持 P2。",
+    ]);
+    expect(preprint.inferences.join("\n")).not.toContain(preprint.title);
+
+    const note = buildDetailBrief(published("claude-platform-notes-001b0c96563ccb2e"));
+    expect(note.title).toBe("analytics-api-new-projects-experience");
+    expect(note.inferences[0]).toBe(
+      "这条记录的可见标题是原文里的小节锚点，不是整月说明的总题。说明正文没有入库，因此不能据此判断具体变更。",
+    );
+    expect(note.inferences.join("\n")).not.toContain(note.title);
+    expect(note.inferences.join("\n")).not.toContain("Claude Platform release notes");
+    expect(note.inferences.at(-1)).toContain("优先级保持 P2");
+
+    const community = buildDetailBrief(published("huggingface-blog-0077e07924e43bf7"));
+    expect(community.inferences[0]).toContain("ibm-research");
+    expect(community.inferences[0]).not.toContain("「");
+    expect(community.inferences.join("\n")).not.toContain("An Indic Voice Agent");
   });
 });
 

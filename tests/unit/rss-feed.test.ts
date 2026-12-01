@@ -2,7 +2,8 @@ import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
-import { escapeXml, siteBaseUrl } from "../../src/contract/rss";
+import { MODEST_FEED_FACT } from "../../src/components/feed/fact-line";
+import { buildRssXml, escapeXml, siteBaseUrl } from "../../src/contract/rss";
 import type { PublicItem, SourcePublishedAt } from "../../src/contract/types";
 import { getPublishedItems } from "../../src/data/public";
 import { PAGES_BASE_PATH, PAGES_SITE_ORIGIN, renderRssFeed, resolveFeedTarget } from "../../src/pages/rss.xml";
@@ -23,12 +24,19 @@ describe("rss feed", () => {
       description: `feed "notes"`,
       siteOrigin: PAGES_SITE_ORIGIN,
       basePath: PAGES_BASE_PATH,
-      items: [sample({ title: hostile, analysis: `规则 "说明" <script>alert(1)</script>` })],
+      items: [
+        sample({
+          title: hostile,
+          facts: [`规则 "说明" <script>alert(1)</script>。`],
+          analysis: "SHOULD-NOT-LEAK-ANALYSIS",
+        }),
+      ],
     });
 
     expect(xml).toContain("Alpha &quot;quoted&quot; &lt;script&gt;alert(&apos;x&apos;)&lt;/script&gt;");
     expect(xml).toContain("&quot;notes&quot;");
-    expect(xml).toContain("规则 &quot;说明&quot; &lt;script&gt;");
+    expect(xml).toContain("规则 &quot;说明&quot; &lt;script&gt;alert(1)&lt;/script&gt;。");
+    expect(xml).not.toContain("SHOULD-NOT-LEAK-ANALYSIS");
     expect(xml).not.toContain("<script>");
     expect(xml).not.toContain('"quoted"');
     expect(xml).not.toContain(`"notes"`);
@@ -110,6 +118,20 @@ describe("rss feed", () => {
     expect(unknownItem).not.toContain("<pubDate>");
     expect(unknownItem).not.toContain(unknown.updatedAt);
     expect(datedItem).toContain("<pubDate>Thu, 19 Nov 2026 18:54:00 GMT</pubDate>");
+
+    const plain = buildRssXml({
+      title: "示界",
+      description: "公开来源",
+      siteOrigin: PAGES_SITE_ORIGIN,
+      basePath: PAGES_BASE_PATH,
+      selfPath: "/ai-intel-site/rss.xml",
+      items: [unknown, dated],
+    });
+    expect(guidOrder(xml)).toEqual([unknown.id, dated.id]);
+    expect(guidOrder(xml)).toEqual(guidOrder(plain));
+    expect(pubDates(xml)).toEqual(pubDates(plain));
+    expect(unknownItem).toContain(MODEST_FEED_FACT);
+    expect(datedItem).toContain("<pubDate>Thu, 19 Nov 2026 18:54:00 GMT</pubDate>");
   });
 
   it("keeps the subscribe link and does not render the demo banner", () => {
@@ -140,6 +162,14 @@ describe("rss feed", () => {
     expect(endpoint).not.toContain("pubDate");
   });
 });
+
+function guidOrder(xml: string): string[] {
+  return [...xml.matchAll(/<guid isPermaLink="true">[^<]*\/items\/([^/]+)\//g)].map((match) => match[1] ?? "");
+}
+
+function pubDates(xml: string): string[] {
+  return [...xml.matchAll(/<pubDate>([^<]*)<\/pubDate>/g)].map((match) => match[1] ?? "");
+}
 
 function itemBlock(xml: string, id: string): string {
   const block = xml.split("<item>").find((part) => part.includes(`/items/${id}/`));

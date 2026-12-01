@@ -2,7 +2,7 @@
   "name": "shijie-ai-intel-demo",
   "version": "0.1.0",
   "private": true,
-  "description": "示界：公开来源静态站。定时采集 arXiv、NIST、OpenAI、DeepMind、Hugging Face、Claude 平台与 Mistral。PyTorch 关闭。生财桥未接入。",
+  "description": "示界：公开来源静态站。定时采集 arXiv、NIST、OpenAI、DeepMind、Hugging Face、Claude 平台、Mistral、GitHub 变更日志、Claude Code、HF 每日论文与 NVIDIA。PyTorch 关闭。生财桥未接入。",
   "type": "module",
   "engines": {
     "node": ">=22"

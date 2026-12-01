@@ -78,6 +78,13 @@ export function searchableTitle(title: string): string {
   return display === title ? title : `${display} ${title}`;
 }
 
+/** Search text for a card. Keeps the source title and adds a different display title. */
+export function searchableCardTitle(shown: string, sourceTitle: string): string {
+  const original = searchableTitle(sourceTitle);
+  if (shown === original) return original;
+  return `${shown} ${original}`;
+}
+
 export function orderedTopics(topics: Iterable<string>): string[] {
   return [...new Set(topics)].sort((left, right) => {
     const leftRank = TOPIC_RANK.get(left);

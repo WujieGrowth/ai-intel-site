@@ -14,6 +14,7 @@ const secretPatterns = [
 const publicKeys = new Set([
   "id",
   "title",
+  "titleZh",
   "topics",
   "priority",
   "facts",

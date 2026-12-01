@@ -6,6 +6,7 @@ import { enabledSources } from "../data/sources/registry";
 import { evidenceDedupKey } from "./canonical";
 import { parseDailyPapers } from "./daily-papers";
 import { fetchAllowlisted } from "./fetch";
+import { preserveDisplayTitle, stampOfficialDisplayTitles } from "../lib/official-display-title";
 import { signalToItem } from "./map";
 import { parseArxiv, parseFeed } from "./parse";
 import { selectSignals } from "./select";
@@ -36,7 +37,7 @@ interface IdLedger {
 
 export function merge(previous: PublicItem[], fresh: PublicItem[]): PublicItem[] {
   const byId = new Map(previous.map((item) => [item.id, item]));
-  for (const item of fresh) byId.set(item.id, item);
+  for (const item of fresh) byId.set(item.id, preserveDisplayTitle(byId.get(item.id), item));
   return [...byId.values()].sort((a, b) => Date.parse(b.updatedAt) - Date.parse(a.updatedAt) || a.id.localeCompare(b.id));
 }
 
@@ -100,7 +101,7 @@ async function main(): Promise<void> {
   for (const row of health) {
     row.skippedFuture = dated.quarantined.filter((record) => record.id.startsWith(`${row.id}-`)).length;
   }
-  const published = capPublished(dated.keep, PUBLIC_FEED_CAP);
+  const published = stampOfficialDisplayTitles(capPublished(dated.keep, PUBLIC_FEED_CAP));
   const historyIds = retainHistoryIds(
     readHistoryIds(),
     merged.map((item) => item.id),

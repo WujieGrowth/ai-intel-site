@@ -67,7 +67,7 @@ describe("feed fact sentence", () => {
   });
 
   it("stays quiet when metadata has no written fact, authors, anchor, or URL id", () => {
-    for (const id of ["nist-it-https-www-nist-gov-node-1922036", "deepmind-blog-0e9fb0eb84f13acf", "huggingface-blog-819f2bb8e324e5e7"]) {
+    for (const id of ["nist-it-https-www-nist-gov-node-1921871", "deepmind-blog-0e9fb0eb84f13acf", "huggingface-blog-819f2bb8e324e5e7"]) {
       const item = published(id);
       expect(feedFactSentence(item)).toBeNull();
       expect(rssFactDescription(item)).toBe(MODEST_FEED_FACT);

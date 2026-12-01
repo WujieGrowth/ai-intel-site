@@ -345,7 +345,7 @@ describe("detail brief", () => {
   });
 
   it("keeps a real editorial note and drops policy padding", () => {
-    const base = published("nist-it-https-www-nist-gov-node-1922036");
+    const base = published("nist-it-https-www-nist-gov-node-1921871");
     const brief = buildDetailBrief({
       ...base,
       id: "synthetic-editorial",
@@ -364,9 +364,9 @@ describe("detail brief", () => {
     expect(preprint.inferences.join("\n")).not.toContain(preprint.title);
 
     const note = buildDetailBrief(published("claude-platform-notes-001b0c96563ccb2e"));
-    expect(note.title).toBe("analytics-api-new-projects-experience");
+    expect(note.title).toBe("Analytics API 新项目体验");
     expect(note.inferences[0]).toBe(
-      "这条记录的可见标题是原文里的小节锚点，不是整月说明的总题。说明正文没有入库，因此不能据此判断具体变更。",
+      "这条记录的可见标题是按原文小节锚点写的中文题，不是整月说明的总题。说明正文没有入库，因此不能据此判断具体变更。",
     );
     expect(note.inferences.join("\n")).not.toContain(note.title);
     expect(note.inferences.join("\n")).not.toContain("Claude Platform release notes");

@@ -1,6 +1,6 @@
 import { spawnSync } from "node:child_process";
 import { mkdtemp, readFile, readdir, rm } from "node:fs/promises";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 
@@ -59,6 +59,15 @@ expectAbsent(index, "定时公开采集", "old collector status");
 expectAbsent(index, "最新列表只展示 4 条", "homepage limit note");
 expectIncludes(index, "application/rss+xml", "rss autodiscovery");
 expectIncludes(index, "/ai-intel-site/rss.xml", "rss href");
+expectIncludes(index, "/ai-intel-site/sitemap.xml", "sitemap link");
+expectIncludes(index, 'rel="canonical" href="https://wujiegrowth.github.io/ai-intel-site/"', "home canonical");
+expectIncludes(index, 'property="og:url" content="https://wujiegrowth.github.io/ai-intel-site/"', "home og url");
+expectIncludes(index, 'name="twitter:card"', "home twitter card");
+expectAbsent(index, "og:see_also", "home official item link");
+expectAbsent(index, "https://example.com", "home placeholder origin");
+expectIncludes(archive, 'rel="canonical" href="https://wujiegrowth.github.io/ai-intel-site/archive/"', "archive canonical");
+expectIncludes(archive, 'property="og:url" content="https://wujiegrowth.github.io/ai-intel-site/archive/"', "archive og url");
+expectAbsent(archive, "og:see_also", "archive official item link");
 expectAbsent(index, "演示数据", "demo banner");
 expectAbsent(index, "合成示例", "synthetic claim");
 expectAbsent(index, "示例来源均指向 example.com", "fake source footer");
@@ -89,6 +98,37 @@ if (coverIds.length === 0 || feedIds.slice(0, coverIds.length).join("\n") !== co
 const cover = live.find((item) => item.id === coverIds[0]);
 if (cover) expectIncludes(index, cover.title.slice(0, 12), "latest title");
 
+const sitemapPath = path.join(outDir, "sitemap.xml");
+const sitemap = await readFile(sitemapPath, "utf8").catch(() => "");
+if (!sitemap) errors.push("missing sitemap.xml");
+const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1] ?? "");
+const aboutCandidates = [
+  "src/pages/about.astro",
+  "src/pages/about/index.astro",
+  "src/pages/about.md",
+  "src/pages/about/index.md",
+];
+const includeAbout = aboutCandidates.some((file) => existsSync(file));
+const visible = live.filter((item) => item.publication?.confirmed === true);
+const expectedLocs = new Set([
+  "https://wujiegrowth.github.io/ai-intel-site/",
+  "https://wujiegrowth.github.io/ai-intel-site/archive/",
+  ...(includeAbout ? ["https://wujiegrowth.github.io/ai-intel-site/about/"] : []),
+  ...visible.map((item) => `https://wujiegrowth.github.io/ai-intel-site/items/${item.id}/`),
+]);
+if (!includeAbout && sitemap.includes("/about/")) errors.push("sitemap lists an about page that is not on this branch");
+if (locs.length !== expectedLocs.size) errors.push(`sitemap has ${locs.length} urls, expected ${expectedLocs.size}`);
+for (const loc of locs) {
+  if (!loc.includes("/ai-intel-site/")) errors.push(`sitemap url missing public base: ${loc}`);
+  if (!expectedLocs.has(loc)) errors.push(`unexpected sitemap url ${loc}`);
+}
+if (sitemap.includes("<priority>") || sitemap.includes("<changefreq>")) {
+  errors.push("sitemap invents priority or change frequency");
+}
+expectAbsent(sitemap, "demo-p0-batch-api", "sitemap demo id");
+expectAbsent(sitemap, "demo-retracted-revenue-claim", "sitemap retracted id");
+if (visible[0]?.analysis) expectAbsent(sitemap, visible[0].analysis, "sitemap article text");
+
 const detailDir = path.join(outDir, "items");
 let details = [];
 try {
@@ -101,10 +141,15 @@ if (details.includes("demo-retracted-revenue-claim") || details.includes("demo-p
 }
 if (live[0]) {
   const detail = await readFile(path.join(detailDir, live[0].id, "index.html"), "utf8");
+  const detailUrl = `https://wujiegrowth.github.io/ai-intel-site/items/${live[0].id}/`;
   expectIncludes(detail, "已核事实", "facts");
   expectIncludes(detail, "推断", "inferences");
   expectIncludes(detail, "原分析", "analysis");
   expectIncludes(detail, live[0].sourceUrl, "source link");
+  expectIncludes(detail, `rel="canonical" href="${detailUrl}"`, "detail canonical");
+  expectIncludes(detail, `property="og:url" content="${detailUrl}"`, "detail og url");
+  expectIncludes(detail, `property="og:see_also" content="${live[0].sourceUrl}"`, "detail official link");
+  expectIncludes(detail, 'name="twitter:url"', "detail twitter url");
 }
 
 if (errors.length > 0) {

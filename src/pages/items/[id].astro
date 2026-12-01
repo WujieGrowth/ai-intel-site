@@ -18,7 +18,7 @@ const archiveHref = withBase("archive/");
 const description = model.analysis.join("");
 ---
 
-<BaseLayout title={model.title} description={description} current="archive" measure="page">
+<BaseLayout title={model.title} description={description} officialUrl={model.sourceUrl} current="archive" measure="page">
   <div class="detail">
     <nav class="crumb" aria-label="面包屑">
       <a href={archiveHref}>归档</a>

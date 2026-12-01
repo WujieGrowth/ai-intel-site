@@ -1,6 +1,7 @@
 import { LATEST_FEED_LIMIT, visibleOnSite, type PublicItem, type SiteMeta, parsePublicItem, parseSiteMeta } from "../contract/index";
 import itemsJson from "./published/items.json";
 import siteJson from "./published/site.json";
+import { compareSourceTime } from "./source-order";
 
 let cache: PublicItem[] | null = null;
 
@@ -27,9 +28,7 @@ export function getSiteMeta(): SiteMeta {
 }
 
 export function getPublishedItems(): PublicItem[] {
-  return loadPublishedItems()
-    .filter((item) => visibleOnSite(item))
-    .sort((left, right) => Date.parse(right.updatedAt) - Date.parse(left.updatedAt) || left.id.localeCompare(right.id));
+  return loadPublishedItems().filter((item) => visibleOnSite(item)).sort(compareSourceTime);
 }
 
 export function getLatestItems(): PublicItem[] {

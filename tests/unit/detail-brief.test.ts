@@ -9,7 +9,6 @@ import {
   sourceHost,
   texToUnicode,
 } from "../../src/components/detail/brief";
-import { parsePublicItem } from "../../src/contract/index";
 import type { PublicItem, SourcePublishedAt } from "../../src/contract/types";
 import { getItemById, getPublishedItems } from "../../src/data/public";
 
@@ -17,10 +16,10 @@ const POLICY = /会员|生财|收入预测|规则说明/;
 const OLD_INFERENCE = "仅凭这条元数据，不能判断买方、付款、交付或可复现性。";
 
 /**
- * The approved μ-Bench brief is locked to this record. The published window
- * rolls, so the record stays here once it leaves `items.json`.
+ * Approved μ-Bench record. Commit 76da5f8 kept it in history and dropped it from
+ * the live window, so the brief stays locked to this snapshot.
  */
-const MUBENCH_SNAPSHOT: unknown = {
+const MUBENCH_RECORD: PublicItem = {
   id: "arxiv-cs-2611-34920v1",
   title: "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
   topics: ["预印本", "语言", "人工智能"],
@@ -44,7 +43,7 @@ const MUBENCH_SNAPSHOT: unknown = {
     timezone: "Z",
     certainty: "complete",
   },
-  updatedAt: "2026-11-27T00:47:57Z",
+  updatedAt: "2026-11-30T00:39:52Z",
   coverage: {
     completeness: "partial",
     examinedCount: 1,
@@ -60,14 +59,10 @@ const MUBENCH_SNAPSHOT: unknown = {
 };
 
 function published(id: string): PublicItem {
+  if (id === MUBENCH_RECORD.id) return MUBENCH_RECORD;
   const item = getItemById(id);
-  if (item) return item;
-  if (id === "arxiv-cs-2611-34920v1") {
-    const parsed = parsePublicItem(MUBENCH_SNAPSHOT);
-    if (!parsed.ok) throw new Error(parsed.errors.join(","));
-    return parsed.value;
-  }
-  throw new Error(`missing ${id}`);
+  if (!item) throw new Error(`missing ${id}`);
+  return item;
 }
 
 function withDate(item: PublicItem, sourcePublishedAt: SourcePublishedAt, id = item.id): PublicItem {

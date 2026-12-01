@@ -123,7 +123,8 @@ export interface AcceptedWindow {
 
 /**
  * Keep accepted originals inside the same window collect writes.
- * Origin rows stay, the oldest other rows leave the live file, and every merged id stays in history.
+ * Origin rows stay. Each official news family keeps up to two newest eligible
+ * rows by source time. The oldest other rows leave the live file, and every merged id stays in history.
  */
 export function retainAcceptedWindow(
   previous: readonly PublicItem[],

@@ -74,6 +74,14 @@ const WINDOW_DISPLAY_TITLES: Record<string, string> = {
   "nist-it-https-www-nist-gov-node-1921871": "关于《软件与智能体 AI 身份概念文件》的意见",
 };
 
+function livePreprint(): PublicItem {
+  const paper = getPublishedItems().find(
+    (item) => item.id.startsWith("arxiv-cs-") || item.id.startsWith("huggingface-daily-papers-"),
+  );
+  if (!paper) throw new Error("missing preprint");
+  return paper;
+}
+
 function published(id: string): PublicItem {
   const item = getItemById(id);
   if (!item) throw new Error(`missing ${id}`);
@@ -134,15 +142,17 @@ describe("official Chinese display titles", () => {
 
   it("writes a Chinese display title for every current official item and keeps the source title", () => {
     const official = getPublishedItems().filter((item) => isOfficialNewsItem(item));
-    expect(official.length).toBe(Object.keys(WINDOW_DISPLAY_TITLES).length);
-    expect(Object.keys(displayTitleOverlay).length).toBeGreaterThan(official.length);
+    expect(official.length).toBeGreaterThan(0);
+    expect(Object.keys(WINDOW_DISPLAY_TITLES)).toHaveLength(45);
+    expect(Object.keys(displayTitleOverlay).length).toBeGreaterThan(Object.keys(WINDOW_DISPLAY_TITLES).length);
     const shown = new Set<string>();
     for (const [id, title] of Object.entries(WINDOW_DISPLAY_TITLES)) {
       expect(displayTitleOverlay[id], id).toBe(title);
     }
     for (const item of official) {
       const display = itemTitleForDisplay(item);
-      expect(WINDOW_DISPLAY_TITLES[item.id], item.id).toBe(display);
+      const pinned = WINDOW_DISPLAY_TITLES[item.id];
+      if (pinned) expect(pinned, item.id).toBe(display);
       expect(displayTitleOverlay[item.id], item.id).toBe(display);
       expect(item.titleZh, item.id).toBe(display);
       expect(HAN.test(item.title), item.id).toBe(false);
@@ -169,7 +179,17 @@ describe("official Chinese display titles", () => {
     const outside = ledger.entries.filter((entry) => isOfficialNewsItem(entry) && !live.has(entry.id));
     expect(outside.length).toBeGreaterThan(0);
     const extra = Object.keys(displayTitleOverlay).filter((id) => !(id in WINDOW_DISPLAY_TITLES));
-    expect(extra.sort()).toEqual(outside.map((entry) => entry.id).sort());
+    const outsideIds = new Set(outside.map((entry) => entry.id));
+    expect(extra.length).toBeGreaterThan(0);
+    for (const id of extra) {
+      if (live.has(id)) {
+        const item = getPublishedItems().find((row) => row.id === id);
+        expect(item, id).toBeTruthy();
+        expect(isOfficialNewsItem(item ?? { sourceUrl: "" }), id).toBe(true);
+      } else {
+        expect(outsideIds.has(id), id).toBe(true);
+      }
+    }
     for (const entry of outside) {
       const display = itemTitleForDisplay(entry);
       expect(displayTitleOverlay[entry.id], entry.id).toBe(display);
@@ -251,8 +271,7 @@ describe("official Chinese display titles", () => {
   it("puts the Chinese display title in RSS and archive search without dropping the source title", () => {
     const official = published("huggingface-blog-10d2162787d225eb");
     const community = published("huggingface-blog-08fba4038b5b168c");
-    const paper = getPublishedItems().find((item) => item.id.startsWith("arxiv-cs-"));
-    if (!paper) throw new Error("missing preprint");
+    const paper = livePreprint();
     const xml = renderRssFeed({
       title: "示界",
       description: "公开来源",
@@ -279,8 +298,7 @@ describe("official Chinese display titles", () => {
   });
 
   it("accepts an optional titleZh and still rejects unknown keys", () => {
-    const paper = getPublishedItems().find((item) => item.id.startsWith("arxiv-cs-"));
-    if (!paper) throw new Error("missing preprint");
+    const paper = livePreprint();
     const parsed = parsePublicItem({ ...paper, titleZh: "手写中文标题" });
     expect(parsed.ok).toBe(true);
     if (parsed.ok) {

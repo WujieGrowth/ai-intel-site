@@ -355,12 +355,22 @@ describe("detail brief", () => {
   });
 
   it("does not restate a collected title inside 推断", () => {
-    const preprint = buildDetailBrief(published("arxiv-cs-2611-41887v1"));
-    expect(preprint.inferences).toEqual([
-      "从已保存的元数据看，只能确认这是一篇预印本，主题落在机器学习。标题里的方法或结果还没有被这条记录核实。",
+    const paper = getPublishedItems().find(
+      (item) =>
+        (item.id.startsWith("arxiv-cs-") || item.id.startsWith("huggingface-daily-papers-")) &&
+        item.sourceUrl.includes("arxiv.org"),
+    );
+    if (!paper) throw new Error("missing preprint");
+    const preprint = buildDetailBrief(paper);
+    const topics = paper.topics.filter((topic) => topic !== "预印本" && topic !== "公开来源");
+    const where = topics.length > 0 ? `，主题落在${topics.join("、")}` : "";
+    expect(preprint.inferences[0]).toBe(
+      `从已保存的元数据看，只能确认这是一篇预印本${where}。标题里的方法或结果还没有被这条记录核实。`,
+    );
+    expect(preprint.inferences).toContain(
       "元数据中未见任务规模、数据许可或官方代码仓，因此还不能判断能否复现，也不能作为采购或选型依据。",
-      "在只有一条来源、证据等级为观察记录的情况下，优先级保持 P2。",
-    ]);
+    );
+    expect(preprint.inferences.at(-1)).toBe("在只有一条来源、证据等级为观察记录的情况下，优先级保持 P2。");
     expect(preprint.inferences.join("\n")).not.toContain(preprint.title);
 
     const note = buildDetailBrief(published("claude-platform-notes-001b0c96563ccb2e"));

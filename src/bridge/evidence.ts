@@ -5,7 +5,7 @@ import { isAllowedFetchUrl } from "../contract/ssrf";
  * Public originals a reviewed handoff may cite.
  * Exact hosts only. This is not a fetch allowlist, and Actions does not request these URLs.
  * Redirects are not followed: the submitted host must already be the canonical one.
- * github.io is not a wildcard, and news.ycombinator.com is not a citation host.
+ * github.io is not a wildcard. news.ycombinator.com cites only /item?id=<digits>.
  */
 export const PUBLIC_EVIDENCE_HOSTS = [
   "x.com",
@@ -21,6 +21,7 @@ export const PUBLIC_EVIDENCE_HOSTS = [
   "www.anthropic.com",
   "careersatdoordash.com",
   "geohot.github.io",
+  "news.ycombinator.com",
 ] as const;
 
 export type EvidenceHost = (typeof PUBLIC_EVIDENCE_HOSTS)[number];
@@ -33,6 +34,8 @@ const X_ACCOUNT = /^[A-Za-z0-9_]{2,15}$/;
 const X_STATUS = /^\d{5,20}$/;
 const NIST_YEAR = /^\d{4}$/;
 const NIST_MONTH = /^(?:0[1-9]|1[0-2])$/;
+/** Positive decimal item id. No leading zero, so one discussion has one spelling. */
+const HN_ITEM_ID = /^[1-9]\d{0,15}$/;
 
 export function evidenceHost(raw: string): string | null {
   const canonical = canonicalPublicEvidenceUrl(raw);
@@ -41,8 +44,9 @@ export function evidenceHost(raw: string): string | null {
 }
 
 /**
- * Canonical citation. Tracking queries are removed. Any other query is refused.
- * A section id is kept. The result is null when the host or path is not allowed.
+ * Canonical citation. Tracking queries are removed. Any other query is refused,
+ * except a single numeric `id` on a Hacker News item. A section id is kept on
+ * other hosts. Hacker News keeps no fragment. Null when the host or path is not allowed.
  */
 export function canonicalPublicEvidenceUrl(raw: string): string | null {
   if (typeof raw !== "string") return null;
@@ -59,11 +63,19 @@ export function canonicalPublicEvidenceUrl(raw: string): string | null {
   const host = url.hostname.toLowerCase().replace(/\.+$/, "");
   if (!isEvidenceHost(host)) return null;
   stripTrackingParams(url);
-  if ([...url.searchParams.keys()].length > 0) return null;
-  if (url.hash !== "" && !SECTION_HASH.test(url.hash)) return null;
+  const hackerNewsId = host === "news.ycombinator.com" ? hackerNewsItemId(url) : null;
+  if (host === "news.ycombinator.com") {
+    if (hackerNewsId === null || url.hash !== "") return null;
+  } else if ([...url.searchParams.keys()].length > 0 || (url.hash !== "" && !SECTION_HASH.test(url.hash))) {
+    return null;
+  }
   url.protocol = "https:";
   url.hostname = host;
   url.port = "";
+  if (hackerNewsId !== null) {
+    url.search = `?id=${hackerNewsId}`;
+    url.hash = "";
+  }
   if (url.pathname.length > 1) url.pathname = url.pathname.replace(/\/+$/, "");
   if (!pathAllowed(host, url)) return null;
   const canonical = url.toString();
@@ -97,6 +109,8 @@ export function evidenceTopics(host: string, url: string): string[] {
     case "careersatdoordash.com":
     case "geohot.github.io":
       return ["官方博客"];
+    case "news.ycombinator.com":
+      return ["讨论"];
     default:
       return ["官方博客"];
   }
@@ -134,6 +148,8 @@ function pathAllowed(host: EvidenceHost, url: URL): boolean {
       return underBlog(parts, false);
     case "geohot.github.io":
       return underBlog(parts, true);
+    case "news.ycombinator.com":
+      return parts.length === 1 && parts[0] === "item";
     default: {
       const unreachable: never = host;
       return unreachable;
@@ -182,6 +198,16 @@ function underBlog(parts: readonly string[], allowHtml: boolean): boolean {
 
 function slugs(parts: readonly string[]): boolean {
   return parts.every((part) => SLUG.test(part));
+}
+
+/** Exactly one `id` parameter, already decoded, digits only. */
+function hackerNewsItemId(url: URL): string | null {
+  const keys = [...url.searchParams.keys()];
+  if (keys.length !== 1 || keys[0] !== "id") return null;
+  const values = url.searchParams.getAll("id");
+  const id = values[0] ?? "";
+  if (values.length !== 1 || !HN_ITEM_ID.test(id)) return null;
+  return id;
 }
 
 /** Encoded separators, backslashes, and dot segments are not stable public paths. */

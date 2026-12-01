@@ -1,5 +1,353 @@
 [
   {
+    "id": "origin-1e3d97e0e7cfaeb9",
+    "title": "Marc Lou 对比其通讯工具与网站分析产品的增长差异",
+    "topics": [
+      "公开帖"
+    ],
+    "priority": "P2",
+    "facts": [
+      "2026年11月26日，X 用户 @marclou 发帖，自称其通讯产品 MailCheap 为每月经常性收入 3,500 美元，网站分析产品 DataFast 为 28,000 美元。",
+      "作者称，通讯产品对用户是业务刚需，MailCheap 为保障送达率会拒绝约一半发信人，转化更高；网站分析则被视为“锦上添花”，转化更低。",
+      "作者还称，DataFast 用了 10 个月才达到 MailCheap 用 1.5 个月达到的阶段。上述收入与周期数字均来自作者自述，未经独立账目核实。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。",
+      "没有观看视频，也不根据帖子推断视频里的具体内容。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "X · @marclou",
+    "sourceUrl": "https://x.com/marclou/status/2125919752631796083",
+    "sourcePublishedAt": {
+      "raw": "2026-11-26T11:49:01.000Z",
+      "year": 2026,
+      "month": 11,
+      "day": 26,
+      "time": "11:49",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-01T10:03:22Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-5c5d4fa018d465ea",
+    "title": "有帖文称用 Claude 和低成本芯片读取吉普车发动机电脑",
+    "topics": [
+      "公开帖"
+    ],
+    "priority": "P2",
+    "facts": [
+      "2026年11月26日，X 用户 @gregisenberg 发帖称，有人通过约 3 美元的芯片让 Claude 读取一辆 1994 年 Jeep 的发动机电脑。",
+      "帖文还称该方案找出了车辆反复无法通过尾气检测的原因，当事人表示后来已通过，全部零件约 15 美元，并说项目在 GitHub 上免费公开。",
+      "本条只依据帖文文字核实；帖内附有视频，本轮未观看，帖文也未给出可核对的 GitHub 地址。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。",
+      "没有观看视频，也不根据帖子推断视频里的具体内容。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "X · @gregisenberg",
+    "sourceUrl": "https://x.com/gregisenberg/status/2126004403052445733",
+    "sourcePublishedAt": {
+      "raw": "2026-11-26T17:25:23.000Z",
+      "year": 2026,
+      "month": 11,
+      "day": 26,
+      "time": "17:25",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-01T10:03:22Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-5f8b02eab42edd81",
+    "title": "DoorDash 称解耦搜索接地层在查询意图任务上把搜索成本降低逾 98%",
+    "topics": [
+      "官方博客"
+    ],
+    "priority": "P2",
+    "facts": [
+      "DoorDash 工程博客于 2026年10月29日发布文章，介绍名为 Decoupled Search Grounding（DSG）的共享搜索网关；页面未写更精确时刻。",
+      "文中称在 7,988 条一般非食品零售查询和 2,335 条合成长尾查询上，DSG 准确率与原生搜索相当或略高，同时搜索成本降低超过 98%；所列成本只含搜索服务商费用，不含模型推理。",
+      "文中给出零售集数字：原生搜索准确率 93.40%、每千次成本 7.90 美元，DSG 为 93.90%、0.110 美元。",
+      "文中也写到，在偏重时效的 FreshQA 上，原生搜索在全部五个被测模型上优于 DSG，并指出第三方服务商价格变动可能改变这一权衡。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "DoorDash 工程博客",
+    "sourceUrl": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+    "sourcePublishedAt": {
+      "raw": "October 29, 2026",
+      "year": 2026,
+      "month": 10,
+      "day": 29,
+      "time": null,
+      "timezone": null,
+      "certainty": "date-only"
+    },
+    "updatedAt": "2026-12-01T10:03:22Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-7e05f18a131f6778",
+    "title": "Anthropic 发布联合创始人访谈视频",
+    "topics": [
+      "公开帖"
+    ],
+    "priority": "P2",
+    "facts": [
+      "Anthropic 官方 X 账号发布了一条公开帖。",
+      "本条只记录这条公开帖，不描述视频里的具体内容。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。",
+      "没有观看视频，也不根据帖子推断视频里的具体内容。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Anthropic",
+    "sourceUrl": "https://x.com/AnthropicAI/status/2123822989154369958",
+    "sourcePublishedAt": {
+      "raw": "2026-11-20T16:57:13Z",
+      "year": 2026,
+      "month": 11,
+      "day": 20,
+      "time": "16:57",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-01T10:03:22Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-b047ad9d12e5685d",
+    "title": "Greg Isenberg 公开列出 47 个去订阅的 AI 产品构想",
+    "topics": [
+      "公开帖"
+    ],
+    "priority": "P2",
+    "facts": [
+      "2026年11月28日，X 用户 @gregisenberg 发帖称，常见做法是把已有人喜欢的产品去掉订阅制，并用 AI 代理来做。",
+      "该帖列出了 47 个一次性付费或按次付费的产品构想，并分别对照了现有订阅产品。",
+      "作者还写道，这类现有公司已花多年验证需求，但去掉月费是否可行仍取决于具体品类。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。",
+      "没有观看视频，也不根据帖子推断视频里的具体内容。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "X · @gregisenberg",
+    "sourceUrl": "https://x.com/gregisenberg/status/2126701240675443159",
+    "sourcePublishedAt": {
+      "raw": "2026-11-28T15:34:22.000Z",
+      "year": 2026,
+      "month": 11,
+      "day": 28,
+      "time": "15:34",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-01T10:03:22Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-b572f883affd64e6",
+    "title": "George Hotz 发文称 Astra 6.2 在编程微操上首次超过他",
+    "topics": [
+      "官方博客"
+    ],
+    "priority": "P2",
+    "facts": [
+      "博文标题为 AI is Now Smarter than Me，页面标注日期为 2026年11月30日，未写具体时刻。",
+      "作者称 Astra 6.2 是他首次见到在小段代码编写上超过自己的模型，并称在某课程第一周 10-411 作业中，该模型是唯一通过全部隐藏测试的，代码长度约为 Kimi、Opus 或 GLM 的三分之一。",
+      "作者又称 Gemini Neon 是第一个能在 GPU kernel 编写上超过他的模型，并称曾用 Fable 5.2 调度多个 Opus，开发基于 tinygrad、用于托管 freegpt 聚会的服务器。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "George Hotz 博客",
+    "sourceUrl": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+    "sourcePublishedAt": {
+      "raw": "Nov 30, 2026",
+      "year": 2026,
+      "month": 11,
+      "day": 30,
+      "time": null,
+      "timezone": null,
+      "certainty": "date-only"
+    },
+    "updatedAt": "2026-12-01T10:03:22Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-be0aed2f51056a6d",
+    "title": "Google 官方博客介绍 Gemini 4 Neon",
+    "topics": [
+      "官方博客"
+    ],
+    "priority": "P2",
+    "facts": [
+      "Google 官方博客介绍 Gemini 4 Neon，面向软件工程、知识工作与科学流程。",
+      "具体能力与价格以原文为准，本条不摘录数字。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Google",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
+    "sourcePublishedAt": {
+      "raw": "2026-11-18",
+      "year": 2026,
+      "month": 11,
+      "day": 18,
+      "time": null,
+      "timezone": null,
+      "certainty": "date-only"
+    },
+    "updatedAt": "2026-12-01T10:03:22Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-dfc91019372e0a63",
+    "title": "Marc Lou 宣布黑客松现金奖池增至 15 万美元",
+    "topics": [
+      "公开帖"
+    ],
+    "priority": "P2",
+    "facts": [
+      "2026年11月27日，X 用户 @marclou 发帖称，其主办的黑客松现金奖池由 10 万美元增至 15 万美元，并称 @higgsfield_ai 为黑色星期五追加了 5 万美元。",
+      "该帖列出的现金奖金为第 1 名 45,000 美元、第 2 名 30,000 美元、第 3 名 15,000 美元，第 10 名仍有 7,500 美元，目标仍是做出最赚钱的生意。",
+      "作者称当时可免费参加，且还剩 19 天。截止日期与报名规则应以主办方页面为准，本条证据仅限该则帖文。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。",
+      "没有观看视频，也不根据帖子推断视频里的具体内容。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "X · @marclou",
+    "sourceUrl": "https://x.com/marclou/status/2126331968292102498",
+    "sourcePublishedAt": {
+      "raw": "2026-11-27T15:07:01.000Z",
+      "year": 2026,
+      "month": 11,
+      "day": 27,
+      "time": "15:07",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-01T10:03:22Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
     "id": "arxiv-cs-2611-41887v1",
     "title": "Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms",
     "topics": [
@@ -3104,353 +3452,6 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "nist-it-https-www-nist-gov-node-1922036",
-    "title": "Draft 5G White Paper Now Available: False Base Station",
-    "topics": [
-      "标准"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Draft 5G White Paper Now Available: False Base Station",
-      "作者：来源未提供",
-      "来源页：https://www.nist.gov/news-events/news/2026/09/draft-5g-white-paper-now-available-false-base-station"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是NIST的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。条目标题链到 NIST。由美国联邦政府雇员完成的作品通常属于公有领域。",
-    "sourceName": "NIST",
-    "sourceUrl": "https://www.nist.gov/news-events/news/2026/09/draft-5g-white-paper-now-available-false-base-station",
-    "sourcePublishedAt": {
-      "raw": "Wed, 30 Sep 2026 12:00:00 +0000",
-      "year": 2026,
-      "month": 9,
-      "day": 30,
-      "time": "12:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-01T09:48:25Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "nist-it-https-www-nist-gov-node-1922431",
-    "title": "NIST Publishes Reports on Open Radio Access Network (O-RAN) Security",
-    "topics": [
-      "标准"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：NIST Publishes Reports on Open Radio Access Network (O-RAN) Security",
-      "作者：来源未提供",
-      "来源页：https://www.nist.gov/news-events/news/2026/10/nist-publishes-reports-open-radio-access-network-o-ran-security"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是NIST的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。条目标题链到 NIST。由美国联邦政府雇员完成的作品通常属于公有领域。",
-    "sourceName": "NIST",
-    "sourceUrl": "https://www.nist.gov/news-events/news/2026/10/nist-publishes-reports-open-radio-access-network-o-ran-security",
-    "sourcePublishedAt": {
-      "raw": "Thu, 08 Oct 2026 12:00:00 +0000",
-      "year": 2026,
-      "month": 10,
-      "day": 8,
-      "time": "12:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-01T09:48:25Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "origin-1e3d97e0e7cfaeb9",
-    "title": "Marc Lou 对比其通讯工具与网站分析产品的增长差异",
-    "topics": [
-      "公开帖"
-    ],
-    "priority": "P2",
-    "facts": [
-      "2026年11月26日，X 用户 @marclou 发帖，自称其通讯产品 MailCheap 为每月经常性收入 3,500 美元，网站分析产品 DataFast 为 28,000 美元。",
-      "作者称，通讯产品对用户是业务刚需，MailCheap 为保障送达率会拒绝约一半发信人，转化更高；网站分析则被视为“锦上添花”，转化更低。",
-      "作者还称，DataFast 用了 10 个月才达到 MailCheap 用 1.5 个月达到的阶段。上述收入与周期数字均来自作者自述，未经独立账目核实。"
-    ],
-    "inferences": [
-      "仅凭公开原文，不能判断买方、付款或交付。",
-      "没有观看视频，也不根据帖子推断视频里的具体内容。"
-    ],
-    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
-    "sourceName": "X · @marclou",
-    "sourceUrl": "https://x.com/marclou/status/2125919752631796083",
-    "sourcePublishedAt": {
-      "raw": "2026-11-26T11:49:01.000Z",
-      "year": 2026,
-      "month": 11,
-      "day": 26,
-      "time": "11:49",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-01T08:13:11Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过公开原文，没有把会员摘要当作事实。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
-    }
-  },
-  {
-    "id": "origin-5c5d4fa018d465ea",
-    "title": "有帖文称用 Claude 和低成本芯片读取吉普车发动机电脑",
-    "topics": [
-      "公开帖"
-    ],
-    "priority": "P2",
-    "facts": [
-      "2026年11月26日，X 用户 @gregisenberg 发帖称，有人通过约 3 美元的芯片让 Claude 读取一辆 1994 年 Jeep 的发动机电脑。",
-      "帖文还称该方案找出了车辆反复无法通过尾气检测的原因，当事人表示后来已通过，全部零件约 15 美元，并说项目在 GitHub 上免费公开。",
-      "本条只依据帖文文字核实；帖内附有视频，本轮未观看，帖文也未给出可核对的 GitHub 地址。"
-    ],
-    "inferences": [
-      "仅凭公开原文，不能判断买方、付款或交付。",
-      "没有观看视频，也不根据帖子推断视频里的具体内容。"
-    ],
-    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
-    "sourceName": "X · @gregisenberg",
-    "sourceUrl": "https://x.com/gregisenberg/status/2126004403052445733",
-    "sourcePublishedAt": {
-      "raw": "2026-11-26T17:25:23.000Z",
-      "year": 2026,
-      "month": 11,
-      "day": 26,
-      "time": "17:25",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-01T08:13:11Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过公开原文，没有把会员摘要当作事实。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
-    }
-  },
-  {
-    "id": "origin-7e05f18a131f6778",
-    "title": "Anthropic 发布联合创始人访谈视频",
-    "topics": [
-      "公开帖"
-    ],
-    "priority": "P2",
-    "facts": [
-      "Anthropic 官方 X 账号发布了一条公开帖。",
-      "本条只记录这条公开帖，不描述视频里的具体内容。"
-    ],
-    "inferences": [
-      "仅凭公开原文，不能判断买方、付款或交付。",
-      "没有观看视频，也不根据帖子推断视频里的具体内容。"
-    ],
-    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
-    "sourceName": "Anthropic",
-    "sourceUrl": "https://x.com/AnthropicAI/status/2123822989154369958",
-    "sourcePublishedAt": {
-      "raw": "2026-11-20T16:57:13Z",
-      "year": 2026,
-      "month": 11,
-      "day": 20,
-      "time": "16:57",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-01T08:13:11Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过公开原文，没有把会员摘要当作事实。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
-    }
-  },
-  {
-    "id": "origin-b047ad9d12e5685d",
-    "title": "Greg Isenberg 公开列出 47 个去订阅的 AI 产品构想",
-    "topics": [
-      "公开帖"
-    ],
-    "priority": "P2",
-    "facts": [
-      "2026年11月28日，X 用户 @gregisenberg 发帖称，常见做法是把已有人喜欢的产品去掉订阅制，并用 AI 代理来做。",
-      "该帖列出了 47 个一次性付费或按次付费的产品构想，并分别对照了现有订阅产品。",
-      "作者还写道，这类现有公司已花多年验证需求，但去掉月费是否可行仍取决于具体品类。"
-    ],
-    "inferences": [
-      "仅凭公开原文，不能判断买方、付款或交付。",
-      "没有观看视频，也不根据帖子推断视频里的具体内容。"
-    ],
-    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
-    "sourceName": "X · @gregisenberg",
-    "sourceUrl": "https://x.com/gregisenberg/status/2126701240675443159",
-    "sourcePublishedAt": {
-      "raw": "2026-11-28T15:34:22.000Z",
-      "year": 2026,
-      "month": 11,
-      "day": 28,
-      "time": "15:34",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-01T08:13:11Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过公开原文，没有把会员摘要当作事实。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
-    }
-  },
-  {
-    "id": "origin-be0aed2f51056a6d",
-    "title": "Google 官方博客介绍 Gemini 4 Neon",
-    "topics": [
-      "官方博客"
-    ],
-    "priority": "P2",
-    "facts": [
-      "Google 官方博客介绍 Gemini 4 Neon，面向软件工程、知识工作与科学流程。",
-      "具体能力与价格以原文为准，本条不摘录数字。"
-    ],
-    "inferences": [
-      "仅凭公开原文，不能判断买方、付款或交付。"
-    ],
-    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
-    "sourceName": "Google",
-    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
-    "sourcePublishedAt": {
-      "raw": "2026-11-18",
-      "year": 2026,
-      "month": 11,
-      "day": 18,
-      "time": null,
-      "timezone": null,
-      "certainty": "date-only"
-    },
-    "updatedAt": "2026-12-01T08:13:11Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过公开原文，没有把会员摘要当作事实。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
-    }
-  },
-  {
-    "id": "origin-dfc91019372e0a63",
-    "title": "Marc Lou 宣布黑客松现金奖池增至 15 万美元",
-    "topics": [
-      "公开帖"
-    ],
-    "priority": "P2",
-    "facts": [
-      "2026年11月27日，X 用户 @marclou 发帖称，其主办的黑客松现金奖池由 10 万美元增至 15 万美元，并称 @higgsfield_ai 为黑色星期五追加了 5 万美元。",
-      "该帖列出的现金奖金为第 1 名 45,000 美元、第 2 名 30,000 美元、第 3 名 15,000 美元，第 10 名仍有 7,500 美元，目标仍是做出最赚钱的生意。",
-      "作者称当时可免费参加，且还剩 19 天。截止日期与报名规则应以主办方页面为准，本条证据仅限该则帖文。"
-    ],
-    "inferences": [
-      "仅凭公开原文，不能判断买方、付款或交付。",
-      "没有观看视频，也不根据帖子推断视频里的具体内容。"
-    ],
-    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
-    "sourceName": "X · @marclou",
-    "sourceUrl": "https://x.com/marclou/status/2126331968292102498",
-    "sourcePublishedAt": {
-      "raw": "2026-11-27T15:07:01.000Z",
-      "year": 2026,
-      "month": 11,
-      "day": 27,
-      "time": "15:07",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-01T08:13:11Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过公开原文，没有把会员摘要当作事实。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
     }
   }
 ]

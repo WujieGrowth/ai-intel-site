@@ -1,5 +1,6 @@
 import { matchesFilters } from "../contract/filter";
 import { matchesQuery } from "../contract/search";
+import { highlightTitles, presentResults } from "./feed-present";
 
 /**
  * Full-text search over cards already in the HTML. Call this after bindFilters()
@@ -11,12 +12,10 @@ export function bindSearch(root: ParentNode = document): void {
   if (!scope) return;
   const input = scope.querySelector<HTMLInputElement>("input[data-search]");
   if (!input) return;
-  const empty = scope.querySelector<HTMLElement>("[data-empty]");
-  const count = scope.querySelector<HTMLElement>("[data-count]");
   const cards = [...scope.querySelectorAll<HTMLElement>("[data-card]")];
   const topicButtons = [...scope.querySelectorAll<HTMLButtonElement>("button[data-topic]")];
   const priorityButtons = [...scope.querySelectorAll<HTMLButtonElement>("button[data-priority]")];
-  const resetButton = scope.querySelector<HTMLButtonElement>("[data-reset]");
+  const resetButtons = [...scope.querySelectorAll<HTMLButtonElement>("[data-reset]")];
 
   input.value = new URLSearchParams(window.location.search).get("q") ?? "";
 
@@ -33,8 +32,8 @@ export function bindSearch(root: ParentNode = document): void {
       card.hidden = !show;
       if (show) visible += 1;
     }
-    if (empty) empty.hidden = visible !== 0;
-    if (count) count.textContent = `显示 ${visible} / ${cards.length}`;
+    presentResults(scope, visible, cards.length, query);
+    highlightTitles(cards, query);
     writeSearchQuery(query);
   };
 
@@ -42,10 +41,12 @@ export function bindSearch(root: ParentNode = document): void {
   input.addEventListener("search", render);
   for (const button of topicButtons) button.addEventListener("click", render);
   for (const button of priorityButtons) button.addEventListener("click", render);
-  resetButton?.addEventListener("click", () => {
-    input.value = "";
-    render();
-  });
+  for (const resetButton of resetButtons) {
+    resetButton.addEventListener("click", () => {
+      input.value = "";
+      render();
+    });
+  }
   render();
 }
 

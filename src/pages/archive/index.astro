@@ -1,17 +1,564 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import ItemList from "../../components/feed/ItemList.astro";
+import { withBase } from "../../lib/paths";
 import { getPublishedItems } from "../../data/public";
+import {
+  ARCHIVE_PAGE_SIZE,
+  archiveCountText,
+  displayTitle,
+  emptyCopy,
+  groupForArchive,
+  orderedTopics,
+  pageCount,
+  pageStatus,
+  searchableTitle,
+} from "./_present";
 
 const items = getPublishedItems();
+const topics = orderedTopics(items.flatMap((item) => item.topics));
+const groups = groupForArchive(items);
+const total = items.length;
+const pages = pageCount(total);
+const countText = archiveCountText({ page: 1, filtered: total, windowTotal: total, query: "" });
+const statusText = pageStatus(1, pages);
+const archiveHref = withBase("archive/");
+let position = 0;
+const rendered = groups.map((group) => {
+  const entries = group.entries.map((entry) => {
+    const offpage = position >= ARCHIVE_PAGE_SIZE;
+    position += 1;
+    return { ...entry, offpage, display: displayTitle(entry.item.title) };
+  });
+  return {
+    ...group,
+    entries,
+    offpage: entries.every((entry) => entry.offpage),
+    visibleCount: entries.filter((entry) => !entry.offpage).length,
+  };
+});
+const pageNumbers = Array.from({ length: pages }, (_, index) => index + 1);
 ---
 
 <BaseLayout
   title="归档"
-  description="示界归档列出当前已发布的公开来源条目，没有分页。生财AI情报不在这个列表里。"
+  description="按日分组列出本窗已发布的公开来源条目，每页 20 条。会员内容不在此列。"
   current="archive"
 >
-  <h1>归档</h1>
-  <p class="lede">归档列出当前已发布的公开来源条目，没有分页。这里不是生财AI情报。</p>
-  <ItemList items={items} catalogEmptyText="公开目录里还没有已发布的示例。" />
+  <div class="archive">
+    <h1 class="archive-intro">本窗已发布的公开来源条目，按日分组。会员内容不在此列。</h1>
+    {total === 0 ? (
+      <p class="archive-catalog-empty">本窗还没有已发布的公开来源条目。</p>
+    ) : (
+      <div data-filter-root data-page-size={ARCHIVE_PAGE_SIZE}>
+        <div class="archive-filters">
+          <div class="archive-filter-row">
+            <div class="archive-search" role="search">
+              <label class="visually-hidden" for="published-search">搜索</label>
+              <input
+                id="published-search"
+                type="search"
+                name="q"
+                data-search
+                placeholder="搜索标题、作者或来源"
+                autocomplete="off"
+                spellcheck="false"
+                aria-controls="published-items"
+              />
+            </div>
+            <div class="archive-priorities" role="group" aria-label="优先级">
+              <button type="button" data-priority="all" aria-pressed="true">全部</button>
+              <button type="button" data-priority="P0" aria-pressed="false">P0</button>
+              <button type="button" data-priority="P1" aria-pressed="false">P1</button>
+              <button type="button" data-priority="P2" aria-pressed="false">P2</button>
+              <button type="button" data-reset>重置</button>
+            </div>
+          </div>
+          <div class="archive-topic-filters" role="group" aria-label="主题">
+            <button type="button" data-topic="all" aria-pressed="true">全部</button>
+            {topics.map((topic) => (
+              <button type="button" data-topic={topic} aria-pressed="false">{topic}</button>
+            ))}
+          </div>
+        </div>
+
+        <p class="archive-count" data-count aria-live="polite">{countText}</p>
+
+        <div class="archive-empty" data-empty hidden>
+          <h2>没有找到相符的条目</h2>
+          <p data-empty-copy>{emptyCopy("", total)}</p>
+          <div class="archive-empty-actions">
+            <button type="button" data-empty-clear>清除搜索</button>
+            <a href={archiveHref}>查看归档</a>
+          </div>
+        </div>
+
+        <div id="published-items" class="archive-list" data-archive-list>
+          {rendered.map((group) => (
+            <section class="archive-day" data-day={group.dayKey} hidden={group.offpage}>
+              <div class="archive-day-head">
+                <h2>{group.label}</h2>
+                <p class="archive-day-count" data-day-count>{group.visibleCount} 条</p>
+              </div>
+              {group.entries.map((entry) => (
+                <article
+                  class="archive-row"
+                  data-card
+                  data-id={entry.item.id}
+                  data-priority={entry.item.priority}
+                  data-topics={entry.item.topics.join(",")}
+                  data-title={searchableTitle(entry.item.title)}
+                  data-source-name={entry.item.sourceName}
+                  data-facts={JSON.stringify(entry.item.facts)}
+                  data-analysis={entry.item.analysis}
+                  hidden={entry.offpage}
+                >
+                  <p class="archive-priority" data-level={entry.item.priority}>{entry.item.priority}</p>
+                  <p class="archive-source">{entry.item.sourceName}</p>
+                  <div class="archive-main">
+                    <h3 class="archive-title">
+                      <a href={withBase(`items/${entry.item.id}/`)} data-display-title={entry.display}>{entry.display}</a>
+                    </h3>
+                    {entry.item.topics.length > 0 && <p class="archive-topics-line">{entry.item.topics.join(" · ")}</p>}
+                  </div>
+                  <p class="archive-time">
+                    {entry.stamp.timeLabel ? (
+                      <time datetime={entry.item.sourcePublishedAt.raw ?? undefined}>{entry.stamp.timeLabel}</time>
+                    ) : (
+                      <span class="visually-hidden">{entry.stamp.timeNote}</span>
+                    )}
+                  </p>
+                </article>
+              ))}
+            </section>
+          ))}
+        </div>
+
+        <nav class="archive-pager" data-pager aria-label="分页">
+          <p class="archive-page-status" data-page-status>{statusText}</p>
+          <div class="archive-pages" data-page-links>
+            {pageNumbers.map((number) => (
+              <a href={number === 1 ? "?" : `?page=${number}`} data-page={number} aria-current={number === 1 ? "page" : undefined}>{number}</a>
+            ))}
+            {pages > 1 && <a href="?page=2" data-page="2">下一页</a>}
+          </div>
+        </nav>
+      </div>
+    )}
+  </div>
 </BaseLayout>
+
+<script>
+  import { bindFilters } from "../../scripts/filter-ui";
+  import { bindSearch } from "../../scripts/search-ui";
+  import { bindArchivePager } from "./_pager";
+
+  bindFilters();
+  bindSearch();
+  bindArchivePager();
+</script>
+
+<style>
+  :global(main:has(.archive)) {
+    width: min(var(--max-archive, 52rem), calc(100% - 4rem));
+  }
+
+  .archive {
+    min-width: 0;
+    color: var(--ink);
+    font-family: var(--sans);
+    letter-spacing: normal;
+  }
+
+  .archive-intro {
+    margin: 0;
+    max-width: none;
+    color: var(--ink-soft);
+    font-family: var(--sans);
+    font-size: 0.8125rem;
+    font-weight: 400;
+    letter-spacing: normal;
+    line-height: 1.6;
+  }
+
+  .archive p,
+  .archive h2,
+  .archive h3 {
+    margin: 0;
+  }
+
+  .archive-filters {
+    margin-top: 1.5rem;
+  }
+
+  .archive-filter-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 1.5rem;
+  }
+
+  .archive-search {
+    position: relative;
+    flex: 1 1 18rem;
+    min-width: 0;
+    max-width: 24rem;
+  }
+
+  .archive-search input {
+    width: 100%;
+    min-height: var(--hit);
+    padding: 0.35rem 0;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    border-radius: var(--radius, 0);
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.875rem;
+    letter-spacing: normal;
+    appearance: none;
+  }
+
+  .archive-search input::placeholder {
+    color: var(--ink-faint, var(--ink-soft));
+    opacity: 1;
+  }
+
+  .archive-priorities,
+  .archive-topic-filters,
+  .archive-pages {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .archive-priorities {
+    justify-content: flex-end;
+    margin-left: auto;
+    gap: 0.1rem;
+  }
+
+  .archive-topic-filters {
+    gap: 0.1rem 0.2rem;
+    margin-top: 0.15rem;
+  }
+
+  .archive button {
+    min-height: var(--hit);
+    max-width: 100%;
+    padding: 0 0.55rem;
+    border: 0;
+    border-bottom: 1px solid transparent;
+    border-radius: var(--radius, 0);
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.875rem;
+    letter-spacing: normal;
+    cursor: pointer;
+  }
+
+  .archive button[aria-pressed="true"] {
+    color: var(--accent, var(--ink));
+    border-bottom-color: var(--accent, var(--ink));
+  }
+
+  .archive [data-reset] {
+    color: var(--ink-soft);
+  }
+
+  .archive-count {
+    margin-top: 0.85rem;
+    color: var(--ink-faint, var(--ink-soft));
+    font-size: 0.75rem;
+  }
+
+  .archive-day + .archive-day {
+    margin-top: 2rem;
+  }
+
+  .archive-day-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--ink);
+  }
+
+  .archive-day-head h2 {
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: normal;
+    line-height: 1.3;
+  }
+
+  .archive-day-count {
+    color: var(--ink-faint, var(--ink-soft));
+    font-family: var(--sans);
+    font-size: 0.75rem;
+    font-weight: 400;
+  }
+
+  .archive-row {
+    display: grid;
+    grid-template-columns: 2.5rem 9.75rem minmax(0, 1fr) 3rem;
+    column-gap: 1.25rem;
+    align-items: baseline;
+    padding: 1.35rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .archive-priority,
+  .archive-source,
+  .archive-time {
+    font-size: 0.875rem;
+  }
+
+  .archive-priority[data-level="P0"],
+  .archive-priority[data-level="P1"] {
+    color: var(--accent, var(--ink));
+    font-weight: 700;
+  }
+
+  .archive-priority[data-level="P2"] {
+    color: var(--ink-faint, var(--ink-soft));
+    font-weight: 400;
+  }
+
+  .archive-source {
+    color: var(--ink);
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .archive-title {
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: normal;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+
+  .archive-title a {
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .archive-title a:hover {
+    color: var(--link-hover, var(--ink));
+  }
+
+  .archive-topics-line {
+    margin-top: 0.3rem;
+    color: var(--ink-soft);
+    font-size: 0.75rem;
+    line-height: 1.5;
+  }
+
+  .archive-time {
+    position: relative;
+    color: var(--ink-faint, var(--ink-soft));
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  .archive :global(mark.query-hit) {
+    background: var(--accent, var(--ink));
+    color: var(--on-accent, var(--bg));
+    padding: 0 0.05em;
+  }
+
+  .archive :global([hidden]) {
+    display: none !important;
+  }
+
+  .archive-empty {
+    margin-top: 2.75rem;
+  }
+
+  .archive-empty h2 {
+    margin: 0;
+    max-width: none;
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 1.65rem;
+    font-weight: 700;
+    letter-spacing: normal;
+    line-height: 1.35;
+  }
+
+  .archive-empty p {
+    max-width: 34rem;
+    margin-top: 0.95rem;
+    color: var(--ink-soft);
+    font-size: 0.9375rem;
+    line-height: 1.65;
+  }
+
+  .archive-empty-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+  }
+
+  .archive-empty-actions button,
+  .archive-empty-actions a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: var(--hit);
+    padding: 0 1.05rem;
+    border-radius: var(--radius, 0);
+    font-size: 0.875rem;
+    letter-spacing: normal;
+    text-decoration: none;
+  }
+
+  .archive-empty-actions button {
+    border: 1px solid var(--accent, var(--ink));
+    background: var(--accent, var(--ink));
+    color: var(--on-accent, var(--bg));
+  }
+
+  .archive-empty-actions button:hover {
+    border-color: var(--link-hover, var(--ink));
+    background: var(--link-hover, var(--ink));
+    color: var(--on-accent, var(--bg));
+  }
+
+  .archive-empty-actions a {
+    border: 1px solid var(--ink);
+    background: transparent;
+    color: var(--ink);
+  }
+
+  .archive-empty-actions a:hover {
+    border-color: var(--link-hover, var(--ink));
+    color: var(--link-hover, var(--ink));
+  }
+
+  .archive-pager {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 1.5rem;
+    flex-wrap: wrap;
+    margin-top: 1.25rem;
+  }
+
+  .archive-page-status {
+    color: var(--ink-soft);
+    font-size: 0.8125rem;
+  }
+
+  .archive-pages {
+    gap: 0.05rem;
+  }
+
+  .archive-pages :global(a) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: var(--hit);
+    min-height: var(--hit);
+    padding: 0 0.35rem;
+    color: var(--ink);
+    font-size: 0.875rem;
+    text-decoration: none;
+  }
+
+  .archive-pages :global(a[aria-current="page"]) {
+    color: var(--accent, var(--ink));
+    text-decoration: underline;
+    text-decoration-color: var(--accent, var(--ink));
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.28em;
+  }
+
+  .archive-pages :global(a:hover) {
+    color: var(--link-hover, var(--ink));
+  }
+
+  .archive-catalog-empty {
+    margin-top: 1.5rem;
+    color: var(--ink-soft);
+    font-size: 0.9375rem;
+  }
+
+  .archive :global(a),
+  .archive button {
+    transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
+  }
+
+  .archive :global(a:focus-visible),
+  .archive button:focus-visible,
+  .archive input:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  @media (max-width: 720px) {
+    :global(main:has(.archive)) {
+      width: min(var(--max-archive, 52rem), calc(100% - 2.4rem));
+    }
+
+    .archive-filter-row {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    .archive-search {
+      max-width: none;
+      width: 100%;
+    }
+
+    .archive-priorities {
+      justify-content: flex-start;
+      margin-left: 0;
+    }
+
+    .archive-row {
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      grid-template-areas:
+        "priority source time"
+        "main main main";
+      row-gap: 0.4rem;
+    }
+
+    .archive-priority { grid-area: priority; }
+    .archive-source { grid-area: source; white-space: normal; }
+    .archive-time { grid-area: time; }
+    .archive-main { grid-area: main; }
+
+    .archive-pager {
+      align-items: flex-start;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .archive :global(a),
+    .archive button {
+      transition: none;
+    }
+  }
+</style>

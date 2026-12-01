@@ -1,153 +1,169 @@
 ---
+import type { SiteMeta } from "../../contract/types";
+import { formatShanghaiUpdatedAt } from "../../lib/shanghai-date";
 import { withBase } from "../../lib/paths";
-import DemoSeal from "./DemoSeal.astro";
+import { currentNavId, type NavCurrent } from "./nav";
 
 interface Props {
-  site: {
-    name: string;
-    tagline: string;
-    updatedAt: string;
-    demo: boolean;
-  };
-  current: "latest" | "archive" | "detail";
+  site: Pick<SiteMeta, "name" | "tagline" | "updatedAt">;
+  current: NavCurrent;
 }
 
 const { site, current } = Astro.props;
+const active = currentNavId(current);
+const updated = formatShanghaiUpdatedAt(site.updatedAt);
+const homeHref = withBase("");
+const archiveHref = withBase("archive/");
+const rssHref = withBase("rss.xml");
 ---
 
 <header class="site-header">
   <div class="masthead">
-    <div class="masthead-copy">
-      <p class="brand"><a href={withBase("")}>{site.name}</a></p>
+    <div class="brand-block">
+      <p class="brand"><a href={homeHref}>{site.name}</a></p>
       <p class="tagline">{site.tagline}</p>
     </div>
-    {site.demo && <DemoSeal />}
-  </div>
-  <div class="masthead-rule" aria-hidden="true"></div>
-  <div class="masthead-bar">
-    <p class="updated">
-      站点更新时间 <time datetime={site.updatedAt}>{site.updatedAt}</time>
-    </p>
-    <nav aria-label="目录">
-      <a href={withBase("")} aria-current={current === "latest" ? "page" : undefined}>最新</a>
-      <a href={withBase("archive/")} aria-current={current === "archive" ? "page" : undefined}>归档</a>
-    </nav>
+    <div class="masthead-meta">
+      <nav aria-label="目录">
+        <a href={homeHref} aria-current={active === "latest" ? "page" : undefined}>最新</a>
+        <a href={archiveHref} aria-current={active === "archive" ? "page" : undefined}>归档</a>
+        <a href={rssHref} aria-label="订阅 RSS">RSS</a>
+      </nav>
+      {updated && (
+        <p class="updated"><time datetime={updated.dateTime}>{updated.text}</time></p>
+      )}
+    </div>
   </div>
 </header>
 
 <style>
   .site-header {
-    padding: 1.35rem 0 0.4rem;
+    padding: 2.75rem 0 1.4rem;
+    border-bottom: 1px solid var(--line);
   }
 
   .masthead {
     display: flex;
-    align-items: center;
+    align-items: stretch;
     justify-content: space-between;
     gap: 1rem 1.5rem;
   }
 
-  .masthead-copy {
+  .brand-block {
     min-width: 0;
   }
 
   .brand {
     margin: 0;
+    color: var(--ink);
     font-family: var(--serif);
-    font-size: var(--masthead);
-    font-weight: 600;
+    font-size: 3.5rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
     line-height: 0.95;
-    letter-spacing: 0.12em;
   }
 
   .brand a {
-    display: inline-flex;
-    align-items: center;
+    display: inline-block;
     min-height: var(--hit);
+    color: var(--ink);
     text-decoration: none;
   }
 
+  .brand a::after {
+    content: "";
+    display: block;
+    width: 1.65rem;
+    height: 2px;
+    margin-top: 0.55rem;
+    background: var(--accent);
+  }
+
+  .brand a:hover {
+    color: var(--link-hover);
+  }
+
   .tagline {
-    margin: 0.4rem 0 0;
-    max-width: 38rem;
-    font-size: 0.98rem;
-    line-height: 1.55;
+    margin: 0.7rem 0 0;
+    color: var(--ink-soft);
+    font-family: var(--sans);
+    font-size: 0.8125rem;
+    letter-spacing: normal;
+    line-height: 1.5;
   }
 
-  .masthead-rule {
-    height: 3px;
-    margin: 0.9rem 0 0.75rem;
-    border-top: 1px solid var(--rule);
-    border-bottom: 3px solid var(--rule);
-  }
-
-  .masthead-bar {
+  .masthead-meta {
     display: flex;
-    align-items: center;
+    flex-direction: column;
+    align-items: flex-end;
     justify-content: space-between;
-    gap: 0.75rem 1.5rem;
-    flex-wrap: wrap;
-  }
-
-  .updated {
-    margin: 0;
-    font-size: 0.92rem;
-  }
-
-  .updated time {
-    font-family: var(--serif);
-    font-variant-numeric: tabular-nums;
+    gap: 0.35rem;
+    padding-top: 0.35rem;
   }
 
   nav[aria-label="目录"] {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.25rem 0.35rem;
+    justify-content: flex-end;
+    gap: 0.25rem 1.25rem;
   }
 
   nav[aria-label="目录"] a {
     display: inline-flex;
     align-items: center;
-    justify-content: center;
-    min-width: var(--hit);
     min-height: var(--hit);
-    padding: 0 0.85rem;
-    border-bottom: 2px solid transparent;
-    font-family: var(--serif);
-    letter-spacing: 0.16em;
+    padding: 0 0.1rem;
+    border-bottom: 1px solid transparent;
+    color: var(--ink-soft);
+    font-family: var(--sans);
+    font-size: 0.875rem;
+    letter-spacing: normal;
     text-decoration: none;
   }
 
   nav[aria-label="目录"] a[aria-current="page"] {
-    border-bottom-color: var(--cinnabar);
-    color: var(--cinnabar);
+    border-bottom-color: var(--accent);
+    color: var(--ink);
+  }
+
+  nav[aria-label="目录"] a:hover {
+    color: var(--link-hover);
+  }
+
+  .updated {
+    margin: 0;
+    color: var(--ink-faint);
+    font-family: var(--sans);
+    font-size: 0.75rem;
+    letter-spacing: normal;
+    line-height: 1.4;
+    text-align: end;
   }
 
   @media (max-width: 720px) {
-    .site-header {
-      padding-top: 1.1rem;
-    }
-
     .masthead {
+      flex-direction: column;
       align-items: flex-start;
     }
 
     .brand {
-      font-size: 2.35rem;
-      letter-spacing: 0.08em;
+      font-size: 2.6rem;
     }
 
-    .masthead-bar {
-      align-items: stretch;
-      flex-direction: column;
+    .masthead-meta {
+      align-items: flex-start;
+      justify-content: flex-start;
+      width: 100%;
+      padding-top: 0.2rem;
     }
 
     nav[aria-label="目录"] {
-      width: 100%;
+      justify-content: flex-start;
+      gap: 0.25rem 1.2rem;
     }
 
-    nav[aria-label="目录"] a {
-      flex: 1 1 0;
+    .updated {
+      text-align: start;
     }
   }
 </style>

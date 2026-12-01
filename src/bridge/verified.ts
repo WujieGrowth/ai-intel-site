@@ -17,7 +17,9 @@ import {
   fail,
   ok,
 } from "../contract/index";
-import { evidenceHost } from "./evidence";
+import { PUBLIC_FEED_CAP } from "../contract/limits";
+import { capPublished, retainHistoryIds } from "../collect/run";
+import { canonicalPublicEvidenceUrl, evidenceTopics } from "./evidence";
 
 export const VERIFIED_SCHEMA_VERSION = 1;
 export const VERIFIED_KIND = "verified-public-origins";
@@ -63,7 +65,8 @@ export interface VerifiedDecision {
 }
 
 export function publicOriginId(url: string): string {
-  const digest = createHash("sha256").update(canonicalizeHttpUrl(url)).digest("hex").slice(0, 16);
+  const canonical = canonicalPublicEvidenceUrl(url) ?? canonicalizeHttpUrl(url);
+  const digest = createHash("sha256").update(canonical).digest("hex").slice(0, 16);
   return `origin-${digest}`;
 }
 
@@ -97,19 +100,45 @@ export function acceptVerified(text: string, updatedAt: string): Result<Verified
     const built = buildItem(entry, index, updatedAt, seen);
     if (built.item) {
       items.push(built.item);
-      seen.add(canonicalizeHttpUrl(built.item.sourceUrl));
+      seen.add(built.item.sourceUrl);
     }
     if (built.refusal) refusals.push(built.refusal);
   });
   return ok({ scheduled: false, endToEnd: false, items, refusals });
 }
 
+/** Union by id. This does not apply the live-window cap. */
 export function mergeAccepted(previous: readonly PublicItem[], accepted: readonly PublicItem[]): PublicItem[] {
   const byId = new Map(previous.map((item) => [item.id, item]));
   for (const item of accepted) byId.set(item.id, item);
   return [...byId.values()].sort(
     (left, right) => Date.parse(right.updatedAt) - Date.parse(left.updatedAt) || left.id.localeCompare(right.id),
   );
+}
+
+export interface AcceptedWindow {
+  published: PublicItem[];
+  historyIds: string[];
+}
+
+/**
+ * Keep accepted originals inside the same window collect writes.
+ * Origin rows stay, the oldest other rows leave the live file, and every merged id stays in history.
+ */
+export function retainAcceptedWindow(
+  previous: readonly PublicItem[],
+  accepted: readonly PublicItem[],
+  existingHistory: readonly string[],
+  cap: number = PUBLIC_FEED_CAP,
+): AcceptedWindow {
+  const merged = mergeAccepted(previous, accepted);
+  return {
+    published: capPublished(merged, cap),
+    historyIds: retainHistoryIds(
+      existingHistory,
+      merged.map((item) => item.id),
+    ),
+  };
 }
 
 function buildItem(
@@ -123,10 +152,9 @@ function buildItem(
   if (entry.verified !== true) return refuse(index, ["not-verified"]);
   if (entry.endorsement !== false) return refuse(index, ["endorsement-not-claimed"]);
   if (entry.discoveredVia !== DISCOVERY_MARKER) return refuse(index, ["unexpected-discovery"]);
-  if (typeof entry.evidenceUrl !== "string" || !evidenceHost(entry.evidenceUrl)) {
-    return refuse(index, ["evidence-url-refused"]);
-  }
-  const sourceUrl = canonicalizeHttpUrl(entry.evidenceUrl);
+  if (typeof entry.evidenceUrl !== "string") return refuse(index, ["evidence-url-refused"]);
+  const sourceUrl = canonicalPublicEvidenceUrl(entry.evidenceUrl);
+  if (!sourceUrl) return refuse(index, ["evidence-url-refused"]);
   if (seen.has(sourceUrl)) return refuse(index, ["duplicate-public-origin"]);
   const title = typeof entry.title === "string" ? sanitizeText(entry.title, 180) : "";
   const sourceLabel = typeof entry.sourceLabel === "string" ? sanitizeText(entry.sourceLabel, 80) : "";
@@ -139,8 +167,8 @@ function buildItem(
   const dateErrors = checkSourceDate(entry.sourcePublishedAt, `$.items[${index}].sourcePublishedAt`);
   if (dateErrors.length > 0 || !isPlainObject(entry.sourcePublishedAt)) return refuse(index, ["bad-source-date"]);
 
-  const host = evidenceHost(sourceUrl);
-  const topics = host === "x.com" ? ["公开帖"] : ["官方博客"];
+  const host = new URL(sourceUrl).hostname;
+  const topics = evidenceTopics(host, sourceUrl);
   const inferences = [
     "仅凭公开原文，不能判断买方、付款或交付。",
     ...(host === "x.com" ? ["没有观看视频，也不根据帖子推断视频里的具体内容。"] : []),

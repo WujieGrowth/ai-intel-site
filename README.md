@@ -73,7 +73,7 @@ PUBLIC_BASE_PATH=/ai-intel-site/ PUBLIC_SITE_URL=https://wujiegrowth.github.io n
 }
 ```
 
-`evidenceUrl` 目前只接受 `x.com` 的状态帖，或 `blog.google` 上至少两级路径。`verified` 必须是 true，`endorsement` 必须是 false。出现 `candidateId`、`summary`、`detail`、`opportunity`、`signals`、`tag`、`publishedAt` 或其它未列出的字段时，整份文件被拒绝，不会入库。连接器的 `MM-DD HH:mm` 不能当作公开日期。完整时间或仅日期必须来自公开原文本身。字段和时间的完整约定在 [docs/verified-public-handoff.md](docs/verified-public-handoff.md)。
+`evidenceUrl` 只接受 https 规范主机上的稳定原文：`x.com` 状态帖、`blog.google` 至少两级路径，以及 OpenAI 的 `/index` 与 `/research`、DeepMind 的 `/blog`、Hugging Face 官方博客、`platform.claude.com` 与 `code.claude.com` 的 `/docs/en/`、Mistral 的 `/news`、arXiv 的 `/abs`、`www.nist.gov` 的新闻与活动、`www.anthropic.com` 的 `/news` 与 `/research`。短链、图片 CDN、查询串身份，以及会跳到另一台主机的地址，都不接受。`verified` 必须是 true，`endorsement` 必须是 false。出现 `candidateId`、`summary`、`detail`、`opportunity`、`signals`、`tag`、`publishedAt` 或其它未列出的字段时，整份文件被拒绝，不会入库。连接器的 `MM-DD HH:mm` 不能当作公开日期。完整时间或仅日期必须来自公开原文本身。字段和时间的完整约定在 [docs/verified-public-handoff.md](docs/verified-public-handoff.md)。
 
 ```bash
 npm run cli -- import-raw --input ./private/feed.json --private-out ./private/dedup.json --write

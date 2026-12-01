@@ -25,6 +25,46 @@ function withDate(item: PublicItem, sourcePublishedAt: SourcePublishedAt, id = i
   return { ...item, id, sourcePublishedAt };
 }
 
+/** The approved detail mockup. It has rolled out of the published window, so the brief stays pinned here. */
+const MUBENCH: PublicItem = {
+  id: "arxiv-cs-2611-34920v1",
+  title: "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+  topics: ["预印本", "语言", "人工智能"],
+  priority: "P2",
+  facts: [
+    "标题：$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+    "作者：Qihao Lin、Guanxu Chen、Shuhang Zheng、Xiaoya Lu、Jingyi Yang、Terumi Chiba、Wenyi Yu、Chao Zhang",
+    "来源页：https://arxiv.org/abs/2611.34920v1",
+  ],
+  inferences: ["仅凭这条元数据，不能判断买方、付款、交付或可复现性。"],
+  analysis:
+    "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+  sourceName: "arXiv",
+  sourceUrl: "https://arxiv.org/abs/2611.34920v1",
+  sourcePublishedAt: {
+    raw: "2026-11-25T18:58:42Z",
+    year: 2026,
+    month: 11,
+    day: 25,
+    time: "18:58",
+    timezone: "Z",
+    certainty: "complete",
+  },
+  updatedAt: "2026-11-30T00:39:52Z",
+  coverage: {
+    completeness: "partial",
+    examinedCount: 1,
+    completeCount: 1,
+    warnings: ["只核过这一条来源记录，没有对照其他来源。"],
+  },
+  status: "published",
+  demo: false,
+  publication: {
+    confirmed: true,
+    note: "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。",
+  },
+};
+
 describe("detail title treatment", () => {
   it("turns TeX titles into Unicode and leaves plain titles alone", () => {
     expect(texToUnicode("$μ$-Bench: Benchmarking Multi-User Task Completion")).toBe(
@@ -126,7 +166,7 @@ describe("Shanghai display", () => {
 });
 
 describe("detail brief", () => {
-  const bench = buildDetailBrief(published("arxiv-cs-2611-34920v1"));
+  const bench = buildDetailBrief(MUBENCH);
 
   it("matches the approved μ-Bench brief", () => {
     expect(bench.title).toBe(
@@ -174,7 +214,7 @@ describe("detail brief", () => {
   });
 
   it("does not fill a missing year or an unknown time", () => {
-    const base = published("arxiv-cs-2611-34920v1");
+    const base = MUBENCH;
     const missing = buildDetailBrief(
       withDate(
         base,
@@ -255,6 +295,43 @@ describe("detail brief", () => {
       expect(brief.subline).not.toContain(item.id);
       expect(brief.subline).not.toContain("http");
     }
+  });
+
+  it("does not call an official Hugging Face org post a community post", () => {
+    const official = published("huggingface-blog-10d2162787d225eb");
+    const community = published("huggingface-blog-08fba4038b5b168c");
+    const flat = published("huggingface-blog-819f2bb8e324e5e7");
+    const officialBrief = buildDetailBrief(official);
+    const communityBrief = buildDetailBrief(community);
+    const flatBrief = buildDetailBrief(flat);
+    const officialText = [
+      officialBrief.sourceName,
+      ...officialBrief.facts.map((fact) => fact.value),
+      ...officialBrief.inferences,
+    ].join("\n");
+
+    expect(official.sourceUrl).toContain("/blog/huggingface/");
+    expect(officialBrief.sourceName).toBe("Hugging Face");
+    expect(officialBrief.sourceName).toBe(flatBrief.sourceName);
+    expect(officialText).not.toContain("社区");
+    expect(officialText).not.toContain("不是平台官方公告");
+    expect(officialBrief.facts.find((fact) => fact.label === "出处")?.value).toBe("Hugging Face（模型）");
+
+    expect(community.sourceUrl).toContain("/blog/nvidia/");
+    expect(communityBrief.sourceName).toBe("Hugging Face 社区");
+    expect(communityBrief.sourceName).not.toBe(officialBrief.sourceName);
+    expect(communityBrief.facts.find((fact) => fact.label === "作者")?.value).toBe(
+      "社区标识 nvidia（来自网址，不是官方实名）",
+    );
+    expect(communityBrief.facts.find((fact) => fact.label === "出处")?.value).toBe(
+      "Hugging Face 博客社区帖，标识 nvidia",
+    );
+    expect(communityBrief.inferences.join("\n")).toContain("不是平台官方公告");
+    expect(official.facts).toEqual([
+      "标题：State of Open Source on Hugging Face: Fall 2026",
+      "作者：来源未提供",
+      "来源页：https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    ]);
   });
 
   it("keeps a real editorial note and drops policy padding", () => {

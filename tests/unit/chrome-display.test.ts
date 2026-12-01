@@ -120,8 +120,10 @@ describe("masthead current item", () => {
     expect(currentNavId("latest")).toBe("latest");
     expect(currentNavId("archive")).toBe("archive");
     expect(currentNavId("detail")).toBe("archive");
+    expect(currentNavId("about")).toBeNull();
     expect(resolveMeasure("archive")).toBe("archive");
     expect(resolveMeasure("detail")).toBe("page");
+    expect(resolveMeasure("about")).toBe("page");
     expect(resolveMeasure("latest", "archive")).toBe("archive");
   });
 });

@@ -56,9 +56,9 @@
 - `blog.google`：至少两级路径
 - `openai.com`：`/index/<一篇>` 或 `/research/<一篇>`。客户案例、`/business/learn` 和 `/ads/` 不接受。这和定时采集留下的官方帖是同一类页面
 - `deepmind.google`：`/blog/<一篇>`
-- `huggingface.co`：`/blog/<一篇>`。`/blog/<组织>/<一篇>` 是社区帖，不接受
+- `huggingface.co`：本交接只接受 `/blog/<一篇>`。定时采集把 `/blog/<一篇>` 和 `/blog/huggingface/<一篇>` 标为 Hugging Face；其他 `/blog/<组织>/<一篇>` 标为「Hugging Face 社区」。组织目录（包括 `huggingface`）不作为已核实原文接受
 - `platform.claude.com`：`/docs/en/` 下至少再有一级。定时采集已经使用这个文档主机
-- `code.claude.com`：同样只接受 `/docs/en/` 下至少再有一级。这是 Claude Code 的官方文档。采集任务不抓它，这里只允许已核实的引用
+- `code.claude.com`：已核实原文仍只接受 `/docs/en/` 下至少再有一级。定时采集已经抓取这个主机上的 Claude Code 变更日志，本交接不把那份供稿当成引用名单的放宽
 - `mistral.ai`：`/news/<一篇>`
 - `arxiv.org`：`/abs/<编号>`，例如 `2611.00001` 或 `2611.00001v1`。不接受 PDF、`export.arxiv.org`，也不接受带查询串的接口地址
 - `www.nist.gov`：`/news-events/news/<四位年>/<两位月>/<一篇>` 或把 `news` 换成 `events`。定时采集使用的就是这个主机

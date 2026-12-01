@@ -21,8 +21,10 @@ if (build.status !== 0) {
 
 const indexPath = path.join(outDir, "index.html");
 const archivePath = path.join(outDir, "archive", "index.html");
+const aboutPath = path.join(outDir, "about", "index.html");
 const index = await readFile(indexPath, "utf8");
 const archive = await readFile(archivePath, "utf8");
+const about = await readFile(aboutPath, "utf8").catch(() => "");
 const errors = [];
 
 function expectIncludes(text, snippet, label) {
@@ -31,6 +33,11 @@ function expectIncludes(text, snippet, label) {
 
 function expectAbsent(text, snippet, label) {
   if (text.includes(snippet)) errors.push(`${label} unexpectedly contains ${snippet}`);
+}
+
+function directoryNav(text) {
+  const match = text.match(/<nav[^>]*aria-label="目录"[^>]*>[\s\S]*?<\/nav>/);
+  return match?.[0] ?? "";
 }
 
 function linkedItemIds(text) {
@@ -51,6 +58,41 @@ expectIncludes(index, "/ai-intel-site/", "index");
 expectIncludes(index, "/ai-intel-site/archive/", "index archive link");
 expectIncludes(index, "/ai-intel-site/favicon.svg", "favicon");
 expectIncludes(index, "生财AI情报未接入", "bridge disclosure");
+expectIncludes(index, 'href="/ai-intel-site/about/"', "footer about link");
+if (!about) errors.push("missing about/index.html");
+expectIncludes(about, ">本刊说明</h1>", "about title");
+expectIncludes(about, "公开来源", "about public-source");
+expectIncludes(about, "官方公开的元数据", "about official metadata");
+expectIncludes(about, "另行核实的公开原文", "about verified originals");
+expectIncludes(about, "新写的中文短句", "about written facts");
+expectIncludes(about, "链回官方页面", "about backlinks");
+expectIncludes(about, "scys", "about membership disclaimer");
+expectIncludes(about, "不转载会员内容", "about no member republication");
+expectIncludes(about, "优先级保持 P2", "about default priority");
+expectIncludes(about, "买方或收入证据", "about buyer evidence");
+expectIncludes(about, "保留原文给出的精度", "about date precision");
+expectIncludes(about, "/ai-intel-site/archive/", "about archive link");
+expectIncludes(about, "/ai-intel-site/rss.xml", "about rss link");
+expectIncludes(about, "/ai-intel-site/favicon.svg", "about favicon");
+expectIncludes(about, 'href="/ai-intel-site/about/"', "about footer link");
+expectAbsent(about, 'href="/about/"', "unprefixed about href");
+expectAbsent(about, 'href="/archive/"', "unprefixed about archive href");
+expectAbsent(about, 'aria-current="page"', "about current nav item");
+for (const [label, html] of [
+  ["index", index],
+  ["archive", archive],
+  ["about", about],
+]) {
+  const nav = directoryNav(html);
+  if (!nav) errors.push(`${label} missing directory nav`);
+  expectIncludes(nav, ">最新<", `${label} nav latest`);
+  expectIncludes(nav, ">归档<", `${label} nav archive`);
+  expectIncludes(nav, ">RSS<", `${label} nav rss`);
+  expectAbsent(nav, "本刊说明", `${label} nav colophon`);
+  expectAbsent(nav, "/about/", `${label} nav about href`);
+  const links = nav.match(/<a\b/g) ?? [];
+  if (links.length !== 3) errors.push(`${label} directory nav has ${links.length} links`);
+}
 expectIncludes(index, "查看本窗全部归档", "archive jump");
 expectIncludes(index, "data-source-status", "source strip");
 expectIncludes(index, "定时采集", "collector status");

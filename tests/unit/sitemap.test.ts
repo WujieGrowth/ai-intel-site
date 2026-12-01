@@ -42,7 +42,7 @@ describe("sitemap", () => {
     expect(xml).not.toContain("hidden-unconfirmed-row");
     expect(xml).not.toContain(published[0]?.title ?? "");
     expect(xml).not.toContain(published[0]?.analysis ?? "");
-    expect(aboutPagePresent()).toBe(false);
+    expect(aboutPagePresent()).toBe(true);
   });
 
   it("adds about only when that page is part of the site", () => {

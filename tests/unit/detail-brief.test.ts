@@ -301,6 +301,43 @@ describe("detail brief", () => {
     }
   });
 
+  it("does not call an official Hugging Face org post a community post", () => {
+    const official = published("huggingface-blog-10d2162787d225eb");
+    const community = published("huggingface-blog-08fba4038b5b168c");
+    const flat = published("huggingface-blog-819f2bb8e324e5e7");
+    const officialBrief = buildDetailBrief(official);
+    const communityBrief = buildDetailBrief(community);
+    const flatBrief = buildDetailBrief(flat);
+    const officialText = [
+      officialBrief.sourceName,
+      ...officialBrief.facts.map((fact) => fact.value),
+      ...officialBrief.inferences,
+    ].join("\n");
+
+    expect(official.sourceUrl).toContain("/blog/huggingface/");
+    expect(officialBrief.sourceName).toBe("Hugging Face");
+    expect(officialBrief.sourceName).toBe(flatBrief.sourceName);
+    expect(officialText).not.toContain("社区");
+    expect(officialText).not.toContain("不是平台官方公告");
+    expect(officialBrief.facts.find((fact) => fact.label === "出处")?.value).toBe("Hugging Face（模型）");
+
+    expect(community.sourceUrl).toContain("/blog/nvidia/");
+    expect(communityBrief.sourceName).toBe("Hugging Face 社区");
+    expect(communityBrief.sourceName).not.toBe(officialBrief.sourceName);
+    expect(communityBrief.facts.find((fact) => fact.label === "作者")?.value).toBe(
+      "社区标识 nvidia（来自网址，不是官方实名）",
+    );
+    expect(communityBrief.facts.find((fact) => fact.label === "出处")?.value).toBe(
+      "Hugging Face 博客社区帖，标识 nvidia",
+    );
+    expect(communityBrief.inferences.join("\n")).toContain("不是平台官方公告");
+    expect(official.facts).toEqual([
+      "标题：State of Open Source on Hugging Face: Fall 2026",
+      "作者：来源未提供",
+      "来源页：https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    ]);
+  });
+
   it("keeps a real editorial note and drops policy padding", () => {
     const base = published("nist-it-https-www-nist-gov-node-1922036");
     const brief = buildDetailBrief({

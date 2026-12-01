@@ -2,7 +2,7 @@
 import type { PublicItem } from "../../contract/types";
 import { itemTitleForDisplay } from "../../lib/release-note-title";
 import { withBase } from "../../lib/paths";
-import { displaySourceTime, displayTitle } from "./source-display";
+import { displaySourceLine, displaySourceTime, displayTitle } from "./source-display";
 import "./feed.css";
 
 interface Props {
@@ -79,7 +79,7 @@ const archiveHref = withBase("archive/");
           data-analysis={item.analysis}
         >
           <div class="item-kicker">
-            <p class="item-source">{item.sourceName}</p>
+            <p class="item-source">{displaySourceLine(item.sourceName, item.sourceUrl)}</p>
             <p class="item-when">
               {shown.dateTime ? (
                 <time datetime={shown.dateTime}>{shown.text}</time>

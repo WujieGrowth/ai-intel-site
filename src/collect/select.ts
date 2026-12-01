@@ -40,12 +40,30 @@ export function openaiNewsKeep(url: string): boolean {
   return path.startsWith("/index/") || path.startsWith("/research/");
 }
 
+/** The organization account that publishes Hugging Face's own blog posts. */
+const HUGGING_FACE_ORG = "huggingface";
+
 export function huggingfacePost(url: string): { kind: "official" } | { kind: "community"; org: string } | null {
-  const parts = new URL(url).pathname.split("/").filter(Boolean);
+  let parsed: URL;
+  try {
+    parsed = new URL(url);
+  } catch {
+    return null;
+  }
+  if (parsed.hostname.toLowerCase() !== "huggingface.co") return null;
+  const parts = parsed.pathname.split("/").filter(Boolean);
   if (parts[0] !== "blog") return null;
   if (parts.length === 2) return { kind: "official" };
-  const org = sanitizeText(decodeURIComponent(parts[1] ?? ""), 40);
-  if (parts.length >= 3 && org.length >= 2) return { kind: "community", org };
+  let org = "";
+  try {
+    org = sanitizeText(decodeURIComponent(parts[1] ?? ""), 40);
+  } catch {
+    return null;
+  }
+  if (parts.length >= 3 && org.length >= 2) {
+    if (org.toLowerCase() === HUGGING_FACE_ORG) return { kind: "official" };
+    return { kind: "community", org };
+  }
   return null;
 }
 

@@ -15,7 +15,7 @@ import {
   orderedTopics,
   pageCount,
   pageStatus,
-  searchableTitle,
+  searchableCardTitle,
 } from "./_present";
 
 const items = getPublishedItems();
@@ -117,7 +117,7 @@ const pageNumbers = Array.from({ length: pages }, (_, index) => index + 1);
                   data-id={entry.item.id}
                   data-priority={entry.item.priority}
                   data-topics={entry.item.topics.join(",")}
-                  data-title={searchableTitle(entry.item.title)}
+                  data-title={searchableCardTitle(entry.display, entry.item.title)}
                   data-source-name={entry.item.sourceName}
                   data-facts={JSON.stringify(entry.item.facts)}
                   data-analysis={entry.item.analysis}

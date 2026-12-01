@@ -71,7 +71,10 @@ export function parsePublicItem(value: unknown): Result<PublicItem> {
     ...scanText(value),
   ];
   if (!isPlainObject(value)) return fail(...errors, "bad-type:$");
-  errors.push(...exactKeys(value, PUBLIC_ITEM_KEYS, "$"));
+  const titleZh = readTitleZh(value, errors);
+  const record = { ...value };
+  delete record.titleZh;
+  errors.push(...exactKeys(record, PUBLIC_ITEM_KEYS, "$"));
 
   const id = readString(value, "id", "$", errors, 8, 80);
   const title = readString(value, "title", "$", errors, 4, 200);
@@ -123,6 +126,7 @@ export function parsePublicItem(value: unknown): Result<PublicItem> {
   const item: PublicItem = {
     id,
     title,
+    ...(titleZh ? { titleZh } : {}),
     topics,
     priority: priority as Priority,
     facts,
@@ -138,6 +142,17 @@ export function parsePublicItem(value: unknown): Result<PublicItem> {
     publication: value.publication as PublicItem["publication"],
   };
   return ok(item);
+}
+
+function readTitleZh(value: Record<string, unknown>, errors: string[]): string | undefined {
+  if (!Object.prototype.hasOwnProperty.call(value, "titleZh")) return undefined;
+  const titleZh = value.titleZh;
+  if (typeof titleZh !== "string") {
+    errors.push("bad-type:$.titleZh");
+    return undefined;
+  }
+  errors.push(...stringIssues(titleZh, "$.titleZh", 1, 200));
+  return titleZh;
 }
 
 function checkPublication(value: unknown): string[] {

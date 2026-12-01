@@ -1,4 +1,5 @@
 import { SECTION_HASH } from "../collect/canonical";
+import { resolveWrittenDisplayTitle } from "./official-display-title";
 
 /**
  * Claude's release-note feed names every entry with the month heading
@@ -31,7 +32,16 @@ export function releaseNoteSectionTitle(item: { title: string; sourceUrl: string
   return anchor;
 }
 
-/** Title to show. Other sources, and notes that already have their own title, pass through. */
-export function itemTitleForDisplay(item: { title: string; sourceUrl: string }): string {
-  return releaseNoteSectionTitle(item) ?? item.title;
+/**
+ * Title to show. A written Chinese display title wins.
+ * A Claude month heading still falls through to its section id, not the repeated month line.
+ * Other sources pass through, including titles that are already Chinese.
+ */
+export function itemTitleForDisplay(item: {
+  id?: string;
+  title: string;
+  sourceUrl: string;
+  titleZh?: string | null;
+}): string {
+  return resolveWrittenDisplayTitle(item) ?? releaseNoteSectionTitle(item) ?? item.title;
 }

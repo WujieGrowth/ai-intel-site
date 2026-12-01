@@ -100,7 +100,7 @@ describe("source chronology", () => {
     expect(order(rows)).toEqual(["utc", "zoned"]);
   });
 
-  it("matches the archive reading order and keeps the latest cover at four items", () => {
+  it("matches the archive and RSS reading order", () => {
     const published = getPublishedItems();
     const archiveIds = groupForArchive(published).flatMap((group) => group.entries.map((entry) => entry.item.id));
     expect(published.map((item) => item.id)).toEqual(archiveIds);

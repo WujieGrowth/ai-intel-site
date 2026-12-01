@@ -93,7 +93,12 @@ for (const [label, html] of [
   const links = nav.match(/<a\b/g) ?? [];
   if (links.length !== 3) errors.push(`${label} directory nav has ${links.length} links`);
 }
-expectIncludes(index, "查看本窗全部归档", "archive jump");
+expectIncludes(index, "按页查看归档", "paged archive link");
+expectIncludes(index, "本窗简报", "digest name");
+expectIncludes(index, "按来源日期排列", "digest lede");
+expectAbsent(index, "最近 4 条", "retired four-item label");
+expectAbsent(index, "查看本窗全部归档", "retired incomplete-window jump");
+expectAbsent(index, "最新列表还没有已发布条目。", "retired latest empty copy");
 expectIncludes(index, "data-source-status", "source strip");
 expectIncludes(index, "定时采集", "collector status");
 expectIncludes(index, "PyTorch Atom", "idle source");
@@ -133,10 +138,10 @@ expectAbsent(rss, "demo-retracted-revenue-claim", "rss retracted id");
 if (live[0]) expectIncludes(rss, `/ai-intel-site/items/${live[0].id}/`, "rss item link");
 const coverIds = linkedItemIds(index);
 const feedIds = linkedItemIds(rss);
-if (live.length >= 4 && coverIds.length !== 4) errors.push(`homepage cover has ${coverIds.length} items`);
-if (coverIds.length === 0 || feedIds.slice(0, coverIds.length).join("\n") !== coverIds.join("\n")) {
-  errors.push("homepage cover does not match the leading RSS items");
+if (coverIds.length !== feedIds.length || coverIds.join("\n") !== feedIds.join("\n")) {
+  errors.push(`homepage digest (${coverIds.length}) does not match the RSS window (${feedIds.length})`);
 }
+if (feedIds.length > 0) expectIncludes(index, `本窗 ${feedIds.length} 条`, "window count");
 const cover = live.find((item) => item.id === coverIds[0]);
 if (cover) expectIncludes(index, cover.title.slice(0, 12), "latest title");
 

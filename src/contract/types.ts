@@ -54,6 +54,8 @@ export interface PublicationMark {
 export interface PublicItem {
   id: string;
   title: string;
+  /** Written Chinese display title. The source `title` stays unchanged. */
+  titleZh?: string;
   topics: string[];
   priority: Priority;
   facts: string[];

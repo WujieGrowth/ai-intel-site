@@ -4,6 +4,7 @@ import { buildRssXml, escapeXml, siteBaseUrl } from "../contract/rss";
 import { visibleOnSite } from "../contract/schema";
 import type { PublicItem } from "../contract/types";
 import { getPublishedItems, getSiteMeta } from "../data/public";
+import { itemTitleForDisplay } from "../lib/release-note-title";
 
 /** GitHub project Pages for this site. example.com is only the unset-site placeholder. */
 export const PAGES_SITE_ORIGIN = "https://wujiegrowth.github.io";
@@ -47,7 +48,10 @@ export function renderRssFeed(input: {
     siteOrigin,
     basePath: input.basePath,
     selfPath,
-    items: input.items.filter((item) => visibleOnSite(item)),
+    items: input.items.filter((item) => visibleOnSite(item)).map((item) => {
+      const shown = itemTitleForDisplay(item);
+      return shown === item.title ? item : { ...item, title: shown };
+    }),
     describeItem: rssFactDescription,
   });
   const selfUrl = `${siteOrigin}${selfPath}`;

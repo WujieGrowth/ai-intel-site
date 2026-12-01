@@ -3,7 +3,7 @@ import { formatSourceDate } from "../../contract/dates";
 import { formatPriority } from "../../contract/format";
 import type { Priority, PublicItem, SourcePublishedAt } from "../../contract/types";
 import { displaySourceLine } from "../feed/source-display";
-import { releaseNoteSectionTitle } from "../../lib/release-note-title";
+import { itemTitleForDisplay, releaseNoteSectionTitle } from "../../lib/release-note-title";
 
 /** Used when a record has no editorial judgment of its own. */
 export const NO_ANALYSIS = "本站未对该条做交叉核验";
@@ -175,7 +175,7 @@ export function crumbLabel(title: string): string {
 }
 
 export function buildDetailBrief(item: PublicItem): DetailModel {
-  const title = texToUnicode(releaseNoteSectionTitle(item) ?? item.title);
+  const title = texToUnicode(itemTitleForDisplay(item));
   const clock = shanghaiClock(item.sourcePublishedAt);
   const arxiv = arxivIdentity(item);
   const documentId = arxiv?.display ?? urlAnchor(item.sourceUrl);
@@ -404,6 +404,10 @@ function readingLine(item: PublicItem): string {
   }
   if (host === "platform.claude.com") {
     if (releaseNoteSectionTitle(item)) {
+      const shown = itemTitleForDisplay(item);
+      if (shown !== releaseNoteSectionTitle(item) && shown !== item.title) {
+        return "这条记录的可见标题是按原文小节锚点写的中文题，不是整月说明的总题。说明正文没有入库，因此不能据此判断具体变更。";
+      }
       return "这条记录的可见标题是原文里的小节锚点，不是整月说明的总题。说明正文没有入库，因此不能据此判断具体变更。";
     }
     return "这条发布说明只标出日期，没有写出具体变更。不能据此判断哪个接口发生了变化。";
@@ -452,7 +456,9 @@ function specificStatements(item: PublicItem): string[] {
 function isUsefulLooseFact(line: string, item: PublicItem): boolean {
   if (/^标题[:：]/.test(line) || /^作者[:：]/.test(line) || /^来源页[:：]/.test(line)) return false;
   if (line.includes(item.sourceUrl) || line.includes("https://") || line.includes("http://")) return false;
-  if (line === item.title || line === texToUnicode(item.title)) return false;
+  if (line === item.title || line === texToUnicode(item.title) || line === texToUnicode(itemTitleForDisplay(item))) {
+    return false;
+  }
   return true;
 }
 

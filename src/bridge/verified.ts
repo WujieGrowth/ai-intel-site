@@ -17,6 +17,8 @@ import {
   fail,
   ok,
 } from "../contract/index";
+import { PUBLIC_FEED_CAP } from "../contract/limits";
+import { capPublished, retainHistoryIds } from "../collect/run";
 import { canonicalPublicEvidenceUrl, evidenceTopics } from "./evidence";
 
 export const VERIFIED_SCHEMA_VERSION = 1;
@@ -105,12 +107,38 @@ export function acceptVerified(text: string, updatedAt: string): Result<Verified
   return ok({ scheduled: false, endToEnd: false, items, refusals });
 }
 
+/** Union by id. This does not apply the live-window cap. */
 export function mergeAccepted(previous: readonly PublicItem[], accepted: readonly PublicItem[]): PublicItem[] {
   const byId = new Map(previous.map((item) => [item.id, item]));
   for (const item of accepted) byId.set(item.id, item);
   return [...byId.values()].sort(
     (left, right) => Date.parse(right.updatedAt) - Date.parse(left.updatedAt) || left.id.localeCompare(right.id),
   );
+}
+
+export interface AcceptedWindow {
+  published: PublicItem[];
+  historyIds: string[];
+}
+
+/**
+ * Keep accepted originals inside the same window collect writes.
+ * Origin rows stay, the oldest other rows leave the live file, and every merged id stays in history.
+ */
+export function retainAcceptedWindow(
+  previous: readonly PublicItem[],
+  accepted: readonly PublicItem[],
+  existingHistory: readonly string[],
+  cap: number = PUBLIC_FEED_CAP,
+): AcceptedWindow {
+  const merged = mergeAccepted(previous, accepted);
+  return {
+    published: capPublished(merged, cap),
+    historyIds: retainHistoryIds(
+      existingHistory,
+      merged.map((item) => item.id),
+    ),
+  };
 }
 
 function buildItem(

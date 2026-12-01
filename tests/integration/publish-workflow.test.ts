@@ -23,6 +23,19 @@ describe("publish workflow", () => {
     expect(publish).toContain(checkoutSha);
     expect(publish).toContain("paths-ignore");
     expect(publish).toContain("src/data/published/**");
+    expect(publish).toContain("inbound/verified/**");
+  });
+
+  it("still collects a main push that changes more than reviewed inbound files", () => {
+    expect(publish).toContain("workflow_dispatch");
+    expect(publish).toContain('if [ "$EVENT_NAME" != "push" ]');
+    expect(publish).toContain('echo "collect=true"');
+    expect(publish).toContain("scripts/publish-scope.mjs");
+    expect(publish).toContain("npm run collect");
+    const collectAt = publish.indexOf("npm run collect");
+    const gateAt = publish.indexOf("steps.scope.outputs.collect == 'true'");
+    expect(gateAt).toBeGreaterThan(-1);
+    expect(collectAt).toBeGreaterThan(gateAt);
   });
 
   it("does not schedule the private bridge", () => {

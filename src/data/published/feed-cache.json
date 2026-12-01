@@ -5,15 +5,15 @@
       "lastModified": null
     },
     "nist-it": {
-      "etag": "\"1795998663-gzip\"",
-      "lastModified": "Mon, 30 Nov 2026 00:31:03 GMT"
+      "etag": "\"1796085064-gzip\"",
+      "lastModified": "Tue, 01 Dec 2026 00:31:04 GMT"
     },
     "deepmind-blog": {
-      "etag": "\"TZnvkw\"",
+      "etag": "\"ctrN-g\"",
       "lastModified": null
     },
     "huggingface-blog": {
-      "etag": "W/\"42676-LtG2tM8PP55r2AsJTaaxFMoyXOI\"",
+      "etag": "W/\"429b0-1afPL2MKO4u7klDVL0qMSsAWyJ4\"",
       "lastModified": null
     },
     "claude-platform-notes": {
@@ -21,7 +21,7 @@
       "lastModified": null
     },
     "mistral-news": {
-      "etag": "W/\"d6288eb608075c93032b7e2812496305-ssl\"",
+      "etag": "W/\"89888a14a9815fb76860be24e1ca83b7-ssl\"",
       "lastModified": null
     },
     "openai-news": {

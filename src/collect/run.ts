@@ -12,6 +12,9 @@ import { signalToItem } from "./map";
 import { parseArxiv, parseFeed } from "./parse";
 import { selectSignals } from "./select";
 import { splitFutureItems } from "./future";
+import { capPublished } from "./window";
+
+export { capPublished };
 
 const itemsPath = new URL("../data/published/items.json", import.meta.url);
 const sitePath = new URL("../data/published/site.json", import.meta.url);
@@ -140,16 +143,6 @@ export function dedupAgainst(previous: readonly PublicItem[], fresh: readonly Pu
 
 function sourceRank(id: string): number {
   return id.startsWith("arxiv-cs-") ? 0 : 1;
-}
-
-/** Reviewed public originals stay even when newer collector rows fill the window. */
-export function capPublished(items: readonly PublicItem[], cap: number): PublicItem[] {
-  const sorted = [...items].sort((a, b) => Date.parse(b.updatedAt) - Date.parse(a.updatedAt) || a.id.localeCompare(b.id));
-  const pinned = sorted.filter((item) => item.id.startsWith("origin-"));
-  const rest = sorted.filter((item) => !item.id.startsWith("origin-"));
-  return [...pinned, ...rest.slice(0, Math.max(cap - pinned.length, 0))].sort(
-    (a, b) => Date.parse(b.updatedAt) - Date.parse(a.updatedAt) || a.id.localeCompare(b.id),
-  );
 }
 
 function readCache(): FeedCache {

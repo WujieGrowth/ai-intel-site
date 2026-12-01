@@ -2,7 +2,7 @@
 
 这个文件只描述数据。私人连接器留在仓库外的主机上，按工作日白天的节奏整理候选。GitHub Actions 不调用它，也不保存会员正文、会员摘要或 `candidateId`。
 
-本仓库接受的是已经单独核实过的公开原文。校验通过后，只把一个 JSON 文件提交到 `main` 的 `inbound/verified/`。`accept-public` 会导入、构建并部署，不运行全量 `npm run collect`。每天 00:00 UTC 的 Publish 仍完整采集定时来源。导入时，规范网址已经在 `items.json` 里的条目会跳过，不改那一行已写字段，也不改其它来源行的 `updatedAt`。新的 origin 行补进现有窗口。
+本仓库接受的是已经单独核实过的公开原文。校验通过后，只把一个 JSON 文件提交到 `main` 的 `inbound/verified/`。`accept-public` 会导入、构建并部署，不运行全量 `npm run collect`。每天 00:00 UTC 的 Publish 仍完整采集定时来源。导入时，规范网址已经在 `items.json` 里的条目会跳过，不改那一行已写字段，也不改其它来源行的 `updatedAt`。新的 origin 行补进现有窗口。这次写入和定时采集共用同一个最多 80 条的窗口；官方来源有可发布条目时至少保留最近 2 条。
 
 ## 路径
 

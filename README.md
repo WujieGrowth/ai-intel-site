@@ -51,6 +51,8 @@ PUBLIC_BASE_PATH=/ai-intel-site/ PUBLIC_SITE_URL=https://wujiegrowth.github.io n
 
 `npm run collect` 只抓取注册表里 `channel` 为 `native-public` 且 `scheduled` 为 true 的来源。失败时保留上一份已发布数据。来源时间比采集时钟晚过 24 小时的条目不进入页面或 RSS，原始时间只记在健康记录里，不会改写成当前时间。
 
+发布窗口最多 80 条。官方来源只要还有可发布的条目，就按来源时间至少保留最近 2 条；只有 1 条则保留那 1 条。没有用完的名额仍用来补满窗口。这是下限，不是每个来源的上限。归组看网址的主机和路径，不看来源名称怎么写：OpenAI、NVIDIA 技术博客、NIST、Claude 平台、Claude Code、Google DeepMind、Mistral、GitHub 变更日志，以及 Hugging Face 的 `/blog/huggingface/`。arXiv、Hugging Face 社区和 HF 每日论文不单列名额。退出窗口的条目记入过刊，不写回 `items.json`。已核实导入写入同一个窗口。
+
 ## 生财私人桥
 
 私人连接器留在仓库外。它不能被 Actions 调用。连接器输出用 `import-raw` 只做本地去重，公开结果永远是 0 条。

@@ -47,15 +47,25 @@ export function containsHan(value: string): boolean {
  * Hugging Face counts only for `/blog/huggingface/…`.
  * Community posts, arXiv, and other hosts stay on the source title.
  */
-export function isOfficialNewsItem(item: { sourceUrl: string }): boolean {
+function officialHttpsUrl(sourceUrl: string): URL | null {
   let url: URL;
   try {
-    url = new URL(item.sourceUrl.trim());
+    url = new URL(sourceUrl.trim());
   } catch {
-    return false;
+    return null;
   }
-  if (url.protocol !== "https:") return false;
-  const host = url.hostname.toLowerCase().replace(/\.+$/, "").replace(/^www\./, "");
+  if (url.protocol !== "https:") return null;
+  return url;
+}
+
+function officialHost(url: URL): string {
+  return url.hostname.toLowerCase().replace(/\.+$/, "").replace(/^www\./, "");
+}
+
+export function isOfficialNewsItem(item: { sourceUrl: string }): boolean {
+  const url = officialHttpsUrl(item.sourceUrl);
+  if (!url) return false;
+  const host = officialHost(url);
   const path = url.pathname;
   switch (host) {
     case "openai.com":
@@ -84,6 +94,20 @@ export function isOfficialNewsItem(item: { sourceUrl: string }): boolean {
     default:
       return false;
   }
+}
+
+/**
+ * Family key for the published-window floor.
+ * Same host and path rules as `isOfficialNewsItem`. `sourceName` is not read.
+ * arXiv, community posts, Daily Papers, and other non-official rows return null.
+ */
+export function officialSourceFamily(item: { sourceUrl: string }): string | null {
+  if (!isOfficialNewsItem(item)) return null;
+  const url = officialHttpsUrl(item.sourceUrl);
+  if (!url) return null;
+  const host = officialHost(url);
+  if (host === "huggingface.co") return "huggingface.co/blog/huggingface";
+  return host;
 }
 
 /**

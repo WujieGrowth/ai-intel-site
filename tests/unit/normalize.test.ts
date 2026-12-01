@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { parsePublicItem } from "../../src/contract/index";
 import { getPublishedItems } from "../../src/data/public";
+import { compareSourceTime } from "../../src/data/source-order";
 import { normalizePublicRaw } from "../../src/data/normalize";
 import { prepareFixtureItems } from "../../src/data/prepare";
 import items from "../../src/data/fixtures/public-items.json";
@@ -110,13 +111,10 @@ describe("normalizePublicRaw", () => {
     expect(prepared.errors).toEqual(["fixtures-not-array"]);
   });
 
-  it("keeps committed published fixtures in updatedAt order", () => {
+  it("orders committed published items by source time", () => {
     const items = getPublishedItems();
     expect(items.length).toBeGreaterThan(0);
-    const ordered = [...items].sort(
-      (left, right) =>
-        Date.parse(right.updatedAt) - Date.parse(left.updatedAt) || left.id.localeCompare(right.id),
-    );
+    const ordered = [...items].sort(compareSourceTime);
     expect(items.map((item) => item.id)).toEqual(ordered.map((item) => item.id));
     expect(items.every((item) => item.demo === false)).toBe(true);
   });

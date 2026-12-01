@@ -171,7 +171,7 @@ function isOfficialHttps(value: string): boolean {
   if (!/^https:\/\/[^\s]+$/.test(value)) return false;
   try {
     const url = new URL(value);
-    return url.protocol === "https:" && url.username === "" && url.password === "";
+    return url.protocol === "https:" && url.username.length === 0 && url.password.length === 0;
   } catch {
     return false;
   }

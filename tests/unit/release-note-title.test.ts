@@ -8,6 +8,7 @@ import type { PublicItem } from "../../src/contract/types";
 import { getItemById, getPublishedItems } from "../../src/data/public";
 import { SOURCE_REGISTRY } from "../../src/data/sources/registry";
 import { searchableTitle } from "../../src/pages/archive/_present";
+import { containsHan } from "../../src/lib/official-display-title";
 import { itemTitleForDisplay, releaseNoteSectionTitle } from "../../src/lib/release-note-title";
 
 const MONTH = "Claude Platform release notes — November 30, 2026";
@@ -83,9 +84,13 @@ describe("Claude release-note section titles", () => {
     const items = selected.map((signal) => signalToItem(source, signal, "2026-11-30T00:00:00Z"));
     expect(items.map((item) => item?.title)).toEqual([MONTH, MONTH]);
     expect(items.map((item) => item?.facts[0])).toEqual([`标题：${MONTH}`, `标题：${MONTH}`]);
-    expect(items.map((item) => (item ? itemTitleForDisplay(item) : ""))).toEqual([
+    expect(items.map((item) => (item ? releaseNoteSectionTitle(item) : ""))).toEqual([
       "fast-mode-claude-opus-4-8-removal",
       "analytics-api-new-projects-experience",
+    ]);
+    expect(items.map((item) => (item ? itemTitleForDisplay(item) : ""))).toEqual([
+      "移除 Claude Opus 4.8 的快速模式",
+      "Analytics API 新项目体验",
     ]);
     expect(items[0]?.id).not.toBe(items[1]?.id);
     expect(JSON.stringify(items)).not.toContain("NOTE BODY STAYS OUT");
@@ -98,8 +103,11 @@ describe("Claude release-note section titles", () => {
     const before = [JSON.stringify(removal), JSON.stringify(projects)];
     expect(removal.id).toBe("claude-platform-notes-67777179d913b4de");
     expect(projects.id).toBe("claude-platform-notes-001b0c96563ccb2e");
-    expect(itemTitleForDisplay(removal)).toBe("fast-mode-claude-opus-4-8-removal");
-    expect(itemTitleForDisplay(projects)).toBe("analytics-api-new-projects-experience");
+    expect(releaseNoteSectionTitle(removal)).toBe("fast-mode-claude-opus-4-8-removal");
+    expect(releaseNoteSectionTitle(projects)).toBe("analytics-api-new-projects-experience");
+    expect(itemTitleForDisplay(removal)).toBe("移除 Claude Opus 4.8 的快速模式");
+    expect(itemTitleForDisplay(projects)).toBe("Analytics API 新项目体验");
+    expect(removal.title).toBe(MONTH);
     expect(removal.facts[0]).toBe(`标题：${removal.title}`);
     expect(projects.facts[0]).toBe(`标题：${projects.title}`);
     expect(searchableTitle(removal.title)).toBe(removal.title);
@@ -111,10 +119,14 @@ describe("Claude release-note section titles", () => {
     expect(new Set(shown).size).toBe(notes.length);
     for (const item of notes) {
       expect(item.facts[0]).toBe(`标题：${item.title}`);
-      expect(itemTitleForDisplay(item)).toBe(decodeURIComponent(new URL(item.sourceUrl).hash.slice(1)));
+      expect(releaseNoteSectionTitle(item)).toBe(decodeURIComponent(new URL(item.sourceUrl).hash.slice(1)));
+      const display = itemTitleForDisplay(item);
+      expect(display).not.toBe(item.title);
+      expect(display).not.toMatch(/^Claude Platform release notes/);
+      expect(containsHan(display)).toBe(true);
       expect(matchesQuery(
         {
-          title: itemTitleForDisplay(item),
+          title: item.title,
           topics: item.topics,
           sourceName: item.sourceName,
           facts: item.facts,
@@ -123,20 +135,25 @@ describe("Claude release-note section titles", () => {
         "November",
       )).toBe(true);
     }
-    for (const item of getPublishedItems()) {
-      if (item.id.startsWith("claude-platform-notes-")) continue;
-      expect(itemTitleForDisplay(item)).toBe(item.title);
-    }
   });
 
-  it("shows the section id on the detail page and does not repeat it as a fact", () => {
+  it("keeps the section id when no Chinese display title has been written", () => {
+    const removal = published("claude-platform-notes-67777179d913b4de");
+    const unwritten = { ...removal, id: "claude-platform-notes-not-in-the-map", titleZh: undefined };
+    expect(itemTitleForDisplay(unwritten)).toBe("fast-mode-claude-opus-4-8-removal");
+    expect(itemTitleForDisplay(unwritten)).not.toBe(unwritten.title);
+    expect(itemTitleForDisplay({ ...unwritten, titleZh: "手写的小节中文题" })).toBe("手写的小节中文题");
+  });
+
+  it("shows the Chinese section title on the detail page and does not repeat the month heading", () => {
     const item = published("claude-platform-notes-67777179d913b4de");
     const before = JSON.stringify(item);
     const brief = buildDetailBrief(item);
     expect(JSON.stringify(item)).toBe(before);
-    expect(brief.title).toBe("fast-mode-claude-opus-4-8-removal");
-    expect(brief.crumb).toBe("fast-mode-claude-opus-4-8-removal");
-    expect(brief.subline).toBe("发布说明");
+    expect(brief.title).toBe("移除 Claude Opus 4.8 的快速模式");
+    expect(brief.crumb).toBe("移除 Claude Opus 4.8 的快速模式");
+    expect(brief.subline).toBe("发布说明 · fast-mode-claude-opus-4-8-removal");
+    expect(brief.title).not.toBe(item.title);
     expect(brief.facts.find((fact) => fact.label === "出处")?.value).toBe("Claude 平台发布说明");
     expect(brief.facts.every((fact) => !fact.value.includes(brief.title))).toBe(true);
     expect(brief.inferences.join("\n")).not.toContain(brief.title);
@@ -145,7 +162,7 @@ describe("Claude release-note section titles", () => {
     expect(brief.inferences.join("\n")).not.toContain("We’ve removed");
 
     const projects = buildDetailBrief(published("claude-platform-notes-001b0c96563ccb2e"));
-    expect(projects.title).toBe("analytics-api-new-projects-experience");
+    expect(projects.title).toBe("Analytics API 新项目体验");
     expect(projects.title).not.toBe(brief.title);
   });
 });

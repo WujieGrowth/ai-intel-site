@@ -14,6 +14,7 @@ const checkoutSha = "3d3c42e5aac5ba805825da76410c181273ba90b1";
 
 const allowedKeys = new Set<string>([
   ...PUBLIC_ITEM_KEYS,
+  "titleZh",
   ...SOURCE_DATE_KEYS,
   ...COVERAGE_KEYS,
   ...PUBLICATION_KEYS,

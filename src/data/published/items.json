@@ -27,7 +27,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -72,7 +72,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -116,7 +116,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -160,7 +160,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -204,7 +204,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -250,7 +250,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -294,7 +294,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -338,7 +338,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -357,7 +357,6 @@
   {
     "id": "claude-code-changelog-2ddc0711477ff332",
     "title": "2.1.331",
-    "titleZh": "Claude Code 版本 2.1.331",
     "topics": [
       "发布说明"
     ],
@@ -382,7 +381,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -396,12 +395,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Claude Code 版本 2.1.331"
   },
   {
     "id": "claude-code-changelog-72d48ca358d42e0a",
     "title": "2.1.327",
-    "titleZh": "Claude Code 版本 2.1.327",
     "topics": [
       "发布说明"
     ],
@@ -426,7 +425,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -440,12 +439,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Claude Code 版本 2.1.327"
   },
   {
     "id": "claude-code-changelog-7be6271e8ab7df99",
     "title": "2.1.326",
-    "titleZh": "Claude Code 版本 2.1.326",
     "topics": [
       "发布说明"
     ],
@@ -470,7 +469,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -484,12 +483,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Claude Code 版本 2.1.326"
   },
   {
     "id": "claude-code-changelog-7fbe543db8666748",
     "title": "2.1.329",
-    "titleZh": "Claude Code 版本 2.1.329",
     "topics": [
       "发布说明"
     ],
@@ -514,7 +513,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -528,12 +527,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Claude Code 版本 2.1.329"
   },
   {
     "id": "claude-code-changelog-80027eeae37ad5f1",
     "title": "2.1.333",
-    "titleZh": "Claude Code 版本 2.1.333",
     "topics": [
       "发布说明"
     ],
@@ -558,7 +557,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -572,12 +571,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Claude Code 版本 2.1.333"
   },
   {
     "id": "claude-code-changelog-90fc0804bb910bf4",
     "title": "2.1.323",
-    "titleZh": "Claude Code 版本 2.1.323",
     "topics": [
       "发布说明"
     ],
@@ -602,7 +601,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -616,12 +615,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Claude Code 版本 2.1.323"
   },
   {
     "id": "claude-code-changelog-92904e77c21f917b",
     "title": "2.1.332",
-    "titleZh": "Claude Code 版本 2.1.332",
     "topics": [
       "发布说明"
     ],
@@ -646,7 +645,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -660,12 +659,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Claude Code 版本 2.1.332"
   },
   {
     "id": "claude-code-changelog-bb6af5c51b6716dc",
     "title": "2.1.328",
-    "titleZh": "Claude Code 版本 2.1.328",
     "topics": [
       "发布说明"
     ],
@@ -690,7 +689,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -704,12 +703,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Claude Code 版本 2.1.328"
   },
   {
     "id": "claude-code-changelog-d97e2c2d33b2c5fa",
     "title": "2.1.325",
-    "titleZh": "Claude Code 版本 2.1.325",
     "topics": [
       "发布说明"
     ],
@@ -734,7 +733,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -748,12 +747,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Claude Code 版本 2.1.325"
   },
   {
     "id": "claude-code-changelog-e5334619574cec12",
     "title": "2.1.330",
-    "titleZh": "Claude Code 版本 2.1.330",
     "topics": [
       "发布说明"
     ],
@@ -778,7 +777,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -792,12 +791,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Claude Code 版本 2.1.330"
   },
   {
     "id": "claude-platform-notes-001b0c96563ccb2e",
     "title": "Claude Platform release notes — November 30, 2026",
-    "titleZh": "Analytics API 新项目体验",
     "topics": [
       "发布说明"
     ],
@@ -822,7 +821,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -836,12 +835,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Analytics API 新项目体验"
   },
   {
     "id": "claude-platform-notes-158906c988cc4f48",
     "title": "Claude Platform release notes — November 23, 2026",
-    "titleZh": "Analytics API 项目消息计数",
     "topics": [
       "发布说明"
     ],
@@ -866,7 +865,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -880,12 +879,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Analytics API 项目消息计数"
   },
   {
     "id": "claude-platform-notes-1f2e2ab9518bf59b",
     "title": "Claude Platform release notes — November 23, 2026",
-    "titleZh": "Analytics API 网页搜索计数",
     "topics": [
       "发布说明"
     ],
@@ -910,7 +909,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -924,12 +923,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Analytics API 网页搜索计数"
   },
   {
     "id": "claude-platform-notes-67777179d913b4de",
     "title": "Claude Platform release notes — November 30, 2026",
-    "titleZh": "移除 Claude Opus 4.8 的快速模式",
     "topics": [
       "发布说明"
     ],
@@ -954,7 +953,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -968,12 +967,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "移除 Claude Opus 4.8 的快速模式"
   },
   {
     "id": "claude-platform-notes-79d083b08ba4f892",
     "title": "Claude Platform release notes — November 23, 2026",
-    "titleZh": "企业前沿防护措施",
     "topics": [
       "发布说明"
     ],
@@ -998,7 +997,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1012,12 +1011,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "企业前沿防护措施"
   },
   {
     "id": "claude-platform-notes-bba8bcaba0db0761",
     "title": "Claude Platform release notes — November 23, 2026",
-    "titleZh": "Claude Opus 4.5 弃用",
     "topics": [
       "发布说明"
     ],
@@ -1042,7 +1041,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1056,12 +1055,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Claude Opus 4.5 弃用"
   },
   {
     "id": "claude-platform-notes-c2c406f1ba135460",
     "title": "Claude Platform release notes — November 30, 2026",
-    "titleZh": "Compliance API 新项目体验",
     "topics": [
       "发布说明"
     ],
@@ -1086,7 +1085,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1100,12 +1099,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Compliance API 新项目体验"
   },
   {
     "id": "claude-platform-notes-d630639f870089f4",
     "title": "Claude Platform release notes — November 30, 2026",
-    "titleZh": "Claude Sonnet 4.5 退役",
     "topics": [
       "发布说明"
     ],
@@ -1130,7 +1129,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1144,12 +1143,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Claude Sonnet 4.5 退役"
   },
   {
     "id": "claude-platform-notes-e04a244a67f6c414",
     "title": "Claude Platform release notes — November 23, 2026",
-    "titleZh": "Analytics API 连接器登录计数",
     "topics": [
       "发布说明"
     ],
@@ -1174,7 +1173,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1188,12 +1187,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Analytics API 连接器登录计数"
   },
   {
     "id": "claude-platform-notes-ec5d17dea0efd7a7",
     "title": "Claude Platform release notes — November 23, 2026",
-    "titleZh": "存储 webhook 事件",
     "topics": [
       "发布说明"
     ],
@@ -1218,7 +1217,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1232,12 +1231,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "存储 webhook 事件"
   },
   {
     "id": "deepmind-blog-0e9fb0eb84f13acf",
     "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-    "titleZh": "推出 AlphaProof Code：在深度验证复杂软件上的突破",
     "topics": [
       "研究"
     ],
@@ -1262,7 +1261,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1276,12 +1275,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "推出 AlphaProof Code：在深度验证复杂软件上的突破"
   },
   {
     "id": "deepmind-blog-1972a6107d7cc016",
     "title": "Opening the datasets behind our AI weather models",
-    "titleZh": "开放我们 AI 天气模型背后的数据集",
     "topics": [
       "研究"
     ],
@@ -1306,7 +1305,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1320,12 +1319,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "开放我们 AI 天气模型背后的数据集"
   },
   {
     "id": "deepmind-blog-55cb0588b3e8436e",
     "title": "Gemini 4 Carbon is now available",
-    "titleZh": "Gemini 4 Carbon 现已可用",
     "topics": [
       "研究"
     ],
@@ -1350,7 +1349,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1364,12 +1363,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Gemini 4 Carbon 现已可用"
   },
   {
     "id": "deepmind-blog-5b69826eead48a96",
     "title": "Introducing Gemini 4 Hydrogen",
-    "titleZh": "推出 Gemini 4 Hydrogen",
     "topics": [
       "研究"
     ],
@@ -1394,7 +1393,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1408,12 +1407,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "推出 Gemini 4 Hydrogen"
   },
   {
     "id": "deepmind-blog-616293296550946f",
     "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-    "titleZh": "从谱图到结构：用面向 Google Antigravity 的 Mass Spec Skills 识别分子",
     "topics": [
       "研究"
     ],
@@ -1438,7 +1437,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1452,12 +1451,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "从谱图到结构：用面向 Google Antigravity 的 Mass Spec Skills 识别分子"
   },
   {
     "id": "deepmind-blog-6b6709b612e5913e",
     "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-    "titleZh": "Gemini Robotics 2.5 加快现实世界中的通用灵巧操作",
     "topics": [
       "研究"
     ],
@@ -1482,7 +1481,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1496,12 +1495,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Gemini Robotics 2.5 加快现实世界中的通用灵巧操作"
   },
   {
     "id": "deepmind-blog-895b540db6a8889e",
     "title": "Finding faster quantum algorithms with agents and formal verification",
-    "titleZh": "用智能体与形式化验证寻找更快的量子算法",
     "topics": [
       "研究"
     ],
@@ -1526,7 +1525,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1540,12 +1539,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "用智能体与形式化验证寻找更快的量子算法"
   },
   {
     "id": "deepmind-blog-ba0fcf4e325b4115",
     "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-    "titleZh": "AlphaGenome 2：解读细胞如何读取 DNA，以便更好地理解疾病",
     "topics": [
       "研究"
     ],
@@ -1570,7 +1569,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1584,12 +1583,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "AlphaGenome 2：解读细胞如何读取 DNA，以便更好地理解疾病"
   },
   {
     "id": "deepmind-blog-ca9ca0837de1673f",
     "title": "Genie 4 is now available",
-    "titleZh": "Genie 4 现已可用",
     "topics": [
       "研究"
     ],
@@ -1614,7 +1613,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1628,12 +1627,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Genie 4 现已可用"
   },
   {
     "id": "deepmind-blog-fd9bebbff7e69286",
     "title": "Introducing Gemini 4 Neon",
-    "titleZh": "推出 Gemini 4 Neon",
     "topics": [
       "研究"
     ],
@@ -1658,7 +1657,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1672,12 +1671,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "推出 Gemini 4 Neon"
   },
   {
     "id": "github-changelog-69c0601d70f93f1e",
     "title": "Copilot code review billing will default to the organization",
-    "titleZh": "Copilot 代码审查的计费将默认归组织",
     "topics": [
       "发布说明"
     ],
@@ -1702,7 +1701,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1716,12 +1715,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Copilot 代码审查的计费将默认归组织"
   },
   {
     "id": "github-changelog-99f1203c621dbf07",
     "title": "Automation and more in GitHub Copilot for JetBrains",
-    "titleZh": "GitHub Copilot for JetBrains 中的自动化及其他内容",
     "topics": [
       "发布说明"
     ],
@@ -1746,7 +1745,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1760,12 +1759,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "GitHub Copilot for JetBrains 中的自动化及其他内容"
   },
   {
     "id": "github-changelog-ca05aa11881f9341",
     "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-    "titleZh": "Claude Opus 4.8（快速）于 2026 年 11 月 30 日弃用",
     "topics": [
       "发布说明"
     ],
@@ -1790,7 +1789,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1804,7 +1803,8 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Claude Opus 4.8（快速）于 2026 年 11 月 30 日弃用"
   },
   {
     "id": "huggingface-blog-0077e07924e43bf7",
@@ -1833,7 +1833,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1876,7 +1876,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1895,7 +1895,6 @@
   {
     "id": "huggingface-blog-10d2162787d225eb",
     "title": "State of Open Source on Hugging Face: Fall 2026",
-    "titleZh": "Hugging Face 开源现状：2026 年秋季",
     "topics": [
       "模型"
     ],
@@ -1920,7 +1919,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1934,7 +1933,8 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Hugging Face 开源现状：2026 年秋季"
   },
   {
     "id": "huggingface-blog-6852b0c2f6764cdd",
@@ -1963,7 +1963,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2006,7 +2006,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2049,7 +2049,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2092,7 +2092,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2135,7 +2135,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2178,7 +2178,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2221,7 +2221,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2264,7 +2264,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2307,7 +2307,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2350,7 +2350,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2393,7 +2393,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2436,7 +2436,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2479,7 +2479,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2522,7 +2522,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2565,7 +2565,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2608,7 +2608,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2651,7 +2651,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2670,7 +2670,6 @@
   {
     "id": "mistral-news-2947b34346514aae",
     "title": "Cloudera and Mistral Partner to Bring Specialized, Sovereign Intelligence to Enterprise Data",
-    "titleZh": "Cloudera 与 Mistral 合作，把专用的主权智能带入企业数据",
     "topics": [
       "新闻"
     ],
@@ -2695,7 +2694,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2709,12 +2708,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Cloudera 与 Mistral 合作，把专用的主权智能带入企业数据"
   },
   {
     "id": "mistral-news-370d8453b070a7bf",
     "title": "Introducing Timestral",
-    "titleZh": "推出 Timestral",
     "topics": [
       "新闻"
     ],
@@ -2739,7 +2738,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2753,12 +2752,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "推出 Timestral"
   },
   {
     "id": "mistral-news-47bb3376ffa7931e",
     "title": "Introducing Mistral Multimodal Embed",
-    "titleZh": "推出 Mistral Multimodal Embed",
     "topics": [
       "新闻"
     ],
@@ -2783,7 +2782,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2797,12 +2796,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "推出 Mistral Multimodal Embed"
   },
   {
     "id": "mistral-news-4c6292fc5ecba5f2",
     "title": "Voxtral 3",
-    "titleZh": "Voxtral 3",
     "topics": [
       "新闻"
     ],
@@ -2827,7 +2826,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2841,12 +2840,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Voxtral 3"
   },
   {
     "id": "mistral-news-5a25565ab71a8d06",
     "title": "Le Chonk: Built for Coders, Trusted by Defenders.",
-    "titleZh": "Le Chonk：为编程者而做，受防御方信赖",
     "topics": [
       "新闻"
     ],
@@ -2871,7 +2870,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2885,12 +2884,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Le Chonk：为编程者而做，受防御方信赖"
   },
   {
     "id": "mistral-news-5bd02a39074589ea",
     "title": "Le Chonk brings the brains. Studio puts it to work.",
-    "titleZh": "Le Chonk 带来头脑，Studio 将其投入工作",
     "topics": [
       "新闻"
     ],
@@ -2915,7 +2914,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2929,12 +2928,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Le Chonk 带来头脑，Studio 将其投入工作"
   },
   {
     "id": "mistral-news-6f131bbed5e7925d",
     "title": "Introducing Mistral Large 4",
-    "titleZh": "推出 Mistral Large 4",
     "topics": [
       "新闻"
     ],
@@ -2959,7 +2958,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2973,12 +2972,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "推出 Mistral Large 4"
   },
   {
     "id": "mistral-news-70a5d3bd151a6231",
     "title": "Mistral and Mozilla are bringing open, private and multilingual AI to your web browser",
-    "titleZh": "Mistral 与 Mozilla 正把开放、私密且多语言的 AI 带入网页浏览器",
     "topics": [
       "新闻"
     ],
@@ -3003,7 +3002,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -3017,12 +3016,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Mistral 与 Mozilla 正把开放、私密且多语言的 AI 带入网页浏览器"
   },
   {
     "id": "mistral-news-856c26ca4c2d04bc",
     "title": "Mistral Advances AI for Engineering with NVIDIA",
-    "titleZh": "Mistral 与 NVIDIA 推进工程领域的 AI",
     "topics": [
       "新闻"
     ],
@@ -3047,7 +3046,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -3061,12 +3060,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "Mistral 与 NVIDIA 推进工程领域的 AI"
   },
   {
     "id": "mistral-news-ee4dc087c2001832",
     "title": "Hallo, Deutschland!",
-    "titleZh": "你好，德国！",
     "topics": [
       "新闻"
     ],
@@ -3091,7 +3090,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -3105,12 +3104,12 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "你好，德国！"
   },
   {
     "id": "nist-it-https-www-nist-gov-node-1921871",
     "title": "Comments on Software and Agentic AI Identity Concept Paper",
-    "titleZh": "关于《软件与智能体 AI 身份概念文件》的意见",
     "topics": [
       "标准"
     ],
@@ -3135,7 +3134,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-01T10:35:33Z",
+    "updatedAt": "2026-12-01T10:39:30Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -3149,7 +3148,8 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "关于《软件与智能体 AI 身份概念文件》的意见"
   },
   {
     "id": "origin-1e3d97e0e7cfaeb9",

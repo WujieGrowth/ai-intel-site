@@ -145,6 +145,14 @@
     "huggingface-blog-b0781d4fb6cfd139",
     "huggingface-blog-d8ce1ccdf4ac4fcb",
     "mistral-news-47bb3376ffa7931e",
-    "openai-news-ed36a6f663ddfbb0"
+    "openai-news-ed36a6f663ddfbb0",
+    "arxiv-cs-2611-41692v1",
+    "arxiv-cs-2611-41695v1",
+    "arxiv-cs-2611-41696v1",
+    "arxiv-cs-2611-41701v1",
+    "arxiv-cs-2611-41702v1",
+    "arxiv-cs-2611-41706v1",
+    "arxiv-cs-2611-41711v1",
+    "arxiv-cs-2611-41712v1"
   ]
 }

@@ -1,4 +1,5 @@
 import type { APIRoute } from "astro";
+import { rssFactDescription } from "../components/feed/fact-line";
 import { buildRssXml, escapeXml, siteBaseUrl } from "../contract/rss";
 import { visibleOnSite } from "../contract/schema";
 import type { PublicItem } from "../contract/types";
@@ -47,6 +48,7 @@ export function renderRssFeed(input: {
     basePath: input.basePath,
     selfPath,
     items: input.items.filter((item) => visibleOnSite(item)),
+    describeItem: rssFactDescription,
   });
   const selfUrl = `${siteOrigin}${selfPath}`;
   if (!xml.includes(`href="${escapeXml(selfUrl)}"`)) {

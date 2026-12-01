@@ -1,7 +1,9 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { displaySourceTime, displayTitle } from "../../src/components/feed/source-display";
+import { displaySourceLine, displaySourceTime, displayTitle } from "../../src/components/feed/source-display";
 import { titleRanges } from "../../src/scripts/feed-present";
 import type { SourcePublishedAt } from "../../src/contract/types";
+import { getItemById } from "../../src/data/public";
 
 function date(patch: Partial<SourcePublishedAt>): SourcePublishedAt {
   return {
@@ -15,6 +17,39 @@ function date(patch: Partial<SourcePublishedAt>): SourcePublishedAt {
     ...patch,
   };
 }
+
+describe("displaySourceLine", () => {
+  it("labels the official Hugging Face org path apart from a personal community post", () => {
+    const officialUrl = "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026";
+    const communityUrl = "https://huggingface.co/blog/nvidia/autofa";
+    expect(displaySourceLine("Hugging Face 社区", officialUrl)).toBe("Hugging Face");
+    expect(displaySourceLine("Hugging Face", officialUrl)).toBe("Hugging Face");
+    expect(displaySourceLine("Hugging Face 社区", communityUrl)).toBe("Hugging Face 社区");
+    expect(displaySourceLine("Hugging Face", communityUrl)).toBe("Hugging Face 社区");
+    expect(displaySourceLine("Hugging Face", "https://huggingface.co/blog/training-swarms")).toBe("Hugging Face");
+    expect(displaySourceLine("arXiv", "https://arxiv.org/abs/2611.34920")).toBe("arXiv");
+
+    const official = getItemById("huggingface-blog-10d2162787d225eb");
+    const community = getItemById("huggingface-blog-08fba4038b5b168c");
+    expect(official?.sourceUrl).toContain("/blog/huggingface/");
+    expect(displaySourceLine(official?.sourceName ?? "", official?.sourceUrl ?? "")).toBe("Hugging Face");
+    expect(displaySourceLine(community?.sourceName ?? "", community?.sourceUrl ?? "")).toContain("社区");
+    expect(displaySourceLine(community?.sourceName ?? "", community?.sourceUrl ?? "")).not.toBe(
+      displaySourceLine(official?.sourceName ?? "", official?.sourceUrl ?? ""),
+    );
+  });
+
+  it("keeps the stored source name on the search attribute", () => {
+    const list = readFileSync(new URL("../../src/components/feed/ItemList.astro", import.meta.url), "utf8");
+    const archive = readFileSync(new URL("../../src/pages/archive/index.astro", import.meta.url), "utf8");
+    expect(list).toContain("data-source-name={item.sourceName}");
+    expect(list).toContain("displaySourceLine(item.sourceName, item.sourceUrl)");
+    expect(archive).toContain("data-source-name={entry.item.sourceName}");
+    expect(archive).toContain("displaySourceLine(entry.item.sourceName, entry.item.sourceUrl)");
+    expect(list).not.toContain("badge");
+    expect(archive).not.toContain("badge");
+  });
+});
 
 describe("displayTitle", () => {
   it("turns inline TeX into Unicode and leaves the rest of the title", () => {

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { displaySourceLine } from "../../components/feed/source-display";
 import { withBase } from "../../lib/paths";
 import { getPublishedItems } from "../../data/public";
 import {
@@ -113,7 +114,7 @@ const pageNumbers = Array.from({ length: pages }, (_, index) => index + 1);
                   hidden={entry.offpage}
                 >
                   <p class="archive-priority" data-level={entry.item.priority}>{entry.item.priority}</p>
-                  <p class="archive-source">{entry.item.sourceName}</p>
+                  <p class="archive-source">{displaySourceLine(entry.item.sourceName, entry.item.sourceUrl)}</p>
                   <div class="archive-main">
                     <h3 class="archive-title">
                       <a href={withBase(`items/${entry.item.id}/`)} data-display-title={entry.display}>{entry.display}</a>

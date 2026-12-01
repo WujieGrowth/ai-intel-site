@@ -1,6 +1,8 @@
+import { huggingfacePost } from "../../collect/select";
 import { formatSourceDate } from "../../contract/dates";
 import { formatPriority } from "../../contract/format";
 import type { Priority, PublicItem, SourcePublishedAt } from "../../contract/types";
+import { displaySourceLine } from "../feed/source-display";
 
 /** Used when a record has no editorial judgment of its own. */
 export const NO_ANALYSIS = "本站未对该条做交叉核验";
@@ -182,7 +184,7 @@ export function buildDetailBrief(item: PublicItem): DetailModel {
     title,
     titleLang: /[\u4e00-\u9fff]/.test(title) ? undefined : "en",
     crumb: crumbLabel(title),
-    sourceName: item.sourceName,
+    sourceName: displaySourceLine(item.sourceName, item.sourceUrl),
     kickerTime: kickerTime(item.sourcePublishedAt, clock),
     timeDatetime: timeDatetime(item.sourcePublishedAt, clock),
     publicId,
@@ -303,12 +305,25 @@ function huggingfaceOrg(url: string): string | null {
   return match?.[1] ?? null;
 }
 
+/** Personal Hugging Face blog posts. The official `huggingface` org path is not one of them. */
+function communityOrgOf(item: PublicItem): string | null {
+  const post = huggingfacePost(item.sourceUrl);
+  if (post?.kind === "official") return null;
+  if (post?.kind === "community") return post.org;
+  if (!item.sourceName.includes("社区")) return null;
+  return huggingfaceOrg(item.sourceUrl);
+}
+
+function shownSource(item: PublicItem): string {
+  return displaySourceLine(item.sourceName, item.sourceUrl);
+}
+
 function authorsOf(item: PublicItem): string {
   const line = item.facts.find((fact) => /^作者[:：]/.test(fact));
   const names = line?.replace(/^作者[:：]\s*/, "").trim() ?? "";
   if (names && names !== "来源未提供") return names.replace(/、/g, ", ");
-  const org = huggingfaceOrg(item.sourceUrl);
-  if (org && item.sourceName.includes("社区")) return `社区标识 ${org}（来自网址，不是官方实名）`;
+  const org = communityOrgOf(item);
+  if (org) return `社区标识 ${org}（来自网址，不是官方实名）`;
   return "来源未提供";
 }
 
@@ -323,14 +338,13 @@ function venueOf(item: PublicItem, arxiv: ArxivIdentity | null): string {
     const anchor = urlAnchor(item.sourceUrl);
     return anchor ? `Claude 平台发布说明，锚点 ${anchor}` : "Claude 平台发布说明";
   }
-  if (host === "x.com") return `${item.sourceName} 官方账号上的公开帖`;
+  if (host === "x.com") return `${shownSource(item)} 官方账号上的公开帖`;
   if (host === "blog.google") return "Google 官方博客";
-  if (item.sourceName.includes("社区")) {
-    const org = huggingfaceOrg(item.sourceUrl);
-    return org ? `Hugging Face 博客社区帖，标识 ${org}` : "Hugging Face 博客社区帖";
-  }
+  const org = communityOrgOf(item);
+  if (org) return `Hugging Face 博客社区帖，标识 ${org}`;
+  const name = shownSource(item);
   const topic = item.topics.find((entry) => entry !== "公开来源");
-  return topic ? `${item.sourceName}（${topic}）` : item.sourceName;
+  return topic ? `${name}（${topic}）` : name;
 }
 
 function licenseOf(item: PublicItem): string {
@@ -343,7 +357,7 @@ function licenseOf(item: PublicItem): string {
   if (host === "platform.claude.com") {
     return "条目来自 Claude 平台公开的产品与 API 发布说明。说明正文未转载，版权归原发布方。";
   }
-  return `只保存 ${item.sourceName} 的标题、时间和官方链接。全文未转载，版权归原发布方。`;
+  return `只保存 ${shownSource(item)} 的标题、时间和官方链接。全文未转载，版权归原发布方。`;
 }
 
 function verificationOf(item: PublicItem): string {
@@ -400,19 +414,18 @@ function readingLine(item: PublicItem, title: string): string {
   if (host === "nist.gov" || host.endsWith(".nist.gov")) {
     return `从标题看，这是 NIST 公开供稿中的「${title}」。供稿没有收录正文，因此不能判断文件是征求意见、草案还是已经发布。`;
   }
-  if (item.sourceName.includes("社区")) {
-    const org = huggingfaceOrg(item.sourceUrl);
-    const who = org ? `，网址里的作者标识是 ${org}` : "";
-    return `从标题看，这是社区帖「${title}」${who}。它不是平台官方公告，标题里的做法也不能当成平台推荐。`;
+  const org = communityOrgOf(item);
+  if (org) {
+    return `从标题看，这是社区帖「${title}」，网址里的作者标识是 ${org}。它不是平台官方公告，标题里的做法也不能当成平台推荐。`;
   }
   if (host === "x.com") {
-    return `从标题看，这是 ${item.sourceName} 发出的公开帖「${title}」。没有核对帖内视频或后续回复，不能把标题写成已经证实的主张。`;
+    return `从标题看，这是 ${shownSource(item)} 发出的公开帖「${title}」。没有核对帖内视频或后续回复，不能把标题写成已经证实的主张。`;
   }
   if (host === "blog.google") {
     return `从标题看，这是 Google 官方博客的「${title}」。博客正文里的能力和价格没有记进这条记录，不能外推。`;
   }
   const where = topics.length > 0 ? `主题为${topics.join("、")}。` : "";
-  return `从标题看，这是 ${item.sourceName} 的公开条目「${title}」。${where}正文没有入库，不能确认标题里的主张是否已经落地。`;
+  return `从标题看，这是 ${shownSource(item)} 的公开条目「${title}」。${where}正文没有入库，不能确认标题里的主张是否已经落地。`;
 }
 
 function gapLine(item: PublicItem, title: string): string {
@@ -427,7 +440,7 @@ function gapLine(item: PublicItem, title: string): string {
       ? `原文锚点「${anchor}」只标明位置。没有第二份记录可以对照，因此不能判断这个锚点对应的行为是否值得跟进。`
       : "没有第二份记录可以对照，因此不能判断这条发布说明是否值得跟进。";
   }
-  return `目前公开记录里只有这一条 ${item.sourceName} 来源，没有另一处可以对照，因此不能把标题中的主张当成已经核实的结论。`;
+  return `目前公开记录里只有这一条 ${shownSource(item)} 来源，没有另一处可以对照，因此不能把标题中的主张当成已经核实的结论。`;
 }
 
 function specificStatements(item: PublicItem): string[] {

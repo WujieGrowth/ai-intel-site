@@ -55,7 +55,7 @@ PUBLIC_BASE_PATH=/ai-intel-site/ PUBLIC_SITE_URL=https://wujiegrowth.github.io n
 
 私人连接器留在仓库外。它不能被 Actions 调用。连接器输出用 `import-raw` 只做本地去重，公开结果永远是 0 条。
 
-已经单独核实的公开原文，写到 `main` 上的 `inbound/verified/<文件名>.json`。推送到这个路径会跑 `.github/workflows/accept-public.yml`：校验、写入 `src/data/published/`、构建并部署。文件名只能是小写字母、数字、点或连字符，最长 61 个字符，并且以 `.json` 结尾。
+已经单独核实的公开原文，写到 `main` 上的 `inbound/verified/<文件名>.json`。推送到这个路径会跑 `.github/workflows/accept-public.yml`：校验、写入 `src/data/published/`、构建并部署。这次导入不运行 `npm run collect`，所以不会把定时来源再抓一遍，也不会改写无关条目的 `updatedAt`。规范网址已经在已发布列表里的，跳过，并保留该行已经写上的字段（例如展示标题）。新的 origin 行补进同一窗口。每天 00:00 UTC 的 Publish 仍会完整采集。文件名只能是小写字母、数字、点或连字符，最长 61 个字符，并且以 `.json` 结尾。
 
 公开文件只允许这些字段：
 
@@ -96,13 +96,13 @@ npm run accept-verified -- --input inbound/verified/2026-11-22.json --at 2026-11
 ## 工作流
 
 - `.github/workflows/ci.yml`：pull request 和 `main` 上做检查、测试、构建、扫描和子路径冒烟。权限只有 `contents: read`。
-- `.github/workflows/publish.yml`：每天 00:00 UTC（上海 08:00）、手动，以及 `main` 上除了只改 `src/data/published/**` 之外的推送。采集、在数据有变化时提交、构建，并上传一次 Pages 产物。部署是后面的单独任务。`GITHUB_TOKEN` 只申请 `contents: write`、`pages: write` 和 `id-token: write`。只改已发布数据的提交不会再次触发，避免循环。
-- `.github/workflows/accept-public.yml`：`main` 上 `inbound/verified/**` 的推送，或手动指定该目录里的一个文件。只导入已核实的公开原文，不调用生财接口。导入、写入和上传与部署分开。
+- `.github/workflows/publish.yml`：每天 00:00 UTC（上海 08:00）和手动运行会完整采集、构建并部署。`main` 上的其它推送也会完整采集，但只改 `src/data/published/**` 或只改 `inbound/verified/**` 的推送不会。前者避免采集提交自己再次触发；后者交给 accept-public 导入并部署，不再全量重抓。同一次推送里只要还有别的文件，仍然完整采集。路径过滤若没有拦住，`scripts/publish-scope.mjs` 会再看一遍 diff；读不到 diff 时仍采集，避免漏掉该跑的全量。部署是后面的单独任务。`GITHUB_TOKEN` 只申请 `contents: write`、`pages: write` 和 `id-token: write`。
+- `.github/workflows/accept-public.yml`：`main` 上 `inbound/verified/**` 的推送，或手动指定该目录里的一个文件。只导入已核实的公开原文，写入已发布数据，然后构建并部署。不运行 `npm run collect`，不调用生财接口。导入、写入和上传与部署分开。
 - `.github/workflows/pages.yml`：只能手动运行。默认 base 是 `/ai-intel-site/`，默认站点源是 `https://wujiegrowth.github.io`。构建上传和部署分开。
 
 部署失败时，在同一次运行里重跑失败的部署任务（Re-run failed jobs）。它使用上传任务记下的产物名称，不会重新采集或导入，也不会再上传一个同名产物。整次重跑会按新的尝试编号再上传，名称不同，因此不会和已有产物撞名。
 
-三个会部署的工作流共用并发组 `pages`，进行中的运行不会被取消，以免上传被截断后部署看不到产物，或重跑时出现第二个同名产物。
+三个会部署的工作流共用并发组 `pages`，进行中的运行不会被取消，以免上传被截断后部署看不到产物，或重跑时出现第二个同名产物。只推送 `inbound/verified/**` 不会启动 Publish，因此不会在这个组里再排一次全量采集。
 
 ## 边界
 

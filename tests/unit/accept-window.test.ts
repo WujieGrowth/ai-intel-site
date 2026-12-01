@@ -1,4 +1,4 @@
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -149,14 +149,146 @@ describe("accepted window", () => {
     for (const id of existingHistory) expect(history.ids).toContain(id);
     for (const row of incoming) expect(history.ids).toContain(row.id);
     expect(new Set(history.ids).size).toBe(history.ids.length);
-    expect(JSON.parse(readFileSync(path.join(dir, "src/data/published/site.json"), "utf8")).updatedAt).toBe(ACCEPTED_AT);
+    const siteAt = JSON.parse(readFileSync(path.join(dir, "src/data/published/site.json"), "utf8")).updatedAt as string;
+    const first = JSON.parse(result.stdout) as { unchanged?: boolean };
+    const previousSiteAt = JSON.parse(readFileSync(path.join(root, "src/data/published/site.json"), "utf8")).updatedAt as string;
+    expect(siteAt).toBe(first.unchanged === true ? previousSiteAt : ACCEPTED_AT);
+    for (const row of previous) {
+      if (row.id.startsWith("origin-")) continue;
+      const after = published.find((item) => item.id === row.id);
+      if (!after) continue;
+      expect(after.updatedAt).toBe(row.updatedAt);
+    }
 
-    const again = acceptPublished(dir, ["--all-inbound", "--at", "2026-12-01T08:10:00Z", "--write-published"]);
+    const later = "2026-12-01T08:10:00Z";
+    const again = acceptPublished(dir, ["--all-inbound", "--at", later, "--write-published"]);
     expect(again.code).toBe(0);
     expect(again.stderr).toBe("");
+    expect(JSON.parse(again.stdout)).toMatchObject({ unchanged: true, scheduled: false, added: 0, updated: 0 });
     const second = readItems(dir);
     expect(second).toHaveLength(PUBLIC_FEED_CAP);
     expect(new Set(second.map((row) => row.id))).toEqual(publishedIds);
+    expect(JSON.parse(readFileSync(path.join(dir, "src/data/published/site.json"), "utf8")).updatedAt).toBe(siteAt);
+    expect(second.map((row) => row.updatedAt)).toEqual(published.map((row) => row.updatedAt));
+  });
+
+  it("adds a new origin, skips a canonical duplicate, and does not collect sources", () => {
+    const collectedAt = "2026-11-02T00:00:00Z";
+    const keptAt = "2026-11-22T11:21:43Z";
+    const keptUrl = "https://openai.com/index/synthetic-kept-note";
+    const freshUrl = "https://www.anthropic.com/research/synthetic-new-note";
+    const collectorUrl = "https://arxiv.org/abs/2611.00077v2";
+    const kept = readAcceptedText(verifiedFile([row(keptUrl)]), keptAt)[0];
+    if (!kept) throw new Error("missing kept origin");
+    const collector = item("arxiv-cs-kept-row", collectedAt, collectorUrl);
+    const inbound = "inbound/verified/synthetic-batch.json";
+    const dir = stage({
+      [inbound]: verifiedFile([row(`${keptUrl}?utm_source=again`), row(freshUrl)]),
+      "src/data/published/items.json": `${JSON.stringify([
+        { ...collector, displayTitle: "采集行的展示标题" },
+        { ...kept, displayTitle: "已写的展示标题" },
+      ], null, 2)}\n`,
+      "src/data/published/history.json": `${JSON.stringify({ ids: [collector.id, kept.id] })}\n`,
+      "src/data/published/site.json": readFileSync(path.join(root, "src/data/published/site.json"), "utf8"),
+    });
+    const siteBefore = JSON.parse(readFileSync(path.join(dir, "src/data/published/site.json"), "utf8")).updatedAt;
+    const calls: string[] = [];
+    const originalFetch = globalThis.fetch;
+    globalThis.fetch = (async (input: RequestInfo | URL) => {
+      calls.push(String(input));
+      throw new Error("collect-should-not-fetch");
+    }) as typeof fetch;
+    let written: ReturnType<typeof acceptPublished>;
+    try {
+      written = acceptPublished(dir, ["--input", inbound, "--at", ACCEPTED_AT, "--write-published"]);
+    } finally {
+      globalThis.fetch = originalFetch;
+    }
+    expect(written.code).toBe(0);
+    expect(written.stderr).toBe("");
+    expect(calls).toEqual([]);
+    expect(existsSync(path.join(dir, "src/data/published/health.json"))).toBe(false);
+    expect(existsSync(path.join(dir, "src/data/published/feed-cache.json"))).toBe(false);
+    expect(JSON.parse(written.stdout)).toMatchObject({
+      ok: true,
+      scheduled: false,
+      added: 1,
+      updated: 0,
+      skipped: 1,
+    });
+
+    const raw = JSON.parse(readFileSync(path.join(dir, "src/data/published/items.json"), "utf8")) as Array<
+      Record<string, unknown>
+    >;
+    const keptRows = raw.filter((entry) => entry.sourceUrl === kept.sourceUrl);
+    expect(keptRows).toHaveLength(1);
+    expect(keptRows[0]).toMatchObject({
+      id: kept.id,
+      updatedAt: keptAt,
+      displayTitle: "已写的展示标题",
+      title: kept.title,
+    });
+    const collectorRow = raw.find((entry) => entry.id === collector.id);
+    expect(collectorRow).toMatchObject({ updatedAt: collectedAt, displayTitle: "采集行的展示标题" });
+    const fresh = raw.filter((entry) => entry.sourceUrl === freshUrl);
+    expect(fresh).toHaveLength(1);
+    expect(String(fresh[0]?.id)).toMatch(/^origin-/);
+    expect(fresh[0]?.updatedAt).toBe(ACCEPTED_AT);
+    expect(raw.some((entry) => entry.id !== collector.id && entry.id !== kept.id && entry.sourceUrl === collectorUrl)).toBe(false);
+    expect(JSON.parse(readFileSync(path.join(dir, "src/data/published/site.json"), "utf8")).updatedAt).toBe(ACCEPTED_AT);
+    expect(siteBefore).not.toBe(ACCEPTED_AT);
+
+    const duplicateOnly = "inbound/verified/synthetic-duplicate.json";
+    const dupDir = path.join(dir, duplicateOnly);
+    mkdirSync(path.dirname(dupDir), { recursive: true });
+    writeFileSync(dupDir, verifiedFile([row("https://arxiv.org/abs/2611.00077")]));
+    const skippedPaper = acceptPublished(dir, ["--input", duplicateOnly, "--at", "2026-12-01T09:00:00Z", "--write-published"]);
+    expect(skippedPaper.code).toBe(0);
+    expect(JSON.parse(skippedPaper.stdout)).toMatchObject({ unchanged: true, scheduled: false, added: 0, updated: 0, skipped: 1 });
+    const afterPaper = JSON.parse(readFileSync(path.join(dir, "src/data/published/items.json"), "utf8")) as Array<
+      Record<string, unknown>
+    >;
+    expect(afterPaper.find((entry) => entry.id === collector.id)).toMatchObject({
+      updatedAt: collectedAt,
+      displayTitle: "采集行的展示标题",
+    });
+    expect(afterPaper.some((entry) => String(entry.id).startsWith("origin-") && String(entry.sourceUrl).includes("2611.00077"))).toBe(false);
+    expect(JSON.parse(readFileSync(path.join(dir, "src/data/published/site.json"), "utf8")).updatedAt).toBe(ACCEPTED_AT);
+  });
+
+  it("updates one origin and keeps a display title without bumping other rows", () => {
+    const collectedAt = "2026-11-02T00:00:03Z";
+    const keptAt = "2026-11-22T11:21:43Z";
+    const keptUrl = "https://deepmind.google/blog/synthetic-kept-note";
+    const kept = readAcceptedText(verifiedFile([row(keptUrl, "合成公开标题一二")]), keptAt)[0];
+    if (!kept) throw new Error("missing kept origin");
+    const collector = item("arxiv-cs-other-row", collectedAt, "https://arxiv.org/abs/2611.00088v1");
+    const inbound = "inbound/verified/synthetic-update.json";
+    const dir = stage({
+      [inbound]: verifiedFile([row(keptUrl, "改写后的公开标题")]),
+      "src/data/published/items.json": `${JSON.stringify([
+        { ...collector, displayTitle: "另一行的展示标题" },
+        { ...kept, displayTitle: "保留的展示标题" },
+      ], null, 2)}\n`,
+      "src/data/published/history.json": `${JSON.stringify({ ids: [collector.id, kept.id] })}\n`,
+      "src/data/published/site.json": readFileSync(path.join(root, "src/data/published/site.json"), "utf8"),
+    });
+    const written = acceptPublished(dir, ["--input", inbound, "--at", ACCEPTED_AT, "--write-published"]);
+    expect(written.code).toBe(0);
+    expect(written.stderr).toBe("");
+    expect(JSON.parse(written.stdout)).toMatchObject({ scheduled: false, added: 0, updated: 1, skipped: 0 });
+    const raw = JSON.parse(readFileSync(path.join(dir, "src/data/published/items.json"), "utf8")) as Array<
+      Record<string, unknown>
+    >;
+    expect(raw.map((entry) => entry.id)).toEqual([collector.id, kept.id]);
+    expect(raw[0]).toMatchObject({ updatedAt: collectedAt, displayTitle: "另一行的展示标题", title: collector.title });
+    expect(raw[1]).toMatchObject({
+      id: kept.id,
+      title: "改写后的公开标题",
+      displayTitle: "保留的展示标题",
+      updatedAt: ACCEPTED_AT,
+    });
+    expect(existsSync(path.join(dir, "src/data/published/health.json"))).toBe(false);
   });
 });
 
@@ -187,10 +319,39 @@ function readHistory(dir: string): { ids: string[] } {
 }
 
 function readAccepted(rel: string, at: string): PublicItem[] {
-  const decided = acceptVerified(readFileSync(path.join(root, rel), "utf8"), at);
+  return readAcceptedText(readFileSync(path.join(root, rel), "utf8"), at);
+}
+
+function readAcceptedText(text: string, at: string): PublicItem[] {
+  const decided = acceptVerified(text, at);
   if (!decided.ok) throw new Error(decided.errors.join("\n"));
   if (decided.value.refusals.length > 0) throw new Error(decided.value.refusals.map((row) => row.reasons.join(",")).join("\n"));
   return decided.value.items;
+}
+
+function verifiedFile(items: Array<Record<string, unknown>>): string {
+  return JSON.stringify({ kind: "verified-public-origins", schemaVersion: 1, items });
+}
+
+function row(evidenceUrl: string, title = "合成公开标题一二"): Record<string, unknown> {
+  return {
+    evidenceUrl,
+    title,
+    facts: ["这条事实是为测试新写的。"],
+    sourceLabel: "合成来源",
+    discoveredVia: "scys-private-bridge",
+    verified: true,
+    endorsement: false,
+    sourcePublishedAt: {
+      raw: "2026-11-20",
+      year: 2026,
+      month: 11,
+      day: 20,
+      time: null,
+      timezone: null,
+      certainty: "date-only",
+    },
+  };
 }
 
 function publishedTemplate(): PublicItem {

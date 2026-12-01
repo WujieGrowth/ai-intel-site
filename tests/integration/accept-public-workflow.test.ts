@@ -16,6 +16,7 @@ describe("accept-public workflow", () => {
     expect(workflow).toContain("accept-verified");
     expect(workflow).toContain(checkoutSha);
     expect(workflow).not.toContain("schedule:");
+    expect(workflow).not.toContain("npm run collect");
     expect(workflow).not.toContain("pull_request");
     expect(workflow).not.toContain("listAiFeedItems");
     expect(workflow).not.toContain("candidateId");
@@ -28,5 +29,20 @@ describe("accept-public workflow", () => {
     expect(publish).not.toContain("import-raw");
     expect(publish).not.toContain("listAiFeedItems");
     expect(publish).toContain("npm run collect");
+    expect(publish).toContain("0 0 * * *");
+  });
+
+  it("leaves an inbound-only push to import and deploy without a full collect", () => {
+    const source = readFileSync(join(root, "scripts/merge-verified.ts"), "utf8");
+    expect(publish).toContain("inbound/verified/**");
+    expect(publish).toContain('if [ "$EVENT_NAME" != "push" ]');
+    expect(publish).toContain("scripts/publish-scope.mjs");
+    expect(publish).toContain("steps.scope.outputs.collect == 'true'");
+    expect(publish).toContain("needs.publish.outputs.collect == 'true'");
+    expect(workflow).toContain("npm run build");
+    expect(workflow).toContain("deploy-pages@");
+    expect(source).not.toContain("enabledSources");
+    expect(source).not.toContain("fetchAllowlisted");
+    expect(source).not.toContain("npm run collect");
   });
 });

@@ -5,6 +5,7 @@ import { isAllowedFetchUrl } from "../contract/ssrf";
  * Public originals a reviewed handoff may cite.
  * Exact hosts only. This is not a fetch allowlist, and Actions does not request these URLs.
  * Redirects are not followed: the submitted host must already be the canonical one.
+ * github.io is not a wildcard, and news.ycombinator.com is not a citation host.
  */
 export const PUBLIC_EVIDENCE_HOSTS = [
   "x.com",
@@ -18,12 +19,15 @@ export const PUBLIC_EVIDENCE_HOSTS = [
   "code.claude.com",
   "mistral.ai",
   "www.anthropic.com",
+  "careersatdoordash.com",
+  "geohot.github.io",
 ] as const;
 
 export type EvidenceHost = (typeof PUBLIC_EVIDENCE_HOSTS)[number];
 
 const MAX_EVIDENCE_URL = 200;
 const SLUG = /^[A-Za-z0-9][A-Za-z0-9-]{1,120}$/;
+const HTML_SLUG = /^[A-Za-z0-9][A-Za-z0-9-]{1,120}\.html$/;
 const ARXIV_ABS = /^\d{4}\.\d{4,5}(?:v\d{1,3})?$/;
 const X_ACCOUNT = /^[A-Za-z0-9_]{2,15}$/;
 const X_STATUS = /^\d{5,20}$/;
@@ -90,6 +94,9 @@ export function evidenceTopics(host: string, url: string): string[] {
       return ["标准"];
     case "www.anthropic.com":
       return new URL(url).pathname.startsWith("/research/") ? ["研究"] : ["新闻"];
+    case "careersatdoordash.com":
+    case "geohot.github.io":
+      return ["官方博客"];
     default:
       return ["官方博客"];
   }
@@ -123,6 +130,10 @@ function pathAllowed(host: EvidenceHost, url: URL): boolean {
       return nistItem(parts);
     case "www.anthropic.com":
       return oneUnder(parts, "news") || oneUnder(parts, "research");
+    case "careersatdoordash.com":
+      return underBlog(parts, false);
+    case "geohot.github.io":
+      return underBlog(parts, true);
     default: {
       const unreachable: never = host;
       return unreachable;
@@ -158,6 +169,15 @@ function nistItem(parts: readonly string[]): boolean {
 
 function oneUnder(parts: readonly string[], prefix: string): boolean {
   return parts.length === 2 && parts[0] === prefix && SLUG.test(parts[1] ?? "");
+}
+
+/** `/blog/…` only. The index itself is not an article. `.html` is the geohot permalink suffix. */
+function underBlog(parts: readonly string[], allowHtml: boolean): boolean {
+  if (parts.length < 2 || parts[0] !== "blog") return false;
+  return parts.every((part, index) => {
+    if (SLUG.test(part)) return true;
+    return allowHtml && index === parts.length - 1 && HTML_SLUG.test(part);
+  });
 }
 
 function slugs(parts: readonly string[]): boolean {

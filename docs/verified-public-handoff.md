@@ -50,7 +50,7 @@
 
 比较前把主机改成小写，去掉路径末尾斜杠，去掉 `utm_*`、`fbclid`、`gclid`、`mc_cid`、`mc_eid`。去掉之后查询串里如果还有参数，整条拒绝，不用查询串区分原文。片段只保留 `#note-one` 这种小节编号，别的片段拒绝。
 
-路径段是字母或数字开头，后面只含字母、数字和连字符，至少两个字符。例外只有 X 的账号（可以有下划线）和 arXiv 编号（一个点，可选 `v` 加版本）。编码过的斜线、反斜线和 `.` / `..` 段拒绝。
+路径段是字母或数字开头，后面只含字母、数字和连字符，至少两个字符。例外只有 X 的账号（可以有下划线）、arXiv 编号（一个点，可选 `v` 加版本），以及 `geohot.github.io` 上 `/blog/` 的最后一段可以在同样的名字后加 `.html`。编码过的斜线、反斜线和 `.` / `..` 段拒绝。`.xml`、`.css` 这类其它扩展名拒绝。
 
 - `x.com`：`/<账号>/status/<5 到 20 位数字>`。账号 2 到 15 个字符，可以有下划线
 - `blog.google`：至少两级路径
@@ -63,8 +63,10 @@
 - `arxiv.org`：`/abs/<编号>`，例如 `2611.00001` 或 `2611.00001v1`。不接受 PDF、`export.arxiv.org`，也不接受带查询串的接口地址
 - `www.nist.gov`：`/news-events/news/<四位年>/<两位月>/<一篇>` 或把 `news` 换成 `events`。定时采集使用的就是这个主机
 - `www.anthropic.com`：`/news/<一篇>` 或 `/research/<一篇>`。`/research/team/` 这类多级目录不接受。Claude 平台发布说明不是 Anthropic 的全部新闻，所以新闻和研究页只用这个窄路径
+- `careersatdoordash.com`：`/blog/` 下至少再有一级。`/blog` 本身不接受。采集任务不抓这个博客，这里只允许已核实的引用。不接受 `www.careersatdoordash.com`
+- `geohot.github.io`：同样只接受 `/blog/` 下至少再有一级。最后一段可以带 `.html`，例如 `/blog/jekyll/update/<四位年>/<两位月>/<两位日>/<一篇>.html`。只这一台主机
 
-`deepmind.google` 和 `blog.google` 是不同网址，不能因为都提到 Google 就合成一条。`arxiv.org` 和 `export.arxiv.org`、`www.nist.gov` 和 `nist.gov`、`www.anthropic.com` 和 `anthropic.com` 也一样。
+`deepmind.google` 和 `blog.google` 是不同网址，不能因为都提到 Google 就合成一条。`arxiv.org` 和 `export.arxiv.org`、`www.nist.gov` 和 `nist.gov`、`www.anthropic.com` 和 `anthropic.com` 也一样。`geohot.github.io` 不能扩大成所有 `github.io`。`rjcorwin.github.io` 和其他未列出的主机都不接受。`news.ycombinator.com` 不在名单里；`/item?id=` 这种带查询串的讨论页不能当作 `evidenceUrl`。事实句可以提到 HN，证据网址仍用文章自己的主机。
 
 ## 和已有记录比较
 

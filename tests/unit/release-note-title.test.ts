@@ -139,7 +139,8 @@ describe("Claude release-note section titles", () => {
     expect(brief.subline).toBe("发布说明");
     expect(brief.facts.find((fact) => fact.label === "出处")?.value).toBe("Claude 平台发布说明");
     expect(brief.facts.every((fact) => !fact.value.includes(brief.title))).toBe(true);
-    expect(brief.inferences.join("\n")).toContain("fast-mode-claude-opus-4-8-removal");
+    expect(brief.inferences.join("\n")).not.toContain(brief.title);
+    expect(brief.inferences.join("\n")).not.toContain("Claude Platform release notes");
     expect(brief.inferences.join("\n")).not.toContain("只标出发布说明的日期");
     expect(brief.inferences.join("\n")).not.toContain("We’ve removed");
 

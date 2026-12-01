@@ -296,6 +296,16 @@
   color: var(--link-hover, var(--ink));
 }
 
+[data-filter-root] .item-fact {
+  margin: 0.45rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
 [data-filter-root] .item-topics {
   margin: 0.4rem 0 0;
   color: var(--ink-soft);

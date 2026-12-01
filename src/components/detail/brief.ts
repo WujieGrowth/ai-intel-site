@@ -395,56 +395,46 @@ function isCollectorAnalysis(text: string): boolean {
   return text.startsWith("规则说明：") || text.includes("不是会员内容") || text.includes("生财");
 }
 
-function subjectOf(title: string): string {
-  const parts = title.split(/\s*[:：]\s*/);
-  const rest = parts.slice(1).join("：").trim();
-  if (parts.length > 1 && rest.length >= 8) return rest;
-  return title;
-}
-
-function readingLine(item: PublicItem, title: string): string {
+function readingLine(item: PublicItem): string {
   const host = sourceHost(item.sourceUrl);
   const topics = item.topics.filter((topic) => topic !== "预印本" && topic !== "公开来源");
-  const subject = subjectOf(title);
   if (host === "arxiv.org") {
     const where = topics.length > 0 ? `，主题落在${topics.join("、")}` : "";
-    return `从标题与主题看，这篇预印本处理的是「${subject}」${where}。仅凭标题不能确认方法或结果是否成立。`;
+    return `从已保存的元数据看，只能确认这是一篇预印本${where}。标题里的方法或结果还没有被这条记录核实。`;
   }
   if (host === "platform.claude.com") {
-    const section = releaseNoteSectionTitle(item);
-    if (section) {
-      return `从标题看，「${section}」是原文里的小节锚点，不是整月说明的总题。说明正文没有入库，因此不能据此判断具体变更。`;
+    if (releaseNoteSectionTitle(item)) {
+      return "这条记录的可见标题是原文里的小节锚点，不是整月说明的总题。说明正文没有入库，因此不能据此判断具体变更。";
     }
-    return `从标题看，「${title}」只标出发布说明的日期，没有写出具体变更。不能据此判断哪个接口发生了变化。`;
+    return "这条发布说明只标出日期，没有写出具体变更。不能据此判断哪个接口发生了变化。";
   }
   if (host === "nist.gov" || host.endsWith(".nist.gov")) {
-    return `从标题看，这是 NIST 公开供稿中的「${title}」。供稿没有收录正文，因此不能判断文件是征求意见、草案还是已经发布。`;
+    return "这是 NIST 公开供稿里的一条记录。供稿没有收录正文，因此不能判断文件是征求意见、草案还是已经发布。";
   }
   const org = communityOrgOf(item);
   if (org) {
-    return `从标题看，这是社区帖「${title}」，网址里的作者标识是 ${org}。它不是平台官方公告，标题里的做法也不能当成平台推荐。`;
+    return `这是社区帖，网址里的作者标识是 ${org}。它不是平台官方公告，标题里的做法也不能当成平台推荐。`;
   }
   if (host === "x.com") {
-    return `从标题看，这是 ${shownSource(item)} 发出的公开帖「${title}」。没有核对帖内视频或后续回复，不能把标题写成已经证实的主张。`;
+    return `这是 ${shownSource(item)} 发出的公开帖。没有核对帖内视频或后续回复，不能把标题写成已经证实的主张。`;
   }
   if (host === "blog.google") {
-    return `从标题看，这是 Google 官方博客的「${title}」。博客正文里的能力和价格没有记进这条记录，不能外推。`;
+    return "这是 Google 官方博客上的一条记录。博客正文里的能力和价格没有记进这条记录，不能外推。";
   }
   const where = topics.length > 0 ? `主题为${topics.join("、")}。` : "";
-  return `从标题看，这是 ${shownSource(item)} 的公开条目「${title}」。${where}正文没有入库，不能确认标题里的主张是否已经落地。`;
+  return `这是 ${shownSource(item)} 的公开条目。${where}正文没有入库，不能确认标题里的主张是否已经落地。`;
 }
 
-function gapLine(item: PublicItem, title: string): string {
+function gapLine(item: PublicItem): string {
   const host = sourceHost(item.sourceUrl);
-  const name = crumbLabel(title);
   if (host === "arxiv.org") {
-    return `「${name}」的元数据中未见任务规模、数据许可或官方代码仓，因此还不能判断能否复现，也不能作为采购或选型依据。`;
+    return "元数据中未见任务规模、数据许可或官方代码仓，因此还不能判断能否复现，也不能作为采购或选型依据。";
   }
   if (host === "platform.claude.com") {
-    const anchor = urlAnchor(item.sourceUrl);
-    return anchor
-      ? `原文锚点「${anchor}」只标明位置。没有第二份记录可以对照，因此不能判断这个锚点对应的行为是否值得跟进。`
-      : "没有第二份记录可以对照，因此不能判断这条发布说明是否值得跟进。";
+    if (releaseNoteSectionTitle(item) || urlAnchor(item.sourceUrl)) {
+      return "原文锚点只标明位置。没有第二份记录可以对照，因此不能判断这个锚点对应的行为是否值得跟进。";
+    }
+    return "没有第二份记录可以对照，因此不能判断这条发布说明是否值得跟进。";
   }
   return `目前公开记录里只有这一条 ${shownSource(item)} 来源，没有另一处可以对照，因此不能把标题中的主张当成已经核实的结论。`;
 }
@@ -490,9 +480,9 @@ function inferencesOf(item: PublicItem, title: string): string[] {
   const lines: string[] = [];
   const titleKey = title.slice(0, Math.min(12, title.length));
   const mentionsItem = signals.some((line) => titleKey.length > 0 && line.includes(titleKey));
-  if (!mentionsItem) lines.push(readingLine(item, title));
+  if (!mentionsItem) lines.push(readingLine(item));
   if (signals.length > 0) lines.push(...signals);
-  else lines.push(gapLine(item, title));
+  else lines.push(gapLine(item));
   if (item.coverage.examinedCount <= 1) {
     lines.push(`在只有一条来源、证据等级为${shortGrade(item.priority)}的情况下，优先级保持 ${item.priority}。`);
   }

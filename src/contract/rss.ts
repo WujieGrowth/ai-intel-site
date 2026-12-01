@@ -47,13 +47,18 @@ export function buildRssXml(input: {
   basePath: string;
   selfPath: string;
   items: readonly PublicItem[];
+  /** Replaces the default source-and-analysis blurb. Does not affect item order or pubDate. */
+  describeItem?: (item: PublicItem) => string;
 }): string {
   const channelLink = siteBaseUrl(input.siteOrigin, input.basePath);
   const self = `${input.siteOrigin.replace(/\/+$/, "")}${input.selfPath.startsWith("/") ? input.selfPath : `/${input.selfPath}`}`;
   const rows = input.items.filter((item) => visibleOnSite(item)).map((item) => {
     const link = absoluteItemUrl(input.siteOrigin, input.basePath, item.id);
     const pub = hasNumericZone(item) ? rfc2822(sourceIso(item)) : null;
-    const description = escapeXml(`${item.sourceName}。${item.analysis}`);
+    const rawDescription = input.describeItem
+      ? input.describeItem(item)
+      : `${item.sourceName}。${item.analysis}`;
+    const description = escapeXml(rawDescription);
     return [
       "<item>",
       `<title>${escapeXml(item.title)}</title>`,

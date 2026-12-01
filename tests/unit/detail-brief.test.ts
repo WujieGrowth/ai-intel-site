@@ -345,7 +345,7 @@ describe("detail brief", () => {
   });
 
   it("keeps a real editorial note and drops policy padding", () => {
-    const base = published("nist-it-https-www-nist-gov-node-1922036");
+    const base = published("nist-it-https-www-nist-gov-node-1921871");
     const brief = buildDetailBrief({
       ...base,
       id: "synthetic-editorial",

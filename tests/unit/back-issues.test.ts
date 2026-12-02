@@ -37,10 +37,14 @@ describe("过刊 catalog", () => {
   it("lists rolled-off history rows and leaves the live window alone", () => {
     expect(new Set(ledger.ids).size).toBe(ledger.ids.length);
     expect(items.length).toBeLessThanOrEqual(80);
-    expect(items.some((item) => item.id.startsWith("nvidia-tech-blog-"))).toBe(false);
     expect(items.some((item) => item.id === "arxiv-cs-2611-34920v1")).toBe(false);
-    expect(rolled.some((entry) => entry.id.startsWith("nvidia-tech-blog-"))).toBe(true);
-    expect(rolled.some((entry) => entry.id.startsWith("openai-news-"))).toBe(true);
+    expect(items.some((item) => item.id === "arxiv-cs-2611-26601v1")).toBe(false);
+    // A family may keep a floor of newest rows in the live window and older rows in 过刊.
+    for (const prefix of ["nvidia-tech-blog-", "openai-news-"]) {
+      const older = rolled.filter((entry) => entry.id.startsWith(prefix));
+      expect(older.length).toBeGreaterThan(0);
+      for (const entry of older) expect(items.some((item) => item.id === entry.id)).toBe(false);
+    }
     expect(rolled.some((entry) => entry.id === "arxiv-cs-2611-34920v1")).toBe(true);
     for (const entry of rolled) {
       expect(liveIds.has(entry.id)).toBe(false);
@@ -136,8 +140,8 @@ describe("过刊 catalog", () => {
     expect(kept?.sourcePublishedAt).toMatchObject({ time: null, timezone: null, certainty: "date-only" });
     expect(next.ids).toContain("arxiv-cs-2611-26601v1");
     const published = JSON.parse(readFileSync(path.join(dir, "src/data/published/items.json"), "utf8")) as Array<{ id: string }>;
+    expect(published.length).toBeLessThanOrEqual(80);
     expect(published.some((item) => item.id === "arxiv-cs-2611-26601v1")).toBe(false);
-    expect(published.some((item) => item.id.startsWith("nvidia-tech-blog-"))).toBe(false);
   });
 });
 

@@ -37,6 +37,80 @@ function expectAbsent(text, snippet, label) {
   if (text.includes(snippet)) errors.push(`${label} unexpectedly contains ${snippet}`);
 }
 
+function backIssueCatalog(items) {
+  const history = JSON.parse(readFileSync("src/data/published/history.json", "utf8"));
+  const health = JSON.parse(readFileSync("src/data/published/health.json", "utf8"));
+  const window = items.filter(
+    (item) => item?.demo === false && item?.status === "published" && item?.publication?.confirmed === true,
+  );
+  const liveIds = new Set(window.map((item) => item.id));
+  const withheld = new Set();
+  if (Array.isArray(health.quarantine)) {
+    for (const row of health.quarantine) {
+      if (row && typeof row.id === "string" && row.id.length > 0) withheld.add(row.id);
+    }
+  }
+  const byId = new Map();
+  if (Array.isArray(history.entries)) {
+    for (const entry of history.entries) {
+      if (entry && typeof entry.id === "string") byId.set(entry.id, entry);
+    }
+  }
+  const rolled = [];
+  const seen = new Set();
+  for (const id of Array.isArray(history.ids) ? history.ids : []) {
+    if (typeof id !== "string" || seen.has(id) || liveIds.has(id) || withheld.has(id)) continue;
+    seen.add(id);
+    const entry = byId.get(id);
+    if (entry && typeof entry.sourceUrl === "string") rolled.push(entry);
+  }
+  return { window, rolled };
+}
+
+function escapeHtmlAttr(value) {
+  return value.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+}
+
+/** Same host and path rules as isOfficialNewsItem in src/lib/official-display-title.ts. */
+function isOfficialNewsUrl(sourceUrl) {
+  let url;
+  try {
+    url = new URL(sourceUrl.trim());
+  } catch {
+    return false;
+  }
+  if (url.protocol !== "https:") return false;
+  const host = url.hostname.toLowerCase().replace(/\.+$/, "").replace(/^www\./, "");
+  const pathName = url.pathname;
+  switch (host) {
+    case "openai.com":
+      if (pathName.includes("/customer-stories/") || pathName.startsWith("/business/learn") || pathName.startsWith("/ads/")) {
+        return false;
+      }
+      return pathName.startsWith("/index/") || pathName.startsWith("/research/");
+    case "deepmind.google":
+      return pathName === "/blog" || pathName.startsWith("/blog/");
+    case "github.blog":
+      return pathName.startsWith("/changelog/");
+    case "platform.claude.com":
+      return pathName.split("/").includes("release-notes");
+    case "code.claude.com":
+      return pathName.split("/").includes("changelog");
+    case "mistral.ai":
+      return pathName === "/news" || pathName.startsWith("/news/");
+    case "nist.gov":
+      return true;
+    case "developer.nvidia.com":
+      return pathName === "/blog" || pathName.startsWith("/blog/");
+    case "huggingface.co": {
+      const parts = pathName.split("/").filter(Boolean);
+      return parts[0] === "blog" && (parts[1] ?? "").toLowerCase() === "huggingface" && parts.length >= 3;
+    }
+    default:
+      return false;
+  }
+}
+
 function directoryNav(text) {
   const match = text.match(/<nav[^>]*aria-label="目录"[^>]*>[\s\S]*?<\/nav>/);
   return match?.[0] ?? "";
@@ -85,12 +159,15 @@ expectIncludes(index, 'href="/ai-intel-site/back-issues/"', "footer back-issues 
 expectIncludes(archive, 'href="/ai-intel-site/back-issues/"', "archive back-issues link");
 expectIncludes(backIssues, "<title>过刊", "back-issues title");
 expectIncludes(backIssues, "已退出本窗的公开来源", "back-issues intro");
-expectIncludes(
-  backIssues,
-  "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents",
-  "nvidia official link",
-);
-expectIncludes(backIssues, "μ-Bench", "rolled-off display title");
+const catalog = backIssueCatalog(published);
+const officialLinks = catalog.rolled.filter((entry) => isOfficialNewsUrl(entry.sourceUrl));
+if (officialLinks.length === 0) errors.push("back-issues has no rolled-off official https link");
+for (const entry of officialLinks) {
+  expectIncludes(backIssues, `href="${escapeHtmlAttr(entry.sourceUrl)}"`, `back-issues official link ${entry.id}`);
+}
+if (catalog.rolled.some((entry) => entry.id === "arxiv-cs-2611-34920v1")) {
+  expectIncludes(backIssues, "μ-Bench", "rolled-off display title");
+}
 expectIncludes(backIssues, 'rel="canonical" href="https://wujiegrowth.github.io/ai-intel-site/back-issues/"', "back-issues canonical");
 expectAbsent(backIssues, "$μ$", "raw tex title");
 expectAbsent(backIssues, "MUBENCH_RECORD", "test fixture name");
@@ -99,7 +176,9 @@ expectAbsent(backIssues, "论文全文版权仍归作者或出版方", "back-iss
 expectAbsent(backIssues, "nist-it-https-www-nist-gov-node-1923236", "future quarantine id");
 expectAbsent(backIssues, "og:see_also", "back-issues single official meta");
 expectAbsent(directoryNav(backIssues), "aria-current", "back-issues masthead current");
-if (live[0] && backIssues.includes(`data-id="${live[0].id}"`)) errors.push("back-issues lists a live window id");
+for (const item of catalog.window) {
+  if (backIssues.includes(`data-id="${item.id}"`)) errors.push(`back-issues lists live window id ${item.id}`);
+}
 for (const [label, html] of [
   ["index", index],
   ["archive", archive],

@@ -1,0 +1,121 @@
+{
+    "kind": "verified-public-origins",
+    "schemaVersion": 1,
+    "items": [
+        {
+            "evidenceUrl": "https://news.ycombinator.com/item?id=50712416",
+            "title": "Hacker News 出现题为 Hetzner Inference API 的讨论",
+            "facts": [
+                "用户 PaoloBarbolini 于 2026年12月1日 08:51 UTC 在 Hacker News 发布题为 “Hetzner Inference API” 的帖子，并链向 https://www.hetzner.com/ai/inference-api/ 。",
+                "独立核验该讨论页时（约 2026-12-01 18:50 新加坡时间），页面显示 156 分、50 条评论。",
+                "Hetzner 产品页称该推理 API 在其欧盟自有数据中心托管、按用量计费且无订阅费，接口兼容 OpenAI 与 Anthropic，并列有 GLM 5.3 Flash、GLM 5.3、Kolibri 1、BGE M3 及欧元标价（不含增值税）。",
+                "讨论中有评论将其视为欧洲公司的欧盟推理选项，并希望增加 DeepSeek 与 Kimi；也有评论列出其他欧洲供应商，还有评论称因对象存储故障和客服问题而迁出。"
+            ],
+            "sourceLabel": "Hacker News",
+            "discoveredVia": "scys-private-bridge",
+            "verified": true,
+            "endorsement": false,
+            "sourcePublishedAt": {
+                "raw": "2026-12-01T08:51:47Z",
+                "year": 2026,
+                "month": 12,
+                "day": 1,
+                "time": "08:51",
+                "timezone": "Z",
+                "certainty": "complete"
+            }
+        },
+        {
+            "evidenceUrl": "https://news.ycombinator.com/item?id=50718669",
+            "title": "Show HN：有站点称可用文字或照片生成并由 Printful 履约提花毛衣",
+            "facts": [
+                "用户 hanibash 于 2026-12-01 18:10 UTC 在 Hacker News 发布标题为 “Show HN: Type anything, knit a real sweater” 的帖子，并链向 https://artspark.ai/knit 。",
+                "发帖称可用搜索词或照片即时生成提花毛衣设计，并由 Printful 履约；图案会被量化到最多 4 种纱线颜色，再映射到前后片和袖子模板。",
+                "产品页写有 “See your design before you order. Custom sweaters from $65.” 独立核验该讨论页时（约 2026-12-01 23:56 UTC），页面显示 10 分、3 条评论。",
+                "有评论指出站点图片似乎都是生成图，未见真人穿着或设计稿与实物对照；作者回复承认尚未放上真实照片，并称把商品加入购物车后，结账页可看到来自制造商的样机图。"
+            ],
+            "sourceLabel": "Hacker News",
+            "discoveredVia": "scys-private-bridge",
+            "verified": true,
+            "endorsement": false,
+            "sourcePublishedAt": {
+                "raw": "2026-12-01T18:10:26Z",
+                "year": 2026,
+                "month": 12,
+                "day": 1,
+                "time": "18:10",
+                "timezone": "Z",
+                "certainty": "complete"
+            }
+        },
+        {
+            "evidenceUrl": "https://news.ycombinator.com/item?id=50716345",
+            "title": "有团队发文称 Anthropic 在其一年最忙的一周暂停了模型服务",
+            "facts": [
+                "用户 weli 于 2026-12-01 15:41 UTC 在 Hacker News 发布标题为 “Anthropic suspended us in the busiest week of the year” 的帖子，并链向 https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/ 。",
+                "博文标注日期为 2026-12-01。作者称其团队为网店做 AI 客服，当天下午对 claude-opus-5-5 的请求返回 “is suspended for this organization”；约一周前曾因流量被怀疑用于蒸馏而接到 24 小时说明要求，他们称已解释那是测试套件并提供日志，但一周无回复后被暂停。",
+                "作者写道，因已准备好切换到其他模型家族，商家未受影响；并称上月普通一天的模型支出约 1300 美元，其中近 1000 美元花在 Claude Opus 5.5。文中还称相关流量走零数据保留通道。",
+                "独立核验该讨论页时（约 2026-12-01 23:56 UTC），页面显示 430 分、322 条评论。有评论指出原文已说明会故障切换到 OpenAI，并非只依赖单一推理服务商；也有评论把问题看作大型互联网公司的客户支持，而不只是模型训练数据。"
+            ],
+            "sourceLabel": "Hacker News",
+            "discoveredVia": "scys-private-bridge",
+            "verified": true,
+            "endorsement": false,
+            "sourcePublishedAt": {
+                "raw": "2026-12-01T15:41:50Z",
+                "year": 2026,
+                "month": 12,
+                "day": 1,
+                "time": "15:41",
+                "timezone": "Z",
+                "certainty": "complete"
+            }
+        },
+        {
+            "evidenceUrl": "https://news.ycombinator.com/item?id=50717029",
+            "title": "有测算称 Claude 默认 5 分钟提示缓存约占编程账单的两成",
+            "facts": [
+                "用户 danvdb 于 2026-12-01 16:27 UTC 在 Hacker News 发布标题为 “Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses” 的帖子，并链向 https://www.requesty.ai/blog/claude-5-minute-prompt-cache 。",
+                "该文标注日期为 2026年12月1日，作者为 Daniel Van den Berghe。文中称，基于 Requesty 上 2026-10-24 至 2026-11-22 共 30 天的编程代理流量，在 Claude Code、OpenCode、Codex、Pi 和 Kilo 中，因开发者离开而重建过期提示缓存的费用占 Claude 账单的 23.1%，GPT 为 9.3%；其中 5 到 30 分钟的间歇分别占 15.2% 和 0.8%。",
+                "文中称 Claude 默认缓存 TTL 为 5 分钟，GPT 为至少 30 分钟；较长选项分别为 1 小时（写入价 2.0 倍）和 12 小时（2.5 倍）。在其统计窗口内，OpenCode 的大额 Claude 写入使用 1 小时选项的比例为 0%，Claude Code 在多数路由上为 2% 到 10%。",
+                "独立核验该讨论页时（约 2026-12-01 23:56 UTC），页面显示 316 分、140 条评论。这些比例来自作者对自身代理流量的测算，不能直接当作所有 Claude 产品或所有团队的普遍结果。"
+            ],
+            "sourceLabel": "Hacker News",
+            "discoveredVia": "scys-private-bridge",
+            "verified": true,
+            "endorsement": false,
+            "sourcePublishedAt": {
+                "raw": "2026-12-01T16:27:59Z",
+                "year": 2026,
+                "month": 12,
+                "day": 1,
+                "time": "16:27",
+                "timezone": "Z",
+                "certainty": "complete"
+            }
+        },
+        {
+            "evidenceUrl": "https://news.ycombinator.com/item?id=50715415",
+            "title": "Show HN：开源 AI 网关 GoModel 自称可作为 LiteLLM 替代",
+            "facts": [
+                "用户 santiago-pl 于 2026-12-01 14:24 UTC 在 Hacker News 发布标题为 “Show HN: GoModel – an open-source AI gateway – LiteLLM alternative” 的帖子，并链向 https://gomodel.enterpilot.io/ 。",
+                "发帖称自 2026 年 4 月首次发布后，项目已有 14.5 万次以上 Docker 拉取、45 名以上贡献者，并开始有公司从 LiteLLM 或 OmniRoute 迁移；它把多供应商统一为 OpenAI 或 Anthropic 兼容接口，并提供预算、限流和护栏。作者还给出对比 LiteLLM 的可复现基准：镜像 23MB 对 396MB，P50 网关延迟低 26 倍、内存占用低 23 倍。",
+                "产品页写明项目用 Go 编写、采用 MIT 许可，当前版本为 v0.2.8，并宣传比 LiteLLM 低 34 倍延迟。独立核验该讨论页时（约 2026-12-01 23:56 UTC），页面显示 57 分、31 条评论。",
+                "讨论中有人追问其与 agentgateway 的差异；作者称尚未亲自试用 agentgateway，并说 GoModel 的特点是实时日志、但尚未支持 A2A。也有评论称因单二进制部署和功能选择了 GoModel。Docker 拉取次数和基准数字来自发帖及项目页，这里未再核验 Docker 统计本身。"
+            ],
+            "sourceLabel": "Hacker News",
+            "discoveredVia": "scys-private-bridge",
+            "verified": true,
+            "endorsement": false,
+            "sourcePublishedAt": {
+                "raw": "2026-12-01T14:24:52Z",
+                "year": 2026,
+                "month": 12,
+                "day": 1,
+                "time": "14:24",
+                "timezone": "Z",
+                "certainty": "complete"
+            }
+        }
+    ]
+}

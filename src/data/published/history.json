@@ -217,7 +217,12 @@
     "huggingface-daily-papers-fa4ffb18d55916e8",
     "mistral-news-f4a660aad11ca908",
     "nvidia-tech-blog-068f78636796e5b6",
-    "openai-news-0578a492dd719d53"
+    "openai-news-0578a492dd719d53",
+    "origin-58364b3ac347637a",
+    "origin-625a23cb0b7820e0",
+    "origin-6eaed5ef4b5b15ed",
+    "origin-98ea31ff5a424093",
+    "origin-f952222d2285d13e"
   ],
   "entries": [
     {
@@ -3486,6 +3491,81 @@
         "month": 12,
         "day": 1,
         "time": "16:30",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-58364b3ac347637a",
+      "title": "有测算称 Claude 默认 5 分钟提示缓存约占编程账单的两成",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50717029",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T16:27:59Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "16:27",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-625a23cb0b7820e0",
+      "title": "Show HN：开源 AI 网关 GoModel 自称可作为 LiteLLM 替代",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50715415",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T14:24:52Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "14:24",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-6eaed5ef4b5b15ed",
+      "title": "Hacker News 出现题为 Hetzner Inference API 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50712416",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T08:51:47Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "08:51",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-98ea31ff5a424093",
+      "title": "有团队发文称 Anthropic 在其一年最忙的一周暂停了模型服务",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50716345",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T15:41:50Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "15:41",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-f952222d2285d13e",
+      "title": "Show HN：有站点称可用文字或照片生成并由 Printful 履约提花毛衣",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50718669",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T18:10:26Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "18:10",
         "timezone": "Z",
         "certainty": "complete"
       }

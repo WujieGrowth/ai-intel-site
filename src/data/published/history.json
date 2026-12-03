@@ -257,7 +257,36 @@
     "origin-5f5af9faf46bb72e",
     "origin-a063323bf0a3b2c6",
     "origin-c0eb94d80d6d5f57",
-    "origin-d925c1cea36b58b5"
+    "origin-d925c1cea36b58b5",
+    "arxiv-cs-2612-04327v1",
+    "arxiv-cs-2612-04328v1",
+    "arxiv-cs-2612-04336v1",
+    "arxiv-cs-2612-04338v1",
+    "arxiv-cs-2612-04348v1",
+    "arxiv-cs-2612-04353v1",
+    "arxiv-cs-2612-04357v1",
+    "arxiv-cs-2612-04361v1",
+    "claude-code-changelog-937070256de93600",
+    "claude-code-changelog-ca0fe4080a1961d7",
+    "claude-platform-notes-fbbd7c0915a664d6",
+    "huggingface-blog-c86dc9c84cf7f490",
+    "huggingface-blog-cbe7fe7c43bf2c42",
+    "huggingface-blog-edaed740a3692733",
+    "huggingface-daily-papers-2032ac0d56f0abd1",
+    "huggingface-daily-papers-2f9c18fbfe1604d4",
+    "huggingface-daily-papers-3ed3dff777010a25",
+    "huggingface-daily-papers-4da689ae63be0c1a",
+    "huggingface-daily-papers-6348ed96b2460c7b",
+    "huggingface-daily-papers-824e1b5e5a022686",
+    "huggingface-daily-papers-992596e09b6b6d15",
+    "huggingface-daily-papers-9d2f4f43a3663915",
+    "huggingface-daily-papers-b45ccd06ba1a6a98",
+    "huggingface-daily-papers-fda1c36ecdaae901",
+    "mistral-news-1ccb733e36ad74d3",
+    "nist-it-https-www-nist-gov-node-1924571",
+    "nvidia-tech-blog-c67e06cdec4ecc76",
+    "openai-news-5bd1befd09e03063",
+    "openai-news-945434b71ed25cba"
   ],
   "entries": [
     {
@@ -4126,6 +4155,441 @@
         "month": 12,
         "day": 2,
         "time": "01:56",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-04327v1",
+      "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.04327v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T18:49:55Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "18:49",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-04328v1",
+      "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.04328v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T18:50:23Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "18:50",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-04336v1",
+      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.04336v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T18:54:53Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "18:54",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-04338v1",
+      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.04338v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T18:55:16Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "18:55",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-04348v1",
+      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.04348v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T18:59:02Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-04353v1",
+      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.04353v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T18:59:21Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-04357v1",
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.04357v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T18:59:45Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-04361v1",
+      "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.04361v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T18:59:55Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-code-changelog-937070256de93600",
+      "title": "2.1.336",
+      "sourceName": "Claude Code",
+      "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-336",
+      "sourcePublishedAt": {
+        "raw": "Thu, 03 Dec 2026 20:22:06 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "20:22",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-code-changelog-ca0fe4080a1961d7",
+      "title": "2.1.335",
+      "sourceName": "Claude Code",
+      "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-335",
+      "sourcePublishedAt": {
+        "raw": "Thu, 03 Dec 2026 00:23:43 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "00:23",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-fbbd7c0915a664d6",
+      "title": "Claude Platform release notes — December 3, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#terraform-provider",
+      "sourcePublishedAt": {
+        "raw": "Thu, 03 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-c86dc9c84cf7f490",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "sourceName": "Hugging Face 社区",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+      "sourcePublishedAt": {
+        "raw": "Thu, 03 Dec 2026 15:55:32 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "15:55",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-cbe7fe7c43bf2c42",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "sourceName": "Hugging Face 社区",
+      "sourceUrl": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "sourcePublishedAt": {
+        "raw": "Thu, 03 Dec 2026 05:01:31 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "05:01",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-edaed740a3692733",
+      "title": "Evaluating agents entirely on the Hub",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "sourcePublishedAt": {
+        "raw": "Sat, 28 Nov 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 11,
+        "day": 28,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-2032ac0d56f0abd1",
+      "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.03329",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-2f9c18fbfe1604d4",
+      "title": "PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.03790",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-3ed3dff777010a25",
+      "title": "Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.03183",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-4da689ae63be0c1a",
+      "title": "Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.03722",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-6348ed96b2460c7b",
+      "title": "Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.03471",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-824e1b5e5a022686",
+      "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.03065",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-992596e09b6b6d15",
+      "title": "SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.03522",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-9d2f4f43a3663915",
+      "title": "UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.02942",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-b45ccd06ba1a6a98",
+      "title": "STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.03230",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-fda1c36ecdaae901",
+      "title": "Radio2Map: Reading 3D Cities from Sparse Radio Measurements with an Image Editor",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.03464",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "mistral-news-1ccb733e36ad74d3",
+      "title": "Introducing Mistral Crash Dynamics.",
+      "sourceName": "Mistral",
+      "sourceUrl": "https://mistral.ai/news/mistral-crash-dynamics",
+      "sourcePublishedAt": {
+        "raw": "Thu, 03 Dec 2026 12:00:09 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "12:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nist-it-https-www-nist-gov-node-1924571",
+      "title": "NIST CSF 2.0 Semiconductor Manufacturing Profile: Revised Draft",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-csf-20-semiconductor-manufacturing-profile-revised-draft",
+      "sourcePublishedAt": {
+        "raw": "Wed, 02 Dec 2026 12:00:00 +0000",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "12:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nvidia-tech-blog-c67e06cdec4ecc76",
+      "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+      "sourceName": "NVIDIA",
+      "sourceUrl": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T17:56:44Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "17:56",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-5bd1befd09e03063",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "sourcePublishedAt": {
+        "raw": "Wed, 02 Dec 2026 08:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "08:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-945434b71ed25cba",
+      "title": "How we measure alignment",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/how-we-measure-alignment",
+      "sourcePublishedAt": {
+        "raw": "Thu, 03 Dec 2026 12:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "12:00",
         "timezone": "Z",
         "certainty": "complete"
       }

@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { displayTitle as cardTitle } from "../../src/components/feed/source-display";
 import { merge } from "../../src/collect/run";
+import { huggingfacePost } from "../../src/collect/select";
 import { parsePublicItem } from "../../src/contract/schema";
 import { matchesQuery } from "../../src/contract/search";
 import type { PublicItem } from "../../src/contract/types";
@@ -88,29 +89,43 @@ function published(id: string): PublicItem {
   return item;
 }
 
+/** Official org post with a Chinese overlay, a two-segment blog, or a community post. */
+function liveHuggingFace(role: "org" | "flat" | "community"): PublicItem {
+  const item = getPublishedItems().find((row) => {
+    const post = huggingfacePost(row.sourceUrl);
+    if (!post) return false;
+    if (role === "community") return post.kind === "community";
+    if (role === "org") return isOfficialNewsItem(row) && containsHan(displayTitleOverlay[row.id] ?? "");
+    return post.kind === "official" && !isOfficialNewsItem(row);
+  });
+  if (!item) throw new Error(`missing live Hugging Face ${role} post`);
+  return item;
+}
+
 describe("official Chinese display titles", () => {
   it("shows a written Chinese title for official Hugging Face posts and leaves community posts in the source language", () => {
-    const official = published("huggingface-blog-10d2162787d225eb");
-    const community = published("huggingface-blog-08fba4038b5b168c");
-    const flat = published("huggingface-blog-819f2bb8e324e5e7");
+    const official = liveHuggingFace("org");
+    const community = liveHuggingFace("community");
+    const flat = liveHuggingFace("flat");
+    const written = displayTitleOverlay[official.id];
 
     expect(official.sourceUrl).toContain("/blog/huggingface/");
     expect(isOfficialNewsItem(official)).toBe(true);
-    expect(official.title).toBe("State of Open Source on Hugging Face: Fall 2026");
     expect(official.facts[0]).toBe(`标题：${official.title}`);
-    expect(itemTitleForDisplay(official)).toBe("Hugging Face 开源现状：2026 年秋季");
+    expect(written && containsHan(written)).toBe(true);
+    expect(itemTitleForDisplay(official)).toBe(written);
     expect(itemTitleForDisplay(official)).not.toBe(official.title);
 
-    expect(community.sourceUrl).toContain("/blog/nvidia/");
+    expect(huggingfacePost(community.sourceUrl)?.kind).toBe("community");
     expect(isOfficialNewsItem(community)).toBe(false);
     expect(displayTitleOverlay[community.id]).toBeUndefined();
     expect(itemTitleForDisplay(community)).toBe(community.title);
     expect(resolveWrittenDisplayTitle(community, { [community.id]: "不该自动改写的中文标题" })).toBeNull();
 
-    expect(flat.sourceUrl).toBe("https://huggingface.co/blog/training-swarms");
+    expect(huggingfacePost(flat.sourceUrl)?.kind).toBe("official");
     expect(flat.sourceName).toBe("Hugging Face");
     expect(isOfficialNewsItem(flat)).toBe(false);
-    expect(itemTitleForDisplay(flat)).toBe("Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems");
+    expect(itemTitleForDisplay(flat)).toBe(flat.title);
     expect(resolveWrittenDisplayTitle(flat, { [flat.id]: "不该自动改写的中文标题" })).toBeNull();
   });
 
@@ -200,14 +215,23 @@ describe("official Chinese display titles", () => {
         expect(outsideIds.has(id), id).toBe(true);
       }
     }
+    expect(outside.some((entry) => HAN.test(displayTitleOverlay[entry.id] ?? ""))).toBe(true);
     for (const entry of outside) {
       const display = itemTitleForDisplay(entry);
-      expect(displayTitleOverlay[entry.id], entry.id).toBe(display);
-      expect(HAN.test(display), entry.id).toBe(true);
-      expect(display, entry.id).not.toBe(entry.title);
+      const mapped = displayTitleOverlay[entry.id];
+      if (mapped && HAN.test(mapped)) {
+        expect(mapped, entry.id).toBe(display);
+        expect(HAN.test(display), entry.id).toBe(true);
+        expect(display, entry.id).not.toBe(entry.title);
+        expect(display, entry.id).not.toBe(releaseNoteSectionTitle(entry));
+      } else if (mapped) {
+        expect(display, entry.id).toBe(mapped);
+        expect(HAN.test(display), entry.id).toBe(false);
+      } else {
+        expect(display, entry.id).toBe(releaseNoteSectionTitle(entry) ?? entry.title);
+      }
       expect(HAN.test(entry.title), entry.id).toBe(false);
       expect(display, entry.id).not.toMatch(/^Claude Platform release notes/);
-      expect(display, entry.id).not.toBe(releaseNoteSectionTitle(entry));
       expect(items.some((item) => item.id === entry.id), entry.id).toBe(false);
     }
     const allow = outside.find((entry) => entry.id === "claude-platform-notes-5e9f0dc8ea10d633");

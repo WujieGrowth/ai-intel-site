@@ -252,7 +252,12 @@
     "nvidia-tech-blog-e5e272e7744c80be",
     "openai-news-02aec8b53abe4b23",
     "openai-news-1e64b36b869d8d72",
-    "openai-news-b29cd02dde08de01"
+    "openai-news-b29cd02dde08de01",
+    "origin-30b1fd5e2578d12e",
+    "origin-5f5af9faf46bb72e",
+    "origin-a063323bf0a3b2c6",
+    "origin-c0eb94d80d6d5f57",
+    "origin-d925c1cea36b58b5"
   ],
   "entries": [
     {
@@ -4046,6 +4051,81 @@
         "month": 12,
         "day": 2,
         "time": "20:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-30b1fd5e2578d12e",
+      "title": "Hacker News 出现题为 The end of freelance web development 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50732864",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T18:00:41Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "18:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-5f5af9faf46bb72e",
+      "title": "Hacker News 出现题为 AI adoption is an org design problem 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50733215",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T18:22:32Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "18:22",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-a063323bf0a3b2c6",
+      "title": "X 账号 gregisenberg 发帖称有开源项目（点名 Postiz 等）月收入超过 50 万美元，并链向 YouTube 视频 Open Source + AI is Creating Millionaires",
+      "sourceName": "X.com",
+      "sourceUrl": "https://x.com/gregisenberg/status/2127583478761836574",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T02:00:04.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "02:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-c0eb94d80d6d5f57",
+      "title": "Hacker News 出现题为 The bitter lesson ate your AI factory 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50727922",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T11:52:13Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "11:52",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-d925c1cea36b58b5",
+      "title": "Hacker News 出现题为 Code-driven AI illustrations are more useful than images from image models 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50724017",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T01:56:11Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "01:56",
         "timezone": "Z",
         "certainty": "complete"
       }

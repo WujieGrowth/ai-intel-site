@@ -1,5 +1,226 @@
 [
   {
+    "id": "origin-30b1fd5e2578d12e",
+    "title": "Hacker News 出现题为 The end of freelance web development 的讨论",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 vishnugupta 于 2026-12-02 18:00:41 UTC 在 Hacker News 发布标题为 “The end of freelance web development” 的帖子，并链向 https://marcarea.com/weblog/2026/11/04/ai-and-me 。",
+      "该博文页面总标题为 “AI and me”，文中小节标题为 “The end of freelance web development”，页面标注日期为 04/11/2026，网址路径为 /weblog/2026/11/04/ai-and-me。作者写道自己已自由职业 17 年，认为客户用低价 token 就能得到更好结果，网页开发接单已难持续；同时写到管理编码智能体仍像微观管理，必须通读模型产出才能避免错误。文中后半也记录了作者用模型做 macOS 词典和日法字幕等工作实验。本轮未核到经核实的收入或客户账单。",
+      "独立核验该讨论页时（约 2026-12-02 23:56 UTC，2026-12-03 07:56 新加坡时间，UTC+8），Firebase 记录 291 分、258 条评论，讨论页显示 292 分、258 条评论。",
+      "可见评论里有人指出，建站器和 WordPress 模板多年前就已替代大量基础建站，也有人认为完全不想碰技术的客户仍会把搭建与维护外包。点赞和评论不能证明自由网页开发已经结束，也不能证明某一类维护服务一定有人付费。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50732864",
+    "sourcePublishedAt": {
+      "raw": "2026-12-02T18:00:41Z",
+      "year": 2026,
+      "month": 12,
+      "day": 2,
+      "time": "18:00",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:16:26Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-5f5af9faf46bb72e",
+    "title": "Hacker News 出现题为 AI adoption is an org design problem 的讨论",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 kevinmannix 于 2026-12-02 18:22:32 UTC 在 Hacker News 发布标题为 “AI adoption is an org design problem” 的帖子，并链向 https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem 。",
+      "该博文页面标题为 “AI Adoption is an Org Design Problem”，作者署名为 Kevin Mannix，标注日期为 2026年11月3日。文中把职场 AI 落地失败更多写成自上而下强制使用与现有组织机制不匹配，并以云计算迁移作类比；文中举例提到 Proton、Meta 和 Goldman Sachs 等公开报道，本轮未对这些报道本身做独立核实。",
+      "独立核验该讨论页时（约 2026-12-02 23:56 UTC，2026-12-03 07:56 新加坡时间，UTC+8），Firebase 与页面均显示 104 分、79 条评论。",
+      "评论中，QuinnUnderwood 写道，他们为许多尝试转向 AI 的公司工作，并认为工作流是企业的最小单元；若接触的不是对端到端流程负责的人，项目很难快速推进。另一条评论中，shermantanktop 引用文中简化的 AWS 起源故事后写道，该说法已被彻底证伪；随后评论对此存在不同看法，本轮未把这一争议当作已决事实。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50733215",
+    "sourcePublishedAt": {
+      "raw": "2026-12-02T18:22:32Z",
+      "year": 2026,
+      "month": 12,
+      "day": 2,
+      "time": "18:22",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:16:26Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-a063323bf0a3b2c6",
+    "title": "X 账号 gregisenberg 发帖称有开源项目（点名 Postiz 等）月收入超过 50 万美元，并链向 YouTube 视频 Open Source + AI is Creating Millionaires",
+    "topics": [
+      "公开帖"
+    ],
+    "priority": "P2",
+    "facts": [
+      "账号 @gregisenberg（显示名 GREG ISENBERG）于 2026-12-01 02:00:04 UTC 发布帖子 https://x.com/gregisenberg/status/2127583478761836574 。",
+      "帖文称，有未融资创始人把代码放在 GitHub 上，每月收入超过 50 万美元，并点名 Postiz 等项目；同时链向 YouTube 视频，页面标题为 “Open Source + AI is Creating Millionaires”，地址为 https://www.youtube.com/watch?v=MVUWsJIktdA 。本轮未完整观看该视频，不转述视频内容。",
+      "独立核验该帖时（约 2026-12-02 07:52 UTC，15:52 新加坡时间），公开指标为 935 次点赞、119 条回复、84 次转发、1399 次收藏。点赞与转发不能证明收入数字属实。",
+      "帖文中的收入数字是发帖人的陈述，本轮未核到经审计的财务文件。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。",
+      "没有观看视频，也不根据帖子推断视频里的具体内容。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "X.com",
+    "sourceUrl": "https://x.com/gregisenberg/status/2127583478761836574",
+    "sourcePublishedAt": {
+      "raw": "2026-12-01T02:00:04.000Z",
+      "year": 2026,
+      "month": 12,
+      "day": 1,
+      "time": "02:00",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:16:26Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-c0eb94d80d6d5f57",
+    "title": "Hacker News 出现题为 The bitter lesson ate your AI factory 的讨论",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 adtovkat 于 2026-12-02 11:52:13 UTC 在 Hacker News 发布标题为 “The bitter lesson ate your AI factory” 的帖子，并链向 https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ 。",
+      "该博文页面标题为 “The Bitter Lesson Ate Your AI Factory - Stanislav Zmiev’s blog”，标注日期为 2026年10月26日。作者认为，为模型叠加的工作流或“工厂”会被下一更强的模型淘汰，并按自己的时间线把提示工程、规格驱动和软件工厂等做法的过时归因于若干模型发布。这些模型时间线是作者的陈述，本轮未做独立交叉核验。作者并写到，该逻辑主要适用于使用前沿模型的人，而非本地小模型。",
+      "独立核验该讨论页时（约 2026-12-02 23:56 UTC，2026-12-03 07:56 新加坡时间，UTC+8），Firebase 与页面均显示 334 分、264 条评论。",
+      "本轮读取了讨论页返回的可见评论，未声称读完全部 264 条。其中有评论认为「AI 让规格失去必要性」脱离现实，复杂领域问题仍需人类提供背景并对方案达成一致；用户 red75prime 则写道，他认为原文主张的并不是规格无用，而是「用并不完美的规格驱动说明去约束模型，自 GPT-5.4 起反而更差」。讨论未形成统一结论。热度不能证明某一套智能体工作流已经失效或可售。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50727922",
+    "sourcePublishedAt": {
+      "raw": "2026-12-02T11:52:13Z",
+      "year": 2026,
+      "month": 12,
+      "day": 2,
+      "time": "11:52",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:16:26Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-d925c1cea36b58b5",
+    "title": "Hacker News 出现题为 Code-driven AI illustrations are more useful than images from image models 的讨论",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 gmays 于 2026-12-02 01:56 UTC 在 Hacker News 发布标题为 “Code-driven AI illustrations are more useful than images from image models” 的帖子，并链向 https://simonwillison.net/2026/nov/28/code-driven-ai-illustrations/ 。",
+      "该博文标注日期为 2026年11月28日，标题为 “Code-driven AI illustrations are more useful than images from dedicated image models”。文中称，用代码定义的图像可直接编辑文字或在矢量工具中改元素，并举了用 Gemini 4 Neon 生成可编辑 SVG 海报的例子；同时也写到，若要生成写实图像，专用图像模型仍有其位置。",
+      "独立核验该讨论页时（约 2026-12-02 05:57 UTC，13:57 新加坡时间），页面显示 79 分、48 条评论。",
+      "作者 Simon Willison 在评论中写道，他认为 Anthropic 虽未提供文生图模型，但普通 Claude 已能用代码产出企业客户需要的视觉设计资产，因此并未因此受损；他又写到，除主观判断外没有具体证据。讨论中有评论质疑该判断，也有人主张可把图像模型与语言模型组合使用，不必二选一。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50724017",
+    "sourcePublishedAt": {
+      "raw": "2026-12-02T01:56:11Z",
+      "year": 2026,
+      "month": 12,
+      "day": 2,
+      "time": "01:56",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:16:26Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
     "id": "arxiv-cs-2612-02432v1",
     "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
     "topics": [
@@ -2249,221 +2470,6 @@
     "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
     "sourceName": "HF 每日论文",
     "sourceUrl": "https://arxiv.org/abs/2612.01356",
-    "sourcePublishedAt": {
-      "raw": "2026-12-01T00:00:00.000Z",
-      "year": 2026,
-      "month": 12,
-      "day": 1,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-03T00:14:58Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-daily-papers-876ab0fc07285a2e",
-    "title": "HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
-    "topics": [
-      "预印本"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
-      "作者：Yuxin Chen、Zhengzhou Cai、Yi Zhang、Ziang Ye、Yaorui Shi、Mayongyi Jin、Yaqi Huo、Fan Wu",
-      "来源页：https://arxiv.org/abs/2612.01122"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
-    "sourceName": "HF 每日论文",
-    "sourceUrl": "https://arxiv.org/abs/2612.01122",
-    "sourcePublishedAt": {
-      "raw": "2026-12-01T00:00:00.000Z",
-      "year": 2026,
-      "month": 12,
-      "day": 1,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-03T00:14:58Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-daily-papers-98d161b6ea297602",
-    "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
-    "topics": [
-      "预印本"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
-      "作者：Jiayi Xu、Zekai Gu、Yingshuang Zou、Jiahao Lu、Ziang Li、Tianyu Liu、Haiping Wang、Wei Wu",
-      "来源页：https://arxiv.org/abs/2611.40556"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
-    "sourceName": "HF 每日论文",
-    "sourceUrl": "https://arxiv.org/abs/2611.40556",
-    "sourcePublishedAt": {
-      "raw": "2026-12-01T00:00:00.000Z",
-      "year": 2026,
-      "month": 12,
-      "day": 1,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-03T00:14:58Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-daily-papers-b140a8b799d36cd3",
-    "title": "Agentic Group Evolution For Frontier Scientific Discovery",
-    "topics": [
-      "预印本"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Agentic Group Evolution For Frontier Scientific Discovery",
-      "作者：Sixue Xing、Kerui Wu、Haoyu He、Yipin Guo、Yiyu Shi",
-      "来源页：https://arxiv.org/abs/2612.00750"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
-    "sourceName": "HF 每日论文",
-    "sourceUrl": "https://arxiv.org/abs/2612.00750",
-    "sourcePublishedAt": {
-      "raw": "2026-12-01T00:00:00.000Z",
-      "year": 2026,
-      "month": 12,
-      "day": 1,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-03T00:14:58Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-daily-papers-b82b29ce97177d4d",
-    "title": "OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding",
-    "topics": [
-      "预印本"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding",
-      "作者：Jaeyoon Lee、Hojoon Jung、Woohyeon Kim、Jihyong Oh、Jongwon Choi",
-      "来源页：https://arxiv.org/abs/2612.01380"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
-    "sourceName": "HF 每日论文",
-    "sourceUrl": "https://arxiv.org/abs/2612.01380",
-    "sourcePublishedAt": {
-      "raw": "2026-12-01T00:00:00.000Z",
-      "year": 2026,
-      "month": 12,
-      "day": 1,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-03T00:14:58Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-daily-papers-d04b66264f84df61",
-    "title": "Mighty Models, Terrible Teammates",
-    "topics": [
-      "预印本"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Mighty Models, Terrible Teammates",
-      "作者：George Kaissis、Florian A. Hölzl",
-      "来源页：https://arxiv.org/abs/2612.01514"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
-    "sourceName": "HF 每日论文",
-    "sourceUrl": "https://arxiv.org/abs/2612.01514",
     "sourcePublishedAt": {
       "raw": "2026-12-01T00:00:00.000Z",
       "year": 2026,

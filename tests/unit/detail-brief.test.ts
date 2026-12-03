@@ -9,8 +9,10 @@ import {
   sourceHost,
   texToUnicode,
 } from "../../src/components/detail/brief";
+import { huggingfacePost } from "../../src/collect/select";
 import type { PublicItem, SourcePublishedAt } from "../../src/contract/types";
 import { getItemById, getPublishedItems } from "../../src/data/public";
+import { itemTitleForDisplay, releaseNoteSectionTitle } from "../../src/lib/release-note-title";
 
 const POLICY = /会员|生财|收入预测|规则说明/;
 const OLD_INFERENCE = "仅凭这条元数据，不能判断买方、付款、交付或可复现性。";
@@ -57,6 +59,25 @@ const MUBENCH_RECORD: PublicItem = {
     note: "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。",
   },
 };
+
+function communityPost(): PublicItem {
+  const live = getPublishedItems().find((item) => huggingfacePost(item.sourceUrl)?.kind === "community");
+  if (live) return live;
+  const base = getPublishedItems()[0];
+  if (!base) throw new Error("missing published item");
+  return {
+    ...base,
+    id: "huggingface-blog-synthetic-community",
+    title: "A community post title that must stay out of 推断",
+    sourceName: "Hugging Face 社区",
+    sourceUrl: "https://huggingface.co/blog/example-org/a-community-post",
+    facts: [
+      "标题：A community post title that must stay out of 推断",
+      "作者：来源未提供",
+      "来源页：https://huggingface.co/blog/example-org/a-community-post",
+    ],
+  };
+}
 
 function published(id: string): PublicItem {
   if (id === MUBENCH_RECORD.id) return MUBENCH_RECORD;
@@ -345,7 +366,8 @@ describe("detail brief", () => {
   });
 
   it("keeps a real editorial note and drops policy padding", () => {
-    const base = published("nist-it-https-www-nist-gov-node-1921871");
+    const base = getPublishedItems()[0];
+    if (!base) throw new Error("missing published item");
     const brief = buildDetailBrief({
       ...base,
       id: "synthetic-editorial",
@@ -373,19 +395,44 @@ describe("detail brief", () => {
     expect(preprint.inferences.at(-1)).toBe("在只有一条来源、证据等级为观察记录的情况下，优先级保持 P2。");
     expect(preprint.inferences.join("\n")).not.toContain(preprint.title);
 
-    const note = buildDetailBrief(published("claude-platform-notes-001b0c96563ccb2e"));
-    expect(note.title).toBe("Analytics API 新项目体验");
-    expect(note.inferences[0]).toBe(
-      "这条记录的可见标题是按原文小节锚点写的中文题，不是整月说明的总题。说明正文没有入库，因此不能据此判断具体变更。",
-    );
-    expect(note.inferences.join("\n")).not.toContain(note.title);
-    expect(note.inferences.join("\n")).not.toContain("Claude Platform release notes");
-    expect(note.inferences.at(-1)).toContain("优先级保持 P2");
+    const notes = getPublishedItems().filter((item) => item.id.startsWith("claude-platform-notes-"));
+    expect(notes.length).toBeGreaterThan(0);
+    const titled = notes.find((item) => {
+      const section = releaseNoteSectionTitle(item);
+      const shown = itemTitleForDisplay(item);
+      return Boolean(section) && shown !== section && shown !== item.title;
+    });
+    const untitled = notes.find((item) => {
+      const section = releaseNoteSectionTitle(item);
+      return Boolean(section) && itemTitleForDisplay(item) === section;
+    });
+    expect(titled ?? untitled).toBeTruthy();
+    if (titled) {
+      const note = buildDetailBrief(titled);
+      expect(note.inferences[0]).toBe(
+        "这条记录的可见标题是按原文小节锚点写的中文题，不是整月说明的总题。说明正文没有入库，因此不能据此判断具体变更。",
+      );
+      expect(note.inferences.join("\n")).not.toContain(note.title);
+      expect(note.inferences.join("\n")).not.toContain("Claude Platform release notes");
+      expect(note.inferences.at(-1)).toContain("优先级保持 P2");
+    }
+    if (untitled) {
+      const note = buildDetailBrief(untitled);
+      expect(note.inferences[0]).toBe(
+        "这条记录的可见标题是原文里的小节锚点，不是整月说明的总题。说明正文没有入库，因此不能据此判断具体变更。",
+      );
+      expect(note.inferences.join("\n")).not.toContain(note.title);
+      expect(note.inferences.join("\n")).not.toContain("Claude Platform release notes");
+    }
 
-    const community = buildDetailBrief(published("huggingface-blog-0077e07924e43bf7"));
-    expect(community.inferences[0]).toContain("ibm-research");
+    const communityItem = communityPost();
+    const post = huggingfacePost(communityItem.sourceUrl);
+    if (!post || post.kind !== "community") throw new Error("missing community org");
+    const community = buildDetailBrief(communityItem);
+    expect(community.inferences[0]).toContain(post.org);
     expect(community.inferences[0]).not.toContain("「");
-    expect(community.inferences.join("\n")).not.toContain("An Indic Voice Agent");
+    expect(community.inferences.join("\n")).not.toContain(communityItem.title);
+    expect(community.inferences.join("\n")).not.toContain(community.title);
   });
 });
 

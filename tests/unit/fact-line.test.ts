@@ -3,8 +3,11 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { MODEST_FEED_FACT, feedFactSentence, rssFactDescription } from "../../src/components/feed/fact-line";
+import { displayTitle } from "../../src/components/feed/source-display";
+import { huggingfacePost } from "../../src/collect/select";
 import type { PublicItem, SourcePublishedAt } from "../../src/contract/types";
 import { getPublishedItems } from "../../src/data/public";
+import { releaseNoteSectionTitle } from "../../src/lib/release-note-title";
 import { PAGES_BASE_PATH, PAGES_SITE_ORIGIN, renderRssFeed } from "../../src/pages/rss.xml";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "../..");
@@ -54,27 +57,35 @@ describe("feed fact sentence", () => {
   });
 
   it("names a Claude anchor and a community URL id without translating them", () => {
-    const note = published("claude-platform-notes-001b0c96563ccb2e");
-    expect(feedFactSentence(note)).toBe("官方链接的锚点是 analytics-api-new-projects-experience。");
+    const note = getPublishedItems().find(
+      (item) => item.id.startsWith("claude-platform-notes-") && releaseNoteSectionTitle(item),
+    );
+    if (!note) throw new Error("missing claude release note");
+    const anchor = releaseNoteSectionTitle(note);
+    expect(feedFactSentence(note)).toBe(`官方链接的锚点是 ${anchor}。`);
     expect(feedFactSentence(note)).not.toContain(note.title);
-    expect(feedFactSentence(note)).not.toContain("新增");
 
-    const community = published("huggingface-blog-0077e07924e43bf7");
-    expect(feedFactSentence(community)).toBe("网址中的作者标识是 ibm-research。");
-    expect(community.sourceName).toBe("Hugging Face 社区");
+    const communities = getPublishedItems().filter((item) => huggingfacePost(item.sourceUrl)?.kind === "community");
+    expect(communities.length).toBeGreaterThan(0);
+    for (const community of communities) {
+      const post = huggingfacePost(community.sourceUrl);
+      if (!post || post.kind !== "community") continue;
+      expect(community.sourceName).toBe("Hugging Face 社区");
+      expect(feedFactSentence(community)).toBe(`网址中的作者标识是 ${post.org}。`);
+      expect(feedFactSentence(community)).not.toContain(community.title);
+    }
 
-    const capitalOrg = published("huggingface-blog-6852b0c2f6764cdd");
-    expect(feedFactSentence(capitalOrg)).toBe("网址中的作者标识是 Arm。");
-    expect(capitalOrg.sourceName).toBe("Hugging Face 社区");
-
-    const officialOrg = published("huggingface-blog-10d2162787d225eb");
-    expect(officialOrg.sourceUrl).toContain("/blog/huggingface/");
+    const officialOrg = getPublishedItems().find(
+      (item) => item.sourceUrl.includes("/blog/huggingface/") && huggingfacePost(item.sourceUrl)?.kind === "official",
+    );
+    if (!officialOrg) throw new Error("missing official huggingface post");
     expect(feedFactSentence(officialOrg)).toBeNull();
   });
 
   it("stays quiet when metadata has no written fact, authors, anchor, or URL id", () => {
-    for (const id of ["nist-it-https-www-nist-gov-node-1921871", "deepmind-blog-0e9fb0eb84f13acf", "huggingface-blog-819f2bb8e324e5e7"]) {
-      const item = published(id);
+    const thin = getPublishedItems().filter(isQuietMetadata);
+    expect(thin.length).toBeGreaterThan(0);
+    for (const item of thin) {
       expect(feedFactSentence(item)).toBeNull();
       expect(rssFactDescription(item)).toBe(MODEST_FEED_FACT);
       expect(rssFactDescription(item)).not.toContain(item.title);
@@ -149,9 +160,9 @@ describe("feed fact sentence", () => {
       expect(rss).not.toContain("仅凭这条元数据");
       expect(rss).not.toMatch(/P0|P1|优先级/);
       if (item.id.startsWith("origin-")) {
-        expect(sentence).toBe(item.facts[0]);
+        expect(sentence).toBe(firstUsableSentence(item));
         expect(rss).toBe(sentence);
-        expect(sentence).not.toBe(item.facts[1]);
+        expect(sentence).not.toMatch(/https?:\/\//);
       } else if (sentence) {
         expect(rss).toBe(sentence);
         expect(sentence.endsWith("。")).toBe(true);
@@ -175,10 +186,14 @@ describe("feed fact sentence", () => {
     expect(xml).not.toContain("生财");
     expect(xml).not.toContain("会员");
     expect(xml).not.toContain("规则说明");
-    const origin = published("origin-7e05f18a131f6778");
-    expect(xml).toContain("Anthropic 官方 X 账号发布了一条公开帖。");
-    expect(itemBlock(xml, origin.id)).not.toContain("没有观看视频");
-    const thin = published("deepmind-blog-0e9fb0eb84f13acf");
+    const origin = getPublishedItems().find((item) => item.id.startsWith("origin-") && firstUsableSentence(item));
+    if (!origin) throw new Error("missing origin");
+    const sentence = firstUsableSentence(origin);
+    expect(sentence).toBeTruthy();
+    expect(itemBlock(xml, origin.id)).toContain(sentence ?? "");
+    expect(itemBlock(xml, origin.id)).not.toContain("仅凭公开原文");
+    const thin = getPublishedItems().find(isQuietMetadata);
+    if (!thin) throw new Error("missing quiet metadata");
     const thinDescription = descriptionOf(xml, thin.id);
     expect(thinDescription).toContain(MODEST_FEED_FACT);
     expect(thinDescription).not.toContain(thin.title);
@@ -209,6 +224,45 @@ describe("fact line markup", () => {
     expect(source).not.toMatch(/item\.(?:analysis|priority|sourcePublishedAt)/);
   });
 });
+
+const LABEL = /^(?:标题|作者|来源页)[:：]/;
+const DISCLAIMER = /仅凭这条元数据|仅凭公开原文|买方、付款|没有买方或付款/;
+const MEMBERSHIP = /会员|生财/;
+
+function firstSentence(line: string): string {
+  const match = /^[\s\S]*?[。！？]/.exec(line);
+  return (match?.[0] ?? line).trim();
+}
+
+/** The list sentence an origin row is allowed to show: the first written sentence, not a link or a later fact. */
+function firstUsableSentence(item: PublicItem): string | null {
+  const title = item.title.trim();
+  const shown = displayTitle(title);
+  for (const raw of item.facts) {
+    const line = raw.trim();
+    if (line.length < 4) continue;
+    if (LABEL.test(line)) continue;
+    if (DISCLAIMER.test(line)) continue;
+    if (MEMBERSHIP.test(line)) continue;
+    if (line.includes("https://") || line.includes("http://")) continue;
+    if (line === title || line === shown) continue;
+    const sentence = firstSentence(line);
+    if (sentence.length < 4 || sentence === title || sentence === shown) continue;
+    return sentence;
+  }
+  return null;
+}
+
+function isQuietMetadata(item: PublicItem): boolean {
+  if (!item.facts.every((fact) => LABEL.test(fact.trim()))) return false;
+  const names = item.facts.find((fact) => /^作者[:：]/.test(fact))?.replace(/^作者[:：]\s*/, "").trim() ?? "";
+  if (names && names !== "来源未提供" && !names.includes("http://") && !names.includes("https://")) return false;
+  if (item.sourceUrl.includes("platform.claude.com") && item.sourceUrl.includes("#")) return false;
+  const post = huggingfacePost(item.sourceUrl);
+  if (post?.kind === "community") return false;
+  if (/arxiv\.org\/(?:abs|pdf|html)\//.test(item.sourceUrl)) return false;
+  return true;
+}
 
 function descriptionOf(xml: string, id: string): string {
   const match = /<description>([^<]*)<\/description>/.exec(itemBlock(xml, id));

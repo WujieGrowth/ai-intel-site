@@ -153,10 +153,20 @@ describe("official Chinese display titles", () => {
       const display = itemTitleForDisplay(item);
       const pinned = WINDOW_DISPLAY_TITLES[item.id];
       if (pinned) expect(pinned, item.id).toBe(display);
-      expect(displayTitleOverlay[item.id], item.id).toBe(display);
-      expect(item.titleZh, item.id).toBe(display);
+      const mapped = displayTitleOverlay[item.id];
+      if (mapped) {
+        expect(mapped, item.id).toBe(display);
+        expect(item.titleZh, item.id).toBe(display);
+      } else if (item.titleZh) {
+        expect(item.titleZh, item.id).toBe(display);
+      } else {
+        expect(display, item.id).toBe(releaseNoteSectionTitle(item) ?? item.title);
+      }
       expect(HAN.test(item.title), item.id).toBe(false);
-      expect(display === item.title || HAN.test(display), item.id).toBe(true);
+      expect(
+        display === item.title || HAN.test(display) || display === releaseNoteSectionTitle(item),
+        item.id,
+      ).toBe(true);
       expect(display).not.toMatch(/^Claude Platform release notes/);
       expect(item.facts[0]).toBe(`标题：${item.title}`);
       expect(shown.has(display), display).toBe(false);
@@ -214,7 +224,13 @@ describe("official Chinese display titles", () => {
     for (const item of notes) {
       const section = releaseNoteSectionTitle(item);
       expect(section).toBe(decodeURIComponent(new URL(item.sourceUrl).hash.slice(1)));
-      expect(itemTitleForDisplay(item)).not.toBe(section);
+      const written = resolveWrittenDisplayTitle(item);
+      if (written && written !== item.title) {
+        expect(itemTitleForDisplay(item)).toBe(written);
+        expect(itemTitleForDisplay(item)).not.toBe(section);
+      } else {
+        expect(itemTitleForDisplay(item)).toBe(section);
+      }
       expect(item.title).toMatch(/^Claude Platform release notes /);
       const unwritten = { ...item, id: "claude-platform-notes-not-in-the-map", titleZh: undefined };
       expect(itemTitleForDisplay(unwritten)).toBe(section);

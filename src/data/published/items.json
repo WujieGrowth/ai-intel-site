@@ -1,5 +1,362 @@
 [
   {
+    "id": "arxiv-cs-2612-02432v1",
+    "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+    "topics": [
+      "预印本",
+      "语言"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+      "作者：Yanqing Liu、Letian Zhang、Huaxiu Yao、Zeyu Zheng、Yuyin Zhou、Cihang Xie",
+      "来源页：https://arxiv.org/abs/2612.02432v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.02432v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-01T18:58:11Z",
+      "year": 2026,
+      "month": 12,
+      "day": 1,
+      "time": "18:58",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-02436v1",
+    "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+    "topics": [
+      "预印本",
+      "语言",
+      "人工智能"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+      "作者：Luis Leal",
+      "来源页：https://arxiv.org/abs/2612.02436v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.02436v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-01T18:58:48Z",
+      "year": 2026,
+      "month": 12,
+      "day": 1,
+      "time": "18:58",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-02437v1",
+    "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+    "topics": [
+      "预印本",
+      "人工智能",
+      "语言",
+      "机器学习"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "作者：Caroline Choi、Neil Band、Nick Rui、Sandra Yang、Zeyneb Kaya、Ludwig Schmidt、Tengyu Ma",
+      "来源页：https://arxiv.org/abs/2612.02437v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.02437v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-01T18:58:55Z",
+      "year": 2026,
+      "month": 12,
+      "day": 1,
+      "time": "18:58",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-02442v1",
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "topics": [
+      "预印本",
+      "人工智能",
+      "语言"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "作者：Zezi Zeng、Yuke Zhao、Muzhao Tian、Yifan Yang、Qi Dai、Bei Liu、Kai Qiu、Bohan Zhuang",
+      "来源页：https://arxiv.org/abs/2612.02442v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.02442v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-01T18:59:11Z",
+      "year": 2026,
+      "month": 12,
+      "day": 1,
+      "time": "18:59",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-02446v1",
+    "title": "WASD: Writing Agents Steer Dreams",
+    "topics": [
+      "预印本",
+      "人工智能",
+      "机器学习"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：WASD: Writing Agents Steer Dreams",
+      "作者：Xi Lin、Zhixu Li、Wenqian Zhang、Zhenghao Ni、Dayong Fang、Jiachen Li",
+      "来源页：https://arxiv.org/abs/2612.02446v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.02446v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-01T18:59:27Z",
+      "year": 2026,
+      "month": 12,
+      "day": 1,
+      "time": "18:59",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-02447v1",
+    "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+    "topics": [
+      "预印本",
+      "人工智能"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "作者：Minkyeong Jeon、Seokju Cho、Eunju Yang、Donghwan Shin、Honggyu An、Seojeong Park、Wooseok Jang、Jaewoo Jung",
+      "来源页：https://arxiv.org/abs/2612.02447v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.02447v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-01T18:59:27Z",
+      "year": 2026,
+      "month": 12,
+      "day": 1,
+      "time": "18:59",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-02448v1",
+    "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+    "topics": [
+      "预印本",
+      "机器学习"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+      "作者：Ruixiang Zhang",
+      "来源页：https://arxiv.org/abs/2612.02448v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.02448v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-01T18:59:31Z",
+      "year": 2026,
+      "month": 12,
+      "day": 1,
+      "time": "18:59",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-02456v1",
+    "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+    "topics": [
+      "预印本",
+      "人工智能"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "作者：John Lau、Ziheng Tan、Chenyu Lu、Sing Wing Shu、Ben Fei、Qiushi Sun、Hao Zhu、Qifeng Chen",
+      "来源页：https://arxiv.org/abs/2612.02456v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.02456v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-01T18:59:57Z",
+      "year": 2026,
+      "month": 12,
+      "day": 1,
+      "time": "18:59",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
     "id": "claude-code-changelog-2ddc0711477ff332",
     "title": "2.1.331",
     "topics": [
@@ -26,7 +383,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -70,7 +427,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -114,7 +471,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -158,7 +515,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -202,7 +559,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -246,7 +603,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -290,7 +647,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -334,7 +691,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -378,7 +735,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -421,7 +778,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -465,7 +822,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -509,7 +866,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -553,7 +910,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -597,7 +954,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -641,7 +998,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -685,7 +1042,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -729,7 +1086,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -773,7 +1130,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -817,7 +1174,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -860,7 +1217,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -876,50 +1233,6 @@
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
     },
     "titleZh": "Analytics API 连接器登录计数"
-  },
-  {
-    "id": "deepmind-blog-0e9fb0eb84f13acf",
-    "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-    "topics": [
-      "研究"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "作者：来源未提供",
-      "来源页：https://deepmind.google/blog/introducing-alphaproof-code"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Google DeepMind的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。供稿没有摘要时不补写内容。",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/introducing-alphaproof-code",
-    "sourcePublishedAt": {
-      "raw": "Tue, 10 Nov 2026 12:02:28 +0000",
-      "year": 2026,
-      "month": 11,
-      "day": 10,
-      "time": "12:02",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "推出 AlphaProof Code：在深度验证复杂软件上的突破"
   },
   {
     "id": "deepmind-blog-55cb0588b3e8436e",
@@ -948,7 +1261,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -992,7 +1305,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1036,7 +1349,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1080,7 +1393,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1124,7 +1437,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1167,7 +1480,50 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "deepmind-blog-a946de570e778246",
+    "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+    "topics": [
+      "研究"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "作者：来源未提供",
+      "来源页：https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是Google DeepMind的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。供稿没有摘要时不补写内容。",
+    "sourceName": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
+    "sourcePublishedAt": {
+      "raw": "Wed, 18 Nov 2026 21:35:43 +0000",
+      "year": 2026,
+      "month": 11,
+      "day": 18,
+      "time": "21:35",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1210,7 +1566,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1254,7 +1610,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1298,7 +1654,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1342,7 +1698,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1385,7 +1741,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1429,50 +1785,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-blog-4429878c784dc5cc",
-    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-    "topics": [
-      "模型"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "作者：来源未提供",
-      "来源页：https://huggingface.co/blog/allenai/dr-tulu2"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Hugging Face 社区的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Hugging Face 博客上的社区帖，作者标识来自网址中的 allenai，不是 Hugging Face 官方公告。只保留标题、时间和链接。",
-    "sourceName": "Hugging Face 社区",
-    "sourceUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
-    "sourcePublishedAt": {
-      "raw": "Tue, 01 Dec 2026 15:56:55 GMT",
-      "year": 2026,
-      "month": 12,
-      "day": 1,
-      "time": "15:56",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1515,7 +1828,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1532,33 +1845,76 @@
     }
   },
   {
-    "id": "huggingface-blog-819f2bb8e324e5e7",
-    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+    "id": "huggingface-blog-8d911eb36001a8ea",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
     "topics": [
       "模型"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "标题：EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
       "作者：来源未提供",
-      "来源页：https://huggingface.co/blog/training-swarms"
+      "来源页：https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是Hugging Face 社区的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Hugging Face 博客上的社区帖，作者标识来自网址中的 ServiceNow-AI，不是 Hugging Face 官方公告。只保留标题、时间和链接。",
+    "sourceName": "Hugging Face 社区",
+    "sourceUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "sourcePublishedAt": {
+      "raw": "Wed, 02 Dec 2026 15:06:47 GMT",
+      "year": 2026,
+      "month": 12,
+      "day": 2,
+      "time": "15:06",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "huggingface-blog-8fe571ad384ef01f",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "topics": [
+      "模型"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Voice Code Bench joins the Open ASR Leaderboard",
+      "作者：来源未提供",
+      "来源页：https://huggingface.co/blog/voice-code-bench"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是Hugging Face的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保存标题、时间和官方链接。",
     "sourceName": "Hugging Face",
-    "sourceUrl": "https://huggingface.co/blog/training-swarms",
+    "sourceUrl": "https://huggingface.co/blog/voice-code-bench",
     "sourcePublishedAt": {
-      "raw": "Thu, 26 Nov 2026 00:00:00 GMT",
+      "raw": "Wed, 02 Dec 2026 00:00:00 GMT",
       "year": 2026,
-      "month": 11,
-      "day": 26,
+      "month": 12,
+      "day": 2,
       "time": "00:00",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1601,7 +1957,50 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "huggingface-blog-b63be8ae138dbd99",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "topics": [
+      "模型"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "作者：来源未提供",
+      "来源页：https://huggingface.co/blog/allenai/molmoweb2"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是Hugging Face 社区的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Hugging Face 博客上的社区帖，作者标识来自网址中的 allenai，不是 Hugging Face 官方公告。只保留标题、时间和链接。",
+    "sourceName": "Hugging Face 社区",
+    "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+    "sourcePublishedAt": {
+      "raw": "Wed, 02 Dec 2026 15:59:23 GMT",
+      "year": 2026,
+      "month": 12,
+      "day": 2,
+      "time": "15:59",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1644,7 +2043,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1687,7 +2086,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1704,858 +2103,463 @@
     }
   },
   {
-    "id": "huggingface-blog-df3be113c8aed13f",
-    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-    "topics": [
-      "模型"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "作者：来源未提供",
-      "来源页：https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Hugging Face的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保存标题、时间和官方链接。",
-    "sourceName": "Hugging Face",
-    "sourceUrl": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-    "sourcePublishedAt": {
-      "raw": "Wed, 25 Nov 2026 00:00:00 GMT",
-      "year": 2026,
-      "month": 11,
-      "day": 25,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-daily-papers-281d7bd8ec212269",
-    "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
+    "id": "huggingface-daily-papers-0f593c5ce9b18a17",
+    "title": "Instinct-Reranker: From Ranking to Decisions in Retrieval",
     "topics": [
       "预印本"
     ],
     "priority": "P2",
     "facts": [
-      "标题：GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
-      "作者：Andrey Chugunov、Maksim Nakhodnov、Aibek Alanov",
-      "来源页：https://arxiv.org/abs/2611.41506"
+      "标题：Instinct-Reranker: From Ranking to Decisions in Retrieval",
+      "作者：Siqiao Xue、Zexian Zhang、Ning Hu",
+      "来源页：https://arxiv.org/abs/2612.00868"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
     "sourceName": "HF 每日论文",
-    "sourceUrl": "https://arxiv.org/abs/2611.41506",
+    "sourceUrl": "https://arxiv.org/abs/2612.00868",
     "sourcePublishedAt": {
-      "raw": "2026-11-30T00:00:00.000Z",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-daily-papers-35b7e30b759b58e0",
-    "title": "Progress-Aware On-Policy Distillation for Multimodal Agents",
-    "topics": [
-      "预印本"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Progress-Aware On-Policy Distillation for Multimodal Agents",
-      "作者：Meng Yang、Rongxue Li、Shurui Li、Hao Zhou、Yongliang Tao、Lulu Hu、Bin Yang、Zhao Xu",
-      "来源页：https://arxiv.org/abs/2611.40952"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
-    "sourceName": "HF 每日论文",
-    "sourceUrl": "https://arxiv.org/abs/2611.40952",
-    "sourcePublishedAt": {
-      "raw": "2026-11-30T00:00:00.000Z",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-daily-papers-3653730892ed9090",
-    "title": "Clipstral: Image, Video, and Multilingual Text Embedder",
-    "topics": [
-      "预印本"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Clipstral: Image, Video, and Multilingual Text Embedder",
-      "作者：Umberto Tomasini、Federico Baldassarre、Rupert Menneer、Matthieu Futeral、Josselin Somerville Roberts、Matthieu André、Hugo Thimonier、Sean Cha",
-      "来源页：https://arxiv.org/abs/2611.40240"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
-    "sourceName": "HF 每日论文",
-    "sourceUrl": "https://arxiv.org/abs/2611.40240",
-    "sourcePublishedAt": {
-      "raw": "2026-11-30T00:00:00.000Z",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-daily-papers-653757abab54a484",
-    "title": "Will It Render? Learned Attention Steering for Object Presence in Text-to-Video",
-    "topics": [
-      "预印本"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Will It Render? Learned Attention Steering for Object Presence in Text-to-Video",
-      "作者：Ben Fishman、Dvir Samuel、Gal Chechik、Idan Schwartz",
-      "来源页：https://arxiv.org/abs/2611.40949"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
-    "sourceName": "HF 每日论文",
-    "sourceUrl": "https://arxiv.org/abs/2611.40949",
-    "sourcePublishedAt": {
-      "raw": "2026-11-30T00:00:00.000Z",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-daily-papers-821086cbba833d73",
-    "title": "Eureka: Lean Proofs as a Public Research Service",
-    "topics": [
-      "预印本"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Eureka: Lean Proofs as a Public Research Service",
-      "作者：Debargha Ganguly、Vikash Singh、Wei Zhang、Joe Stubbs、Sreehari Sankar、Mohsen Hariri、Weicong Chen、Yanyan Zhang",
-      "来源页：https://arxiv.org/abs/2611.41292"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
-    "sourceName": "HF 每日论文",
-    "sourceUrl": "https://arxiv.org/abs/2611.41292",
-    "sourcePublishedAt": {
-      "raw": "2026-11-30T00:00:00.000Z",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-daily-papers-a3531811f9184e4a",
-    "title": "What Makes Decoder-Based Sentence Embeddings Strong? Rethinking Encoder and Decoder Architectures for Sentence Embeddings",
-    "topics": [
-      "预印本"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：What Makes Decoder-Based Sentence Embeddings Strong? Rethinking Encoder and Decoder Architectures for Sentence Embeddings",
-      "作者：Tatsuki Okada、Toru Sugimoto、Yusuke Sakai、Taro Watanabe",
-      "来源页：https://arxiv.org/abs/2611.41554"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
-    "sourceName": "HF 每日论文",
-    "sourceUrl": "https://arxiv.org/abs/2611.41554",
-    "sourcePublishedAt": {
-      "raw": "2026-11-30T00:00:00.000Z",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-daily-papers-cafa438bf5170416",
-    "title": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
-    "topics": [
-      "预印本"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
-      "作者：Daehyeon Choi、Sangwoo Youn、Chanho Park、Jaihoon Kim、Phillip Y. Lee、Byung-Kwan Lee、Minhyuk Sung",
-      "来源页：https://arxiv.org/abs/2611.41446"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
-    "sourceName": "HF 每日论文",
-    "sourceUrl": "https://arxiv.org/abs/2611.41446",
-    "sourcePublishedAt": {
-      "raw": "2026-11-30T00:00:00.000Z",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-daily-papers-da3be01a093a0d5d",
-    "title": "Adversarial Procedural Modeling: Learning Programs for Building Interiors",
-    "topics": [
-      "预印本"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Adversarial Procedural Modeling: Learning Programs for Building Interiors",
-      "作者：Fedor Rodionov、Christian Stippel、Michael Birsak、Florian Rist、Ivan Viola、John Femiani、Peter Wonka",
-      "来源页：https://arxiv.org/abs/2611.40922"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
-    "sourceName": "HF 每日论文",
-    "sourceUrl": "https://arxiv.org/abs/2611.40922",
-    "sourcePublishedAt": {
-      "raw": "2026-11-30T00:00:00.000Z",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-daily-papers-f20e8c6618821de8",
-    "title": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
-    "topics": [
-      "预印本"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
-      "作者：Xiangyuan Xue、Yifan Zhou、Shengji Tang、Zidong Wang、Zeyu Lu、Zhenfei Yin、Wanli Ouyang",
-      "来源页：https://arxiv.org/abs/2611.41420"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
-    "sourceName": "HF 每日论文",
-    "sourceUrl": "https://arxiv.org/abs/2611.41420",
-    "sourcePublishedAt": {
-      "raw": "2026-11-30T00:00:00.000Z",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-daily-papers-fa4ffb18d55916e8",
-    "title": "LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics",
-    "topics": [
-      "预印本"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics",
-      "作者：Tatsuki Okada、Yusuke Sakai、Taro Watanabe",
-      "来源页：https://arxiv.org/abs/2611.41539"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
-    "sourceName": "HF 每日论文",
-    "sourceUrl": "https://arxiv.org/abs/2611.41539",
-    "sourcePublishedAt": {
-      "raw": "2026-11-30T00:00:00.000Z",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "mistral-news-370d8453b070a7bf",
-    "title": "Introducing Timestral",
-    "topics": [
-      "新闻"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Introducing Timestral",
-      "作者：来源未提供",
-      "来源页：https://mistral.ai/news/timestral"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Mistral的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保存标题、时间和官方链接。",
-    "sourceName": "Mistral",
-    "sourceUrl": "https://mistral.ai/news/timestral",
-    "sourcePublishedAt": {
-      "raw": "Thu, 15 Oct 2026 12:00:00 GMT",
-      "year": 2026,
-      "month": 10,
-      "day": 15,
-      "time": "12:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "推出 Timestral"
-  },
-  {
-    "id": "mistral-news-47bb3376ffa7931e",
-    "title": "Introducing Mistral Multimodal Embed",
-    "topics": [
-      "新闻"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Introducing Mistral Multimodal Embed",
-      "作者：来源未提供",
-      "来源页：https://mistral.ai/news/mistral-multimodal-embed"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Mistral的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保存标题、时间和官方链接。",
-    "sourceName": "Mistral",
-    "sourceUrl": "https://mistral.ai/news/mistral-multimodal-embed",
-    "sourcePublishedAt": {
-      "raw": "Mon, 30 Nov 2026 12:00:18 GMT",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "12:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "推出 Mistral Multimodal Embed"
-  },
-  {
-    "id": "mistral-news-4c6292fc5ecba5f2",
-    "title": "Voxtral 3",
-    "topics": [
-      "新闻"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Voxtral 3",
-      "作者：来源未提供",
-      "来源页：https://mistral.ai/news/voxtral-3"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Mistral的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保存标题、时间和官方链接。",
-    "sourceName": "Mistral",
-    "sourceUrl": "https://mistral.ai/news/voxtral-3",
-    "sourcePublishedAt": {
-      "raw": "Tue, 20 Oct 2026 12:00:22 GMT",
-      "year": 2026,
-      "month": 10,
-      "day": 20,
-      "time": "12:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "Voxtral 3"
-  },
-  {
-    "id": "mistral-news-5a25565ab71a8d06",
-    "title": "Le Chonk: Built for Coders, Trusted by Defenders.",
-    "topics": [
-      "新闻"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Le Chonk: Built for Coders, Trusted by Defenders.",
-      "作者：来源未提供",
-      "来源页：https://mistral.ai/news/mistral-large-4-oss"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Mistral的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保存标题、时间和官方链接。",
-    "sourceName": "Mistral",
-    "sourceUrl": "https://mistral.ai/news/mistral-large-4-oss",
-    "sourcePublishedAt": {
-      "raw": "Thu, 29 Oct 2026 12:00:07 GMT",
-      "year": 2026,
-      "month": 10,
-      "day": 29,
-      "time": "12:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "Le Chonk：为编程者而做，受防御方信赖"
-  },
-  {
-    "id": "mistral-news-5bd02a39074589ea",
-    "title": "Le Chonk brings the brains. Studio puts it to work.",
-    "topics": [
-      "新闻"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Le Chonk brings the brains. Studio puts it to work.",
-      "作者：来源未提供",
-      "来源页：https://mistral.ai/news/build-with-studio"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Mistral的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保存标题、时间和官方链接。",
-    "sourceName": "Mistral",
-    "sourceUrl": "https://mistral.ai/news/build-with-studio",
-    "sourcePublishedAt": {
-      "raw": "Thu, 05 Nov 2026 12:00:14 GMT",
-      "year": 2026,
-      "month": 11,
-      "day": 5,
-      "time": "12:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "Le Chonk 带来头脑，Studio 将其投入工作"
-  },
-  {
-    "id": "mistral-news-6f131bbed5e7925d",
-    "title": "Introducing Mistral Large 4",
-    "topics": [
-      "新闻"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Introducing Mistral Large 4",
-      "作者：来源未提供",
-      "来源页：https://mistral.ai/news/mistral-large-4"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Mistral的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保存标题、时间和官方链接。",
-    "sourceName": "Mistral",
-    "sourceUrl": "https://mistral.ai/news/mistral-large-4",
-    "sourcePublishedAt": {
-      "raw": "Tue, 06 Oct 2026 12:00:27 GMT",
-      "year": 2026,
-      "month": 10,
-      "day": 6,
-      "time": "12:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "推出 Mistral Large 4"
-  },
-  {
-    "id": "mistral-news-70a5d3bd151a6231",
-    "title": "Mistral and Mozilla are bringing open, private and multilingual AI to your web browser",
-    "topics": [
-      "新闻"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Mistral and Mozilla are bringing open, private and multilingual AI to your web browser",
-      "作者：来源未提供",
-      "来源页：https://mistral.ai/news/mistral-x-mozilla"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Mistral的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保存标题、时间和官方链接。",
-    "sourceName": "Mistral",
-    "sourceUrl": "https://mistral.ai/news/mistral-x-mozilla",
-    "sourcePublishedAt": {
-      "raw": "Wed, 16 Sep 2026 12:00:00 GMT",
-      "year": 2026,
-      "month": 9,
-      "day": 16,
-      "time": "12:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "Mistral 与 Mozilla 正把开放、私密且多语言的 AI 带入网页浏览器"
-  },
-  {
-    "id": "mistral-news-856c26ca4c2d04bc",
-    "title": "Mistral Advances AI for Engineering with NVIDIA",
-    "topics": [
-      "新闻"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Mistral Advances AI for Engineering with NVIDIA",
-      "作者：来源未提供",
-      "来源页：https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Mistral的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保存标题、时间和官方链接。",
-    "sourceName": "Mistral",
-    "sourceUrl": "https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering",
-    "sourcePublishedAt": {
-      "raw": "Wed, 21 Oct 2026 12:00:20 GMT",
-      "year": 2026,
-      "month": 10,
-      "day": 21,
-      "time": "12:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "Mistral 与 NVIDIA 推进工程领域的 AI"
-  },
-  {
-    "id": "mistral-news-f4a660aad11ca908",
-    "title": "Voxtral Transcribe 3: Under the hood.",
-    "topics": [
-      "新闻"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Voxtral Transcribe 3: Under the hood.",
-      "作者：来源未提供",
-      "来源页：https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Mistral的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保存标题、时间和官方链接。",
-    "sourceName": "Mistral",
-    "sourceUrl": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
-    "sourcePublishedAt": {
-      "raw": "Tue, 01 Dec 2026 12:00:23 GMT",
+      "raw": "2026-12-01T00:00:00.000Z",
       "year": 2026,
       "month": 12,
       "day": 1,
-      "time": "12:00",
+      "time": "00:00",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "huggingface-daily-papers-13b34d823492835a",
+    "title": "Stereo Geometry Transformer",
+    "topics": [
+      "预印本"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Stereo Geometry Transformer",
+      "作者：Junpeng Jing、Yihan Wang、Zhelun Shen、Rolandos Alexandros Potamias、Stefanos Zafeiriou、Jiankang Deng",
+      "来源页：https://arxiv.org/abs/2612.01501"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
+    "sourceName": "HF 每日论文",
+    "sourceUrl": "https://arxiv.org/abs/2612.01501",
+    "sourcePublishedAt": {
+      "raw": "2026-12-01T00:00:00.000Z",
+      "year": 2026,
+      "month": 12,
+      "day": 1,
+      "time": "00:00",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "huggingface-daily-papers-1da83e32554d3605",
+    "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models",
+    "topics": [
+      "预印本"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Contact-WAM: Unifying Geometry and Touch in World Action Models",
+      "作者：Arman Akbari、Fan Zhang、Christopher Hazard、Haoming Li、Mahimana Bhatt、Cheng Fei、Yu Ding、Jian Zheng",
+      "来源页：https://arxiv.org/abs/2612.01086"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
+    "sourceName": "HF 每日论文",
+    "sourceUrl": "https://arxiv.org/abs/2612.01086",
+    "sourcePublishedAt": {
+      "raw": "2026-12-01T00:00:00.000Z",
+      "year": 2026,
+      "month": 12,
+      "day": 1,
+      "time": "00:00",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "huggingface-daily-papers-470002b7936bc806",
+    "title": "VeriScope: Measuring Verification-Ready Verilog Artifacts",
+    "topics": [
+      "预印本"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：VeriScope: Measuring Verification-Ready Verilog Artifacts",
+      "作者：Wei Zhang、Jian Yang、Jiajun Wu、Junhang Cheng、Chufan He、Yihang Lou、Xianglong Liu",
+      "来源页：https://arxiv.org/abs/2612.01356"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
+    "sourceName": "HF 每日论文",
+    "sourceUrl": "https://arxiv.org/abs/2612.01356",
+    "sourcePublishedAt": {
+      "raw": "2026-12-01T00:00:00.000Z",
+      "year": 2026,
+      "month": 12,
+      "day": 1,
+      "time": "00:00",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "huggingface-daily-papers-876ab0fc07285a2e",
+    "title": "HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
+    "topics": [
+      "预印本"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
+      "作者：Yuxin Chen、Zhengzhou Cai、Yi Zhang、Ziang Ye、Yaorui Shi、Mayongyi Jin、Yaqi Huo、Fan Wu",
+      "来源页：https://arxiv.org/abs/2612.01122"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
+    "sourceName": "HF 每日论文",
+    "sourceUrl": "https://arxiv.org/abs/2612.01122",
+    "sourcePublishedAt": {
+      "raw": "2026-12-01T00:00:00.000Z",
+      "year": 2026,
+      "month": 12,
+      "day": 1,
+      "time": "00:00",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "huggingface-daily-papers-98d161b6ea297602",
+    "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
+    "topics": [
+      "预印本"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
+      "作者：Jiayi Xu、Zekai Gu、Yingshuang Zou、Jiahao Lu、Ziang Li、Tianyu Liu、Haiping Wang、Wei Wu",
+      "来源页：https://arxiv.org/abs/2611.40556"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
+    "sourceName": "HF 每日论文",
+    "sourceUrl": "https://arxiv.org/abs/2611.40556",
+    "sourcePublishedAt": {
+      "raw": "2026-12-01T00:00:00.000Z",
+      "year": 2026,
+      "month": 12,
+      "day": 1,
+      "time": "00:00",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "huggingface-daily-papers-b140a8b799d36cd3",
+    "title": "Agentic Group Evolution For Frontier Scientific Discovery",
+    "topics": [
+      "预印本"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Agentic Group Evolution For Frontier Scientific Discovery",
+      "作者：Sixue Xing、Kerui Wu、Haoyu He、Yipin Guo、Yiyu Shi",
+      "来源页：https://arxiv.org/abs/2612.00750"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
+    "sourceName": "HF 每日论文",
+    "sourceUrl": "https://arxiv.org/abs/2612.00750",
+    "sourcePublishedAt": {
+      "raw": "2026-12-01T00:00:00.000Z",
+      "year": 2026,
+      "month": 12,
+      "day": 1,
+      "time": "00:00",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "huggingface-daily-papers-b82b29ce97177d4d",
+    "title": "OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding",
+    "topics": [
+      "预印本"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding",
+      "作者：Jaeyoon Lee、Hojoon Jung、Woohyeon Kim、Jihyong Oh、Jongwon Choi",
+      "来源页：https://arxiv.org/abs/2612.01380"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
+    "sourceName": "HF 每日论文",
+    "sourceUrl": "https://arxiv.org/abs/2612.01380",
+    "sourcePublishedAt": {
+      "raw": "2026-12-01T00:00:00.000Z",
+      "year": 2026,
+      "month": 12,
+      "day": 1,
+      "time": "00:00",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "huggingface-daily-papers-d04b66264f84df61",
+    "title": "Mighty Models, Terrible Teammates",
+    "topics": [
+      "预印本"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Mighty Models, Terrible Teammates",
+      "作者：George Kaissis、Florian A. Hölzl",
+      "来源页：https://arxiv.org/abs/2612.01514"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
+    "sourceName": "HF 每日论文",
+    "sourceUrl": "https://arxiv.org/abs/2612.01514",
+    "sourcePublishedAt": {
+      "raw": "2026-12-01T00:00:00.000Z",
+      "year": 2026,
+      "month": 12,
+      "day": 1,
+      "time": "00:00",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "mistral-news-6ceb81f63199a4b7",
+    "title": "Content authenticity and detection tools for generative AI transparency",
+    "topics": [
+      "新闻"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Content authenticity and detection tools for generative AI transparency",
+      "作者：来源未提供",
+      "来源页：https://mistral.ai/news/content-authenticity"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是Mistral的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保存标题、时间和官方链接。",
+    "sourceName": "Mistral",
+    "sourceUrl": "https://mistral.ai/news/content-authenticity",
+    "sourcePublishedAt": {
+      "raw": "Wed, 02 Dec 2026 10:43:32 GMT",
+      "year": 2026,
+      "month": 12,
+      "day": 2,
+      "time": "10:43",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "mistral-news-f428fd236726746d",
+    "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+    "topics": [
+      "新闻"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "作者：来源未提供",
+      "来源页：https://mistral.ai/news/keyrings-textorca-watermark"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是Mistral的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保存标题、时间和官方链接。",
+    "sourceName": "Mistral",
+    "sourceUrl": "https://mistral.ai/news/keyrings-textorca-watermark",
+    "sourcePublishedAt": {
+      "raw": "Wed, 02 Dec 2026 10:46:44 GMT",
+      "year": 2026,
+      "month": 12,
+      "day": 2,
+      "time": "10:46",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2598,7 +2602,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2642,7 +2646,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2686,7 +2690,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2703,77 +2707,33 @@
     }
   },
   {
-    "id": "nvidia-tech-blog-ed60d4891512b205",
-    "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
+    "id": "nvidia-tech-blog-e5e272e7744c80be",
+    "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
     "topics": [
       "模型"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
-      "作者：Chris Alexiuk",
-      "来源页：https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents"
+      "标题：Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+      "作者：Gautham Dharuman",
+      "来源页：https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是NVIDIA的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保留与推理、训练、模型或基础设施相关的条目，不转载正文。",
     "sourceName": "NVIDIA",
-    "sourceUrl": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents",
+    "sourceUrl": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain",
     "sourcePublishedAt": {
-      "raw": "2026-11-30T17:00:00Z",
+      "raw": "2026-12-02T17:00:00Z",
       "year": 2026,
-      "month": 11,
-      "day": 30,
+      "month": 12,
+      "day": 2,
       "time": "17:00",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "为专用计算机使用智能体后训练 NVIDIA Nemotron 3.5 Super VL"
-  },
-  {
-    "id": "openai-news-0578a492dd719d53",
-    "title": "OpenAI and AWS expand partnership at re:Invent",
-    "topics": [
-      "新闻"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：OpenAI and AWS expand partnership at re:Invent",
-      "作者：来源未提供",
-      "来源页：https://openai.com/index/openai-aws-reinvent-2026"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是OpenAI的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载全文的许可。只保存标题、时间和官方链接。",
-    "sourceName": "OpenAI",
-    "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026",
-    "sourcePublishedAt": {
-      "raw": "Tue, 01 Dec 2026 16:30:00 GMT",
-      "year": 2026,
-      "month": 12,
-      "day": 1,
-      "time": "16:30",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2790,33 +2750,33 @@
     }
   },
   {
-    "id": "openai-news-ed36a6f663ddfbb0",
-    "title": "People must remain in control of the future",
+    "id": "openai-news-1e64b36b869d8d72",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
     "topics": [
       "新闻"
     ],
     "priority": "P2",
     "facts": [
-      "标题：People must remain in control of the future",
+      "标题：OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
       "作者：来源未提供",
-      "来源页：https://openai.com/index/people-must-remain-in-control-of-the-future"
+      "来源页：https://openai.com/index/expanding-our-salesforce-partnership"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是OpenAI的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载全文的许可。只保存标题、时间和官方链接。",
     "sourceName": "OpenAI",
-    "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "sourceUrl": "https://openai.com/index/expanding-our-salesforce-partnership",
     "sourcePublishedAt": {
-      "raw": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "raw": "Wed, 02 Dec 2026 01:05:00 GMT",
       "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "00:00",
+      "month": 12,
+      "day": 2,
+      "time": "01:05",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-02T01:27:49Z",
+    "updatedAt": "2026-12-03T00:14:58Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2830,8 +2790,50 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "openai-news-b29cd02dde08de01",
+    "title": "The demand for frontier intelligence",
+    "topics": [
+      "新闻"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：The demand for frontier intelligence",
+      "作者：来源未提供",
+      "来源页：https://openai.com/index/the-demand-for-frontier-intelligence"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是OpenAI的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载全文的许可。只保存标题、时间和官方链接。",
+    "sourceName": "OpenAI",
+    "sourceUrl": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "sourcePublishedAt": {
+      "raw": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "year": 2026,
+      "month": 12,
+      "day": 2,
+      "time": "20:00",
+      "timezone": "Z",
+      "certainty": "complete"
     },
-    "titleZh": "人们必须继续掌控未来"
+    "updatedAt": "2026-12-03T00:14:58Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
   },
   {
     "id": "origin-58364b3ac347637a",

@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-02T01:27:49Z",
+  "fetchedAt": "2026-12-03T00:14:58Z",
   "sources": [
     {
       "id": "arxiv-cs",
-      "ok": false,
-      "fetched": 0,
-      "error": "http-403",
+      "ok": true,
+      "fetched": 8,
+      "error": null,
       "notModified": false,
       "skippedFuture": 0
     },

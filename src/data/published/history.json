@@ -223,7 +223,36 @@
     "origin-6eaed5ef4b5b15ed",
     "origin-98ea31ff5a424093",
     "origin-f952222d2285d13e",
-    "huggingface-daily-papers-a3531811f9184e4a"
+    "huggingface-daily-papers-a3531811f9184e4a",
+    "arxiv-cs-2612-02432v1",
+    "arxiv-cs-2612-02436v1",
+    "arxiv-cs-2612-02437v1",
+    "arxiv-cs-2612-02442v1",
+    "arxiv-cs-2612-02446v1",
+    "arxiv-cs-2612-02447v1",
+    "arxiv-cs-2612-02448v1",
+    "arxiv-cs-2612-02456v1",
+    "deepmind-blog-a946de570e778246",
+    "huggingface-blog-8d911eb36001a8ea",
+    "huggingface-blog-8fe571ad384ef01f",
+    "huggingface-blog-b63be8ae138dbd99",
+    "huggingface-daily-papers-0f593c5ce9b18a17",
+    "huggingface-daily-papers-13b34d823492835a",
+    "huggingface-daily-papers-1da83e32554d3605",
+    "huggingface-daily-papers-470002b7936bc806",
+    "huggingface-daily-papers-876ab0fc07285a2e",
+    "huggingface-daily-papers-98d161b6ea297602",
+    "huggingface-daily-papers-b140a8b799d36cd3",
+    "huggingface-daily-papers-b82b29ce97177d4d",
+    "huggingface-daily-papers-d04b66264f84df61",
+    "huggingface-daily-papers-d312515863f35ca4",
+    "mistral-news-6ceb81f63199a4b7",
+    "mistral-news-aebbfcc22f9e3942",
+    "mistral-news-f428fd236726746d",
+    "nvidia-tech-blog-e5e272e7744c80be",
+    "openai-news-02aec8b53abe4b23",
+    "openai-news-1e64b36b869d8d72",
+    "openai-news-b29cd02dde08de01"
   ],
   "entries": [
     {
@@ -3582,6 +3611,441 @@
         "month": 11,
         "day": 30,
         "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-02432v1",
+      "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.02432v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T18:58:11Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "18:58",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-02436v1",
+      "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.02436v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T18:58:48Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "18:58",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-02437v1",
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.02437v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T18:58:55Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "18:58",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-02442v1",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.02442v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T18:59:11Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-02446v1",
+      "title": "WASD: Writing Agents Steer Dreams",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.02446v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T18:59:27Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-02447v1",
+      "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.02447v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T18:59:27Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-02448v1",
+      "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.02448v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T18:59:31Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-02456v1",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.02456v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T18:59:57Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "deepmind-blog-a946de570e778246",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
+      "sourcePublishedAt": {
+        "raw": "Wed, 18 Nov 2026 21:35:43 +0000",
+        "year": 2026,
+        "month": 11,
+        "day": 18,
+        "time": "21:35",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-8d911eb36001a8ea",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "sourceName": "Hugging Face 社区",
+      "sourceUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "sourcePublishedAt": {
+        "raw": "Wed, 02 Dec 2026 15:06:47 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "15:06",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-8fe571ad384ef01f",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/voice-code-bench",
+      "sourcePublishedAt": {
+        "raw": "Wed, 02 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-b63be8ae138dbd99",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "sourceName": "Hugging Face 社区",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+      "sourcePublishedAt": {
+        "raw": "Wed, 02 Dec 2026 15:59:23 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "15:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-0f593c5ce9b18a17",
+      "title": "Instinct-Reranker: From Ranking to Decisions in Retrieval",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.00868",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-13b34d823492835a",
+      "title": "Stereo Geometry Transformer",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.01501",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-1da83e32554d3605",
+      "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.01086",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-470002b7936bc806",
+      "title": "VeriScope: Measuring Verification-Ready Verilog Artifacts",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.01356",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-876ab0fc07285a2e",
+      "title": "HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.01122",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-98d161b6ea297602",
+      "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2611.40556",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-b140a8b799d36cd3",
+      "title": "Agentic Group Evolution For Frontier Scientific Discovery",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.00750",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-b82b29ce97177d4d",
+      "title": "OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.01380",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-d04b66264f84df61",
+      "title": "Mighty Models, Terrible Teammates",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.01514",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-d312515863f35ca4",
+      "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.01153",
+      "sourcePublishedAt": {
+        "raw": "2026-12-01T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "mistral-news-6ceb81f63199a4b7",
+      "title": "Content authenticity and detection tools for generative AI transparency",
+      "sourceName": "Mistral",
+      "sourceUrl": "https://mistral.ai/news/content-authenticity",
+      "sourcePublishedAt": {
+        "raw": "Wed, 02 Dec 2026 10:43:32 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "10:43",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "mistral-news-aebbfcc22f9e3942",
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "sourceName": "Mistral",
+      "sourceUrl": "https://mistral.ai/news/glm-5-4",
+      "sourcePublishedAt": {
+        "raw": "Wed, 02 Dec 2026 05:19:19 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "05:19",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "mistral-news-f428fd236726746d",
+      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "sourceName": "Mistral",
+      "sourceUrl": "https://mistral.ai/news/keyrings-textorca-watermark",
+      "sourcePublishedAt": {
+        "raw": "Wed, 02 Dec 2026 10:46:44 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "10:46",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nvidia-tech-blog-e5e272e7744c80be",
+      "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+      "sourceName": "NVIDIA",
+      "sourceUrl": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T17:00:00Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "17:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-02aec8b53abe4b23",
+      "title": "Bringing dots to more people in ChatGPT",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "sourcePublishedAt": {
+        "raw": "Wed, 02 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-1e64b36b869d8d72",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "sourcePublishedAt": {
+        "raw": "Wed, 02 Dec 2026 01:05:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "01:05",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-b29cd02dde08de01",
+      "title": "The demand for frontier intelligence",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "sourcePublishedAt": {
+        "raw": "Wed, 02 Dec 2026 20:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "20:00",
         "timezone": "Z",
         "certainty": "complete"
       }

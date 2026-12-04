@@ -287,7 +287,14 @@
     "nvidia-tech-blog-c67e06cdec4ecc76",
     "openai-news-5bd1befd09e03063",
     "openai-news-945434b71ed25cba",
-    "huggingface-daily-papers-03bbd10512f7e372"
+    "huggingface-daily-papers-03bbd10512f7e372",
+    "origin-42ecbf5897fc8afa",
+    "origin-5bd1befd09e03063",
+    "origin-8eac90ed07d9190a",
+    "origin-a08bddf579bc042e",
+    "origin-c32c8880220ba4d8",
+    "origin-d3be18e9d4722850",
+    "origin-e02e6b13a90f7564"
   ],
   "entries": [
     {
@@ -4606,6 +4613,111 @@
         "month": 12,
         "day": 2,
         "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-42ecbf5897fc8afa",
+      "title": "X 账号 eastdakota 发帖称已获简报，并呼吁尽快将加密系统迁移到后量子标准",
+      "sourceName": "X.com",
+      "sourceUrl": "https://x.com/eastdakota/status/2128329678633287903",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T03:25:12.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "03:25",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-5bd1befd09e03063",
+      "title": "OpenAI 发布题为 Joint statement on transition to post-quantum cryptography 的联合声明",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "sourcePublishedAt": {
+        "raw": "December 2, 2026",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": null,
+        "timezone": null,
+        "certainty": "date-only"
+      }
+    },
+    {
+      "id": "origin-8eac90ed07d9190a",
+      "title": "Hacker News 出现题为 Joint statement on transition to post-quantum cryptography 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50740554",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T03:58:00Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "03:58",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-a08bddf579bc042e",
+      "title": "X 账号 levelsio 发帖称自己已用多种语言开发新项目，并认为语言选择对 AI 不再重要",
+      "sourceName": "X.com",
+      "sourceUrl": "https://x.com/levelsio/status/2128344296235704742",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T04:23:17.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "04:23",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-c32c8880220ba4d8",
+      "title": "Hacker News 出现 Show HN：Mac 触控板手势工具 Even More Gestures，标题称预置 60 款应用",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50747906",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T16:07:38.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "16:07",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-d3be18e9d4722850",
+      "title": "Hacker News 热议 MiniMax-M4：官方称为开源权重多模态 MoE 模型，仓库同时写明权重即将发布",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50747624",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T15:52:34.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "15:52",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-e02e6b13a90f7564",
+      "title": "Hacker News 讨论雅虎财经报道：高盛称已看到 AI 影响美国就业的初步迹象",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50749819",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T17:59:50.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "17:59",
         "timezone": "Z",
         "certainty": "complete"
       }

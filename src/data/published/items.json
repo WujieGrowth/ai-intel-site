@@ -1,5 +1,311 @@
 [
   {
+    "id": "origin-42ecbf5897fc8afa",
+    "title": "X 账号 eastdakota 发帖称已获简报，并呼吁尽快将加密系统迁移到后量子标准",
+    "topics": [
+      "公开帖"
+    ],
+    "priority": "P2",
+    "facts": [
+      "账号 @eastdakota（显示名 Matthew Prince 🌥）于 2026-12-03 03:25:12 UTC（2026-12-03 11:25:12 新加坡时间，UTC+8）发布帖子 https://x.com/eastdakota/status/2128329678633287903 。",
+      "帖文称已收到某种简报，事态重大，且尚不能公布全部细节，同时呼吁尽快把加密系统迁移到后量子（帖文中也写作 post-AI）标准。本轮不转载帖文全文。该帖引用了另一则关于多家公司后量子密码联合声明的帖子。",
+      "同日 03:41:49 UTC（11:41:49 新加坡时间，UTC+8），该账号在回复 https://x.com/eastdakota/status/2128333858798186982 中写道，先假设所有使用 RSA 或椭圆曲线密码的系统都可能受到影响。",
+      "独立核验时（约 2026-12-03 05:58 UTC，13:58 新加坡时间），主帖公开指标为 6312 次点赞、502 条回复、1041 次转发、2812 次收藏；点赞与转发不能证明简报内容或加密已被破解。本轮未核到攻击方法、受影响范围或可复现证据。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。",
+      "没有观看视频，也不根据帖子推断视频里的具体内容。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "X.com",
+    "sourceUrl": "https://x.com/eastdakota/status/2128329678633287903",
+    "sourcePublishedAt": {
+      "raw": "2026-12-03T03:25:12.000Z",
+      "year": 2026,
+      "month": 12,
+      "day": 3,
+      "time": "03:25",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-04T00:02:54Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-5bd1befd09e03063",
+    "title": "OpenAI 发布题为 Joint statement on transition to post-quantum cryptography 的联合声明",
+    "topics": [
+      "新闻"
+    ],
+    "priority": "P2",
+    "facts": [
+      "OpenAI 于页面标注日期 2026年12月2日发布题为 “Joint statement on transition to post-quantum cryptography” 的声明，地址为 https://openai.com/index/joint-statement-post-quantum-cryptography/ 。页面未提供具体时刻，本条来源时间按 date-only 记录。",
+      "声明页面写明，这是 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 的联合声明。声明表示支持美国政府关于组织应迁移到 NIST 后量子密码（PQC）标准、并尽快加速迁移的指导，同时称这些公司正在协助组织和政府在互联网上落实该变化。本轮未在该页核到这份美国政府指导的具体网址，因此不补写该链接。",
+      "该页面正文较短，没有披露具体攻击方法、受影响算法清单，也没有给出可复现的技术证据。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "OpenAI",
+    "sourceUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "sourcePublishedAt": {
+      "raw": "December 2, 2026",
+      "year": 2026,
+      "month": 12,
+      "day": 2,
+      "time": null,
+      "timezone": null,
+      "certainty": "date-only"
+    },
+    "updatedAt": "2026-12-04T00:02:54Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-8eac90ed07d9190a",
+    "title": "Hacker News 出现题为 Joint statement on transition to post-quantum cryptography 的讨论",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 thomasm6m6 于 2026-12-03 03:58:00 UTC（2026-12-03 11:58:00 新加坡时间，UTC+8）在 Hacker News 发布标题为 “Joint statement on transition to post-quantum cryptography” 的帖子，并链向 https://openai.com/index/joint-statement-post-quantum-cryptography/ 。",
+      "独立核验该讨论页时（约 2026-12-03 05:57 UTC，13:57 新加坡时间，UTC+8），Firebase 记录 150 分、85 条后代评论计数（descendants），讨论页显示 150 分、83 条评论。",
+      "可见评论讨论了 Cloudflare CEO 在 X 上的相关发言，以及联合声明是否意味着现有加密已出现实际破解；评论区没有形成统一结论，也没有披露可复现的攻击细节。热度和评论不能证明加密体系已经失效。",
+      "本轮另查到 X 账号 @eastdakota 的相关公开帖 https://x.com/eastdakota/status/2128329678633287903 与回复 https://x.com/eastdakota/status/2128333858798186982 ；这两条与讨论页引用相符，详细事实见对应公开项，此处不转载帖文全文。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50740554",
+    "sourcePublishedAt": {
+      "raw": "2026-12-03T03:58:00Z",
+      "year": 2026,
+      "month": 12,
+      "day": 3,
+      "time": "03:58",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-04T00:02:54Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-a08bddf579bc042e",
+    "title": "X 账号 levelsio 发帖称自己已用多种语言开发新项目，并认为语言选择对 AI 不再重要",
+    "topics": [
+      "公开帖"
+    ],
+    "priority": "P2",
+    "facts": [
+      "账号 @levelsio（显示名亦为 @levelsio）于 2026-12-03 04:23:17 UTC（2026-12-03 12:23:17 新加坡时间，UTC+8）发布帖子 https://x.com/levelsio/status/2128344296235704742 。",
+      "完整帖文称：AI 本身不受语言限制，因此面向 AI 的 PHP 框架也不应绑定单一语言；作者过去只写 PHP 和 jQuery，现在新网站和应用常使用 TypeScript、Node、Python、Rust 甚至 C，并称也写过 Windows 3.11 和 Windows XP 应用；还认为语言已大体无关，AI 会按项目选择合适技术。本轮不转载帖文全文。",
+      "该帖引用了另一则关于 Laravel Rust 开源框架的帖子 https://twitter.com/laravel/status/2127835529156719011 （发布时间 2026-12-01 18:41:38 UTC）。本轮未把该引用帖中的视频作为核验依据。",
+      "独立核验时（约 2026-12-03 23:49 UTC，2026-12-04 07:49 新加坡时间，UTC+8），公开指标为 1036 次点赞、198 条回复、42 次转发、246 次收藏；点赞与转发不能证明跨语言开发已经可以普遍复制。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。",
+      "没有观看视频，也不根据帖子推断视频里的具体内容。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "X.com",
+    "sourceUrl": "https://x.com/levelsio/status/2128344296235704742",
+    "sourcePublishedAt": {
+      "raw": "2026-12-03T04:23:17.000Z",
+      "year": 2026,
+      "month": 12,
+      "day": 3,
+      "time": "04:23",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-04T00:02:54Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-c32c8880220ba4d8",
+    "title": "Hacker News 出现 Show HN：Mac 触控板手势工具 Even More Gestures，标题称预置 60 款应用",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 parterburn 于 2026-12-03 16:07:38 UTC（2026-12-04 00:07:38 新加坡时间，UTC+8）在 Hacker News 发布 Show HN 帖 https://news.ycombinator.com/item?id=50747906 ，标题为 “Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps”，并链接到开源仓库 https://github.com/parterburn/even-more-gestures 。github.com 不在本交接允许的 evidenceUrl 主机名单中，因此本条以这条 HN 讨论为 evidenceUrl。",
+      "独立阅读该仓库 README 可见：这是菜单栏应用，预置旋转切换标签、捏合关闭、张开打开或恢复、四指滑动切换侧边栏、三指点击或轻点以中键打开链接等手势；安装需授予辅助功能权限；因使用辅助功能接口和私有多点触控框架，它是直接下载分发，不是 Mac App Store 应用。README 写明应用本身免费，打赏或 GitHub Sponsor 不解锁功能。本轮在 README 正文中未核到 “60 款应用” 这一数字，该数字目前只出现在 HN 标题里。",
+      "独立核验时（约 2026-12-03 23:50 UTC，2026-12-04 07:50 新加坡时间，UTC+8），HN Firebase 接口显示该帖 17 分、讨论计数 4。可见评论中，用户 gnicholas 称把 Mac 接到大电视时，用手势切换比需要双手的键盘快捷键更快；用户 komodo99 建议增加三指下滑关闭标签、三指上滑恢复标签。评论是使用感受，不能证明需求规模或收入。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50747906",
+    "sourcePublishedAt": {
+      "raw": "2026-12-03T16:07:38.000Z",
+      "year": 2026,
+      "month": 12,
+      "day": 3,
+      "time": "16:07",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-04T00:02:54Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-d3be18e9d4722850",
+    "title": "Hacker News 热议 MiniMax-M4：官方称为开源权重多模态 MoE 模型，仓库同时写明权重即将发布",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 cmrdporcupine 于 2026-12-03 15:52:34 UTC（2026-12-03 23:52:34 新加坡时间，UTC+8）在 Hacker News 发布帖子 https://news.ycombinator.com/item?id=50747624 ，标题为 “MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model”，并链接到 https://github.com/MiniMax-AI/MiniMax-M4 。评论中另有用户给出博客 https://www.minimax.io/blog/m4 。这两个主机都不在本交接允许的 evidenceUrl 名单中，因此本条以这条 HN 讨论为 evidenceUrl。",
+      "独立阅读该 GitHub README 可见：官方将 MiniMax-M4 介绍为开源权重、原生多模态的 MoE 模型，总参数 2.74T、每 token 激活 66B，上下文窗口为 100 万 token；同一页的 “Release Status” 写明 “We will release the weights soon.”，因此本轮不能把权重已经公开可下载当成既成事实。README 还写，在昇腾 950DT 上，M4 的吞吐和延迟优于许多跑在 GB300 上的更小开源权重模型。官方博客标题为 “MiniMax M4: The Intelligence Frontier Under Compute Constraints”；正文称，在 100 TPS 输出速度下，部署在华为 950DT 上的 M4，吞吐是部署在英伟达 GB300 上的 Kimi K3.1 的 3 倍（文中写 Kimi 基准数据引自 SemiAnalysis），尽管 950DT 的 HBM 容量约为 GB300 的 50%、算力约为 13%。本轮在该博客页未核到可单独确认的发布时刻，因此不以博客时间作为本条来源时间。",
+      "独立核验时（约 2026-12-03 23:50 UTC，2026-12-04 07:50 新加坡时间，UTC+8），HN Firebase 接口显示该帖 376 分、讨论计数 138。可见评论意见分歧：有人强调在华为芯片上的成本效率；有人指出 FrontierCode2 等基准仍与美国头部实验室有差距，并提到约 41 倍 MoE 专家比；也有人引用 OpenRouter 通知，称 2026 年 7 月至 10 月发往 MiniMax 模型的请求中测试网址曾被第三方访问。这些都是评论或第三方转述，不是本轮能独立复核的账本、基准原表或安全审计。官方定价本轮亦未作为本条依据写入。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50747624",
+    "sourcePublishedAt": {
+      "raw": "2026-12-03T15:52:34.000Z",
+      "year": 2026,
+      "month": 12,
+      "day": 3,
+      "time": "15:52",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-04T00:02:54Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-e02e6b13a90f7564",
+    "title": "Hacker News 讨论雅虎财经报道：高盛称已看到 AI 影响美国就业的初步迹象",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 cybermango 于 2026-12-03 17:59:50 UTC（2026-12-04 01:59:50 新加坡时间，UTC+8）在 Hacker News 发布帖子 https://news.ycombinator.com/item?id=50749819 ，标题为 “Goldman Sachs is seeing the first signs of AI taking American jobs”，并链接到雅虎财经文章 https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html 。该主机不在本交接允许的 evidenceUrl 名单中，因此本条以这条 HN 讨论为 evidenceUrl。",
+      "独立阅读该文可见：作者署名为 Brian Sozzi，页面标注 Wed, December 2, 2026 at 2:14 PM EST（2026-12-02 19:14 UTC，2026-12-03 03:14 新加坡时间，UTC+8）。文中称高盛策略师 Sarah Dong 在周三的新报告里指出，营销、平面设计、客服以及部分科技行业已出现就业走弱；年轻科技从业者失业率已高于科技从业者整体；高盛统计自 2023 年 5 月以来有 208,000 个企业裁员被归因于 AI，其中 10 月为 1,200 个。文章同时引用 OECD 调查：在采用 AI 的雇主中，过去一年只有 11% 报告裁员，使用 AI 的雇主增聘的可能性是减员的三倍以上；但一旦出现与 AI 相关的减员，早期职业员工往往更受影响。这些数字来自该篇报道对高盛与 OECD 的转述，不是本轮能直接复核的原始报告文本。",
+      "独立核验时（约 2026-12-03 23:50 UTC，2026-12-04 07:50 新加坡时间，UTC+8），HN Firebase 接口显示该帖 101 分、讨论计数 86。可见评论没有形成统一结论：有人把文章概括为 AI 密集行业岗位下降，但使用 AI 的公司称在增聘；有人认为独立开发者可以服务过去请不起大型软件公司的企业；也有人将其视为恐慌或与经济周期有关。讨论热度不能证明就业已出现系统性替代，也不能证明存在可复制的收入机会。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50749819",
+    "sourcePublishedAt": {
+      "raw": "2026-12-03T17:59:50.000Z",
+      "year": 2026,
+      "month": 12,
+      "day": 3,
+      "time": "17:59",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-04T00:02:54Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
     "id": "arxiv-cs-2612-04327v1",
     "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
     "topics": [
@@ -1950,307 +2256,6 @@
       "month": 12,
       "day": 3,
       "time": "15:55",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-04T00:01:26Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-blog-cbe7fe7c43bf2c42",
-    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-    "topics": [
-      "模型"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "作者：来源未提供",
-      "来源页：https://huggingface.co/blog/qvac/visionpsy2-blog"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Hugging Face 社区的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Hugging Face 博客上的社区帖，作者标识来自网址中的 qvac，不是 Hugging Face 官方公告。只保留标题、时间和链接。",
-    "sourceName": "Hugging Face 社区",
-    "sourceUrl": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-    "sourcePublishedAt": {
-      "raw": "Thu, 03 Dec 2026 05:01:31 GMT",
-      "year": 2026,
-      "month": 12,
-      "day": 3,
-      "time": "05:01",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-04T00:01:26Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-blog-d8ce1ccdf4ac4fcb",
-    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-    "topics": [
-      "模型"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "作者：来源未提供",
-      "来源页：https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Hugging Face 社区的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Hugging Face 博客上的社区帖，作者标识来自网址中的 ibm-granite，不是 Hugging Face 官方公告。只保留标题、时间和链接。",
-    "sourceName": "Hugging Face 社区",
-    "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "sourcePublishedAt": {
-      "raw": "Mon, 30 Nov 2026 15:10:01 GMT",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "15:10",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-04T00:01:26Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-blog-edaed740a3692733",
-    "title": "Evaluating agents entirely on the Hub",
-    "topics": [
-      "模型"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Evaluating agents entirely on the Hub",
-      "作者：来源未提供",
-      "来源页：https://huggingface.co/blog/agent-evals-on-the-hub"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Hugging Face的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保存标题、时间和官方链接。",
-    "sourceName": "Hugging Face",
-    "sourceUrl": "https://huggingface.co/blog/agent-evals-on-the-hub",
-    "sourcePublishedAt": {
-      "raw": "Sat, 28 Nov 2026 00:00:00 GMT",
-      "year": 2026,
-      "month": 11,
-      "day": 28,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-04T00:01:26Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-daily-papers-03bbd10512f7e372",
-    "title": "Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs",
-    "topics": [
-      "预印本"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs",
-      "作者：Xavier Thomas、Shraman Pramanick、Hoang Nguyen、Subhashini Venugopalan、Makarand Tapaswi、Deepti Ghadiyaram",
-      "来源页：https://arxiv.org/abs/2612.03034"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
-    "sourceName": "HF 每日论文",
-    "sourceUrl": "https://arxiv.org/abs/2612.03034",
-    "sourcePublishedAt": {
-      "raw": "2026-12-02T00:00:00.000Z",
-      "year": 2026,
-      "month": 12,
-      "day": 2,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-04T00:01:26Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-daily-papers-2032ac0d56f0abd1",
-    "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
-    "topics": [
-      "预印本"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
-      "作者：Bohan Lyu、Hengyu Fu、Zhifei Li、Siqiao Huang、Jiaru Zhang、Fang Wu、Wenduo Cheng、Wenkun He",
-      "来源页：https://arxiv.org/abs/2612.03329"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
-    "sourceName": "HF 每日论文",
-    "sourceUrl": "https://arxiv.org/abs/2612.03329",
-    "sourcePublishedAt": {
-      "raw": "2026-12-02T00:00:00.000Z",
-      "year": 2026,
-      "month": 12,
-      "day": 2,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-04T00:01:26Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-daily-papers-3ed3dff777010a25",
-    "title": "Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction",
-    "topics": [
-      "预印本"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction",
-      "作者：Sunny Guha",
-      "来源页：https://arxiv.org/abs/2612.03183"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
-    "sourceName": "HF 每日论文",
-    "sourceUrl": "https://arxiv.org/abs/2612.03183",
-    "sourcePublishedAt": {
-      "raw": "2026-12-02T00:00:00.000Z",
-      "year": 2026,
-      "month": 12,
-      "day": 2,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-04T00:01:26Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-daily-papers-4da689ae63be0c1a",
-    "title": "Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos",
-    "topics": [
-      "预印本"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos",
-      "作者：Zihao Wu、Bohan Zeng、Kuo Wang、Yifan Dai、Yuran Wang、Daili Hua、Chengzhuo Tong、Yuanxing Zhang",
-      "来源页：https://arxiv.org/abs/2612.03722"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是HF 每日论文的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。只保存标题、作者、规范链接和日期。不保存摘要，也不补写。同一篇论文不重复收录。",
-    "sourceName": "HF 每日论文",
-    "sourceUrl": "https://arxiv.org/abs/2612.03722",
-    "sourcePublishedAt": {
-      "raw": "2026-12-02T00:00:00.000Z",
-      "year": 2026,
-      "month": 12,
-      "day": 2,
-      "time": "00:00",
       "timezone": "Z",
       "certainty": "complete"
     },

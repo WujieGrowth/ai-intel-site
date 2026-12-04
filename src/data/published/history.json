@@ -286,7 +286,8 @@
     "nist-it-https-www-nist-gov-node-1924571",
     "nvidia-tech-blog-c67e06cdec4ecc76",
     "openai-news-5bd1befd09e03063",
-    "openai-news-945434b71ed25cba"
+    "openai-news-945434b71ed25cba",
+    "huggingface-daily-papers-03bbd10512f7e372"
   ],
   "entries": [
     {
@@ -4590,6 +4591,21 @@
         "month": 12,
         "day": 3,
         "time": "12:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-03bbd10512f7e372",
+      "title": "Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.03034",
+      "sourcePublishedAt": {
+        "raw": "2026-12-02T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": "00:00",
         "timezone": "Z",
         "certainty": "complete"
       }

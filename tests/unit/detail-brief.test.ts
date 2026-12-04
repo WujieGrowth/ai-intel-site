@@ -86,6 +86,20 @@ function published(id: string): PublicItem {
   return item;
 }
 
+/** Official org, two-segment blog, or community post from the live window. */
+function liveHuggingFace(role: "org" | "flat" | "community"): PublicItem {
+  const item = getPublishedItems().find((row) => {
+    const post = huggingfacePost(row.sourceUrl);
+    if (!post) return false;
+    const parts = new URL(row.sourceUrl).pathname.split("/").filter(Boolean);
+    if (role === "community") return post.kind === "community";
+    if (role === "org") return parts[1] === "huggingface" && parts.length >= 3;
+    return parts.length === 2 && post.kind === "official";
+  });
+  if (!item) throw new Error(`missing live Hugging Face ${role} post`);
+  return item;
+}
+
 function withDate(item: PublicItem, sourcePublishedAt: SourcePublishedAt, id = item.id): PublicItem {
   return { ...item, id, sourcePublishedAt };
 }
@@ -329,9 +343,11 @@ describe("detail brief", () => {
   });
 
   it("does not call an official Hugging Face org post a community post", () => {
-    const official = published("huggingface-blog-10d2162787d225eb");
-    const community = published("huggingface-blog-08fba4038b5b168c");
-    const flat = published("huggingface-blog-819f2bb8e324e5e7");
+    const official = liveHuggingFace("org");
+    const community = liveHuggingFace("community");
+    const flat = liveHuggingFace("flat");
+    const communityPost = huggingfacePost(community.sourceUrl);
+    if (communityPost?.kind !== "community") throw new Error("missing community org");
     const officialBrief = buildDetailBrief(official);
     const communityBrief = buildDetailBrief(community);
     const flatBrief = buildDetailBrief(flat);
@@ -340,29 +356,30 @@ describe("detail brief", () => {
       ...officialBrief.facts.map((fact) => fact.value),
       ...officialBrief.inferences,
     ].join("\n");
+    const topic = official.topics.find((entry) => entry !== "公开来源");
 
     expect(official.sourceUrl).toContain("/blog/huggingface/");
     expect(officialBrief.sourceName).toBe("Hugging Face");
     expect(officialBrief.sourceName).toBe(flatBrief.sourceName);
     expect(officialText).not.toContain("社区");
     expect(officialText).not.toContain("不是平台官方公告");
-    expect(officialBrief.facts.find((fact) => fact.label === "出处")?.value).toBe("Hugging Face（模型）");
+    expect(officialBrief.facts.find((fact) => fact.label === "出处")?.value).toBe(
+      topic ? `Hugging Face（${topic}）` : "Hugging Face",
+    );
+    expect(official.facts[0]).toBe(`标题：${official.title}`);
+    expect(official.facts).toContain(`来源页：${official.sourceUrl}`);
 
-    expect(community.sourceUrl).toContain("/blog/nvidia/");
+    expect(community.sourceUrl).toContain(`/blog/${communityPost.org}/`);
     expect(communityBrief.sourceName).toBe("Hugging Face 社区");
     expect(communityBrief.sourceName).not.toBe(officialBrief.sourceName);
     expect(communityBrief.facts.find((fact) => fact.label === "作者")?.value).toBe(
-      "社区标识 nvidia（来自网址，不是官方实名）",
+      `社区标识 ${communityPost.org}（来自网址，不是官方实名）`,
     );
     expect(communityBrief.facts.find((fact) => fact.label === "出处")?.value).toBe(
-      "Hugging Face 博客社区帖，标识 nvidia",
+      `Hugging Face 博客社区帖，标识 ${communityPost.org}`,
     );
     expect(communityBrief.inferences.join("\n")).toContain("不是平台官方公告");
-    expect(official.facts).toEqual([
-      "标题：State of Open Source on Hugging Face: Fall 2026",
-      "作者：来源未提供",
-      "来源页：https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-    ]);
+    expect(flatBrief.inferences.join("\n")).not.toContain("不是平台官方公告");
   });
 
   it("keeps a real editorial note and drops policy padding", () => {

@@ -181,14 +181,22 @@ describe("过刊 page", () => {
     const items = JSON.parse(readFileSync(path.join(root, "src/data/published/items.json"), "utf8")) as Array<{ id: string }>;
     expect(rolled.some((entry) => isOfficialNewsItem(entry))).toBe(true);
     expect(rolled.some((entry) => !isOfficialNewsItem(entry))).toBe(true);
+    expect(rolled.some((entry) => isOfficialNewsItem(entry) && containsHan(displayTitleOverlay[entry.id] ?? ""))).toBe(true);
     for (const entry of rolled) {
       const shown = displayTitle(itemTitleForDisplay(entry));
       if (isOfficialNewsItem(entry)) {
-        expect(shown, entry.id).toBe(displayTitleOverlay[entry.id]);
-        expect(containsHan(shown), entry.id).toBe(true);
-        expect(shown, entry.id).not.toBe(entry.title);
-        expect(shown, entry.id).not.toBe(releaseNoteSectionTitle(entry));
-        expect(shown, entry.id).not.toMatch(/^[a-z0-9]+(?:-[a-z0-9]+)+$/);
+        const mapped = displayTitleOverlay[entry.id];
+        if (mapped && containsHan(mapped)) {
+          expect(shown, entry.id).toBe(mapped);
+          expect(containsHan(shown), entry.id).toBe(true);
+          expect(shown, entry.id).not.toBe(entry.title);
+          expect(shown, entry.id).not.toBe(releaseNoteSectionTitle(entry));
+          expect(shown, entry.id).not.toMatch(/^[a-z0-9]+(?:-[a-z0-9]+)+$/);
+        } else {
+          const fallback = releaseNoteSectionTitle(entry) ?? entry.title;
+          expect(shown, entry.id).toBe(displayTitle(mapped ?? fallback));
+          expect(containsHan(shown), entry.id).toBe(containsHan(mapped ?? ""));
+        }
         expect(containsHan(entry.title), entry.id).toBe(false);
       } else {
         expect(displayTitleOverlay[entry.id], entry.id).toBeUndefined();

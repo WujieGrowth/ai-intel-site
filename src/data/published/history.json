@@ -294,7 +294,26 @@
     "origin-a08bddf579bc042e",
     "origin-c32c8880220ba4d8",
     "origin-d3be18e9d4722850",
-    "origin-e02e6b13a90f7564"
+    "origin-e02e6b13a90f7564",
+    "arxiv-cs-2612-06308v1",
+    "arxiv-cs-2612-06309v1",
+    "arxiv-cs-2612-06311v1",
+    "arxiv-cs-2612-06312v1",
+    "arxiv-cs-2612-06318v1",
+    "arxiv-cs-2612-06319v1",
+    "arxiv-cs-2612-06321v1",
+    "arxiv-cs-2612-06322v1",
+    "huggingface-blog-5eca8860eaebf67e",
+    "huggingface-daily-papers-153e1bb8a68c7b8b",
+    "huggingface-daily-papers-7317f98d13de8d81",
+    "huggingface-daily-papers-7395cfef08160f26",
+    "huggingface-daily-papers-8a78461123ac3465",
+    "huggingface-daily-papers-8cd48f64a84f20a7",
+    "huggingface-daily-papers-a4330bdc2c82772f",
+    "huggingface-daily-papers-a760ce56b81ba625",
+    "huggingface-daily-papers-c537d035c9653f1e",
+    "huggingface-daily-papers-cfed8617ddfa8f30",
+    "huggingface-daily-papers-fac933124940db25"
   ],
   "entries": [
     {
@@ -4718,6 +4737,291 @@
         "month": 12,
         "day": 3,
         "time": "17:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-06308v1",
+      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.06308v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T18:59:09Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-06309v1",
+      "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.06309v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T18:59:09Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-06311v1",
+      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.06311v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T18:59:22Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-06312v1",
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.06312v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T18:59:23Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-06318v1",
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.06318v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T18:59:52Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-06319v1",
+      "title": "Learning to Learn Experiential Knowledge",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.06319v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T18:59:55Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-06321v1",
+      "title": "Linear? Representation? Hypothesis?",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.06321v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T18:59:56Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-06322v1",
+      "title": "Agentic Geometric Perception",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.06322v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T18:59:57Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-5eca8860eaebf67e",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/qwen4",
+      "sourcePublishedAt": {
+        "raw": "Fri, 04 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-153e1bb8a68c7b8b",
+      "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.05210",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-7317f98d13de8d81",
+      "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.04946",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-7395cfef08160f26",
+      "title": "Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2611.40308",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-8a78461123ac3465",
+      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.05163",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-8cd48f64a84f20a7",
+      "title": "D^2RO: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.03383",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-a4330bdc2c82772f",
+      "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.04814",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-a760ce56b81ba625",
+      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.05086",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-c537d035c9653f1e",
+      "title": "GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.05164",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-cfed8617ddfa8f30",
+      "title": "Native Draft Architectures for Speculative Decoding in the Coding Era",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.05048",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-fac933124940db25",
+      "title": "PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.02329",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "00:00",
         "timezone": "Z",
         "certainty": "complete"
       }

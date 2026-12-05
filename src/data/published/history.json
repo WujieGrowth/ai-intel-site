@@ -313,7 +313,19 @@
     "huggingface-daily-papers-a760ce56b81ba625",
     "huggingface-daily-papers-c537d035c9653f1e",
     "huggingface-daily-papers-cfed8617ddfa8f30",
-    "huggingface-daily-papers-fac933124940db25"
+    "huggingface-daily-papers-fac933124940db25",
+    "claude-code-changelog-1b6d84f94b5d846d",
+    "claude-platform-notes-1a452f0a1123426f",
+    "huggingface-blog-4d233fcb8e8623e4",
+    "huggingface-daily-papers-07fc7d795303a645",
+    "huggingface-daily-papers-0a989cd160b2fef2",
+    "huggingface-daily-papers-5cb72c0a966e974f",
+    "huggingface-daily-papers-d50fa9cb2b2e2728",
+    "huggingface-daily-papers-deabec7a20ec6fb3",
+    "huggingface-daily-papers-f8fff3515e78af2f",
+    "nvidia-tech-blog-173dc41b4f6961ff",
+    "nvidia-tech-blog-d468bc9f4b51526f",
+    "openai-news-7dd96501f27b5a89"
   ],
   "entries": [
     {
@@ -5022,6 +5034,186 @@
         "month": 12,
         "day": 3,
         "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-code-changelog-1b6d84f94b5d846d",
+      "title": "2.1.337",
+      "sourceName": "Claude Code",
+      "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-337",
+      "sourcePublishedAt": {
+        "raw": "Fri, 04 Dec 2026 19:30:04 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "19:30",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-1a452f0a1123426f",
+      "title": "Claude Platform release notes — December 4, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#inference-hooks-file-checks",
+      "sourcePublishedAt": {
+        "raw": "Fri, 04 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-4d233fcb8e8623e4",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "sourceName": "Hugging Face 社区",
+      "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "sourcePublishedAt": {
+        "raw": "Fri, 04 Dec 2026 15:30:06 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "15:30",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-07fc7d795303a645",
+      "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.04759",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-0a989cd160b2fef2",
+      "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.05100",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-5cb72c0a966e974f",
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.04936",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-d50fa9cb2b2e2728",
+      "title": "A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.05462",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-deabec7a20ec6fb3",
+      "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.05233",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-f8fff3515e78af2f",
+      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.04874",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nvidia-tech-blog-173dc41b4f6961ff",
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "sourceName": "NVIDIA",
+      "sourceUrl": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T17:49:23Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "17:49",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nvidia-tech-blog-d468bc9f4b51526f",
+      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "sourceName": "NVIDIA",
+      "sourceUrl": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T16:00:00Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "16:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-7dd96501f27b5a89",
+      "title": "Expanding AI access for California’s public servants",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
+      "sourcePublishedAt": {
+        "raw": "Fri, 04 Dec 2026 16:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "16:00",
         "timezone": "Z",
         "certainty": "complete"
       }

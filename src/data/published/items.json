@@ -28,7 +28,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -72,7 +72,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -116,7 +116,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -160,7 +160,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -204,7 +204,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -249,7 +249,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -293,7 +293,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -337,7 +337,50 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "claude-code-changelog-1b6d84f94b5d846d",
+    "title": "2.1.337",
+    "topics": [
+      "发布说明"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：2.1.337",
+      "作者：来源未提供",
+      "来源页：https://code.claude.com/docs/en/changelog#2-1-337"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是Claude Code的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Claude Code 的工具发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
+    "sourceName": "Claude Code",
+    "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-337",
+    "sourcePublishedAt": {
+      "raw": "Fri, 04 Dec 2026 19:30:04 GMT",
+      "year": 2026,
+      "month": 12,
+      "day": 4,
+      "time": "19:30",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -380,7 +423,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -396,50 +439,6 @@
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
     },
     "titleZh": "Claude Code 版本 2.1.331"
-  },
-  {
-    "id": "claude-code-changelog-72d48ca358d42e0a",
-    "title": "2.1.327",
-    "topics": [
-      "发布说明"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：2.1.327",
-      "作者：来源未提供",
-      "来源页：https://code.claude.com/docs/en/changelog#2-1-327"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Claude Code的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Claude Code 的工具发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
-    "sourceName": "Claude Code",
-    "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-327",
-    "sourcePublishedAt": {
-      "raw": "Tue, 17 Nov 2026 23:22:59 GMT",
-      "year": 2026,
-      "month": 11,
-      "day": 17,
-      "time": "23:22",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-04T11:59:19Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "Claude Code 版本 2.1.327"
   },
   {
     "id": "claude-code-changelog-7fbe543db8666748",
@@ -468,7 +467,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -512,7 +511,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -556,7 +555,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -600,7 +599,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -643,7 +642,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -687,7 +686,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -730,7 +729,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -773,7 +772,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -817,7 +816,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -861,7 +860,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -877,6 +876,49 @@
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
     },
     "titleZh": "Analytics API 项目消息计数"
+  },
+  {
+    "id": "claude-platform-notes-1a452f0a1123426f",
+    "title": "Claude Platform release notes — December 4, 2026",
+    "topics": [
+      "发布说明"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Claude Platform release notes — December 4, 2026",
+      "作者：来源未提供",
+      "来源页：https://platform.claude.com/docs/en/release-notes/overview#inference-hooks-file-checks"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是Claude 平台的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是产品与 API 发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
+    "sourceName": "Claude 平台",
+    "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#inference-hooks-file-checks",
+    "sourcePublishedAt": {
+      "raw": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "year": 2026,
+      "month": 12,
+      "day": 4,
+      "time": "00:00",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-05T05:07:59Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
   },
   {
     "id": "claude-platform-notes-1f2e2ab9518bf59b",
@@ -905,7 +947,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -949,7 +991,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -965,50 +1007,6 @@
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
     },
     "titleZh": "移除 Claude Opus 4.8 的快速模式"
-  },
-  {
-    "id": "claude-platform-notes-bba8bcaba0db0761",
-    "title": "Claude Platform release notes — November 23, 2026",
-    "topics": [
-      "发布说明"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Claude Platform release notes — November 23, 2026",
-      "作者：来源未提供",
-      "来源页：https://platform.claude.com/docs/en/release-notes/overview#claude-opus-4-5-deprecation"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Claude 平台的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是产品与 API 发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
-    "sourceName": "Claude 平台",
-    "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-4-5-deprecation",
-    "sourcePublishedAt": {
-      "raw": "Mon, 23 Nov 2026 00:00:00 GMT",
-      "year": 2026,
-      "month": 11,
-      "day": 23,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-04T11:59:19Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "Claude Opus 4.5 弃用"
   },
   {
     "id": "claude-platform-notes-c2c406f1ba135460",
@@ -1037,7 +1035,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1081,7 +1079,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1125,7 +1123,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1168,7 +1166,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1212,7 +1210,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1255,7 +1253,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1299,7 +1297,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1343,7 +1341,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1387,7 +1385,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1431,7 +1429,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1474,7 +1472,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1517,7 +1515,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1560,7 +1558,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1604,7 +1602,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1648,7 +1646,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1692,7 +1690,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1735,7 +1733,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1779,7 +1777,50 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "huggingface-blog-4d233fcb8e8623e4",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "topics": [
+      "模型"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Ash: a leading Physical AI model built for the edge",
+      "作者：来源未提供",
+      "来源页：https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是Hugging Face 社区的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Hugging Face 博客上的社区帖，作者标识来自网址中的 MultiverseComputingCAI，不是 Hugging Face 官方公告。只保留标题、时间和链接。",
+    "sourceName": "Hugging Face 社区",
+    "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "sourcePublishedAt": {
+      "raw": "Fri, 04 Dec 2026 15:30:06 GMT",
+      "year": 2026,
+      "month": 12,
+      "day": 4,
+      "time": "15:30",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1822,50 +1863,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-blog-6852b0c2f6764cdd",
-    "title": "Edge AI in wonderland",
-    "topics": [
-      "模型"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Edge AI in wonderland",
-      "作者：来源未提供",
-      "来源页：https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Hugging Face 社区的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Hugging Face 博客上的社区帖，作者标识来自网址中的 Arm，不是 Hugging Face 官方公告。只保留标题、时间和链接。",
-    "sourceName": "Hugging Face 社区",
-    "sourceUrl": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-    "sourcePublishedAt": {
-      "raw": "Mon, 30 Nov 2026 11:16:32 GMT",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "11:16",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1908,7 +1906,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1951,7 +1949,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1994,7 +1992,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2037,7 +2035,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2080,7 +2078,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2124,7 +2122,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2141,33 +2139,33 @@
     }
   },
   {
-    "id": "nvidia-tech-blog-c67e06cdec4ecc76",
-    "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+    "id": "nvidia-tech-blog-173dc41b4f6961ff",
+    "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
     "topics": [
       "模型"
     ],
     "priority": "P2",
     "facts": [
-      "标题：How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
-      "作者：Usha Kodali",
-      "来源页：https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery"
+      "标题：How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "作者：Rajath Narasimha",
+      "来源页：https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是NVIDIA的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保留与推理、训练、模型或基础设施相关的条目，不转载正文。",
     "sourceName": "NVIDIA",
-    "sourceUrl": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery",
+    "sourceUrl": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
     "sourcePublishedAt": {
-      "raw": "2026-12-03T17:56:44Z",
+      "raw": "2026-12-04T17:49:23Z",
       "year": 2026,
       "month": 12,
-      "day": 3,
-      "time": "17:56",
+      "day": 4,
+      "time": "17:49",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2184,33 +2182,76 @@
     }
   },
   {
-    "id": "nvidia-tech-blog-e5e272e7744c80be",
-    "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+    "id": "nvidia-tech-blog-d468bc9f4b51526f",
+    "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
     "topics": [
       "模型"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
-      "作者：Gautham Dharuman",
-      "来源页：https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain"
+      "标题：Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "作者：Connor Pedersen",
+      "来源页：https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是NVIDIA的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保留与推理、训练、模型或基础设施相关的条目，不转载正文。",
     "sourceName": "NVIDIA",
-    "sourceUrl": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain",
+    "sourceUrl": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization",
     "sourcePublishedAt": {
-      "raw": "2026-12-02T17:00:00Z",
+      "raw": "2026-12-04T16:00:00Z",
       "year": 2026,
       "month": 12,
-      "day": 2,
-      "time": "17:00",
+      "day": 4,
+      "time": "16:00",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "openai-news-7dd96501f27b5a89",
+    "title": "Expanding AI access for California’s public servants",
+    "topics": [
+      "新闻"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Expanding AI access for California’s public servants",
+      "作者：来源未提供",
+      "来源页：https://openai.com/index/expanding-ai-access-california-government"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是OpenAI的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载全文的许可。只保存标题、时间和官方链接。",
+    "sourceName": "OpenAI",
+    "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
+    "sourcePublishedAt": {
+      "raw": "Fri, 04 Dec 2026 16:00:00 GMT",
+      "year": 2026,
+      "month": 12,
+      "day": 4,
+      "time": "16:00",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -2253,50 +2294,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-04T11:59:19Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "openai-news-b29cd02dde08de01",
-    "title": "The demand for frontier intelligence",
-    "topics": [
-      "新闻"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：The demand for frontier intelligence",
-      "作者：来源未提供",
-      "来源页：https://openai.com/index/the-demand-for-frontier-intelligence"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是OpenAI的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载全文的许可。只保存标题、时间和官方链接。",
-    "sourceName": "OpenAI",
-    "sourceUrl": "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "sourcePublishedAt": {
-      "raw": "Wed, 02 Dec 2026 20:00:00 GMT",
-      "year": 2026,
-      "month": 12,
-      "day": 2,
-      "time": "20:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-04T11:59:19Z",
+    "updatedAt": "2026-12-05T05:07:59Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,

@@ -325,7 +325,8 @@
     "huggingface-daily-papers-f8fff3515e78af2f",
     "nvidia-tech-blog-173dc41b4f6961ff",
     "nvidia-tech-blog-d468bc9f4b51526f",
-    "openai-news-7dd96501f27b5a89"
+    "openai-news-7dd96501f27b5a89",
+    "openai-news-4f74d0be62886077"
   ],
   "entries": [
     {
@@ -5214,6 +5215,21 @@
         "month": 12,
         "day": 4,
         "time": "16:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-4f74d0be62886077",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "sourcePublishedAt": {
+        "raw": "Sat, 05 Dec 2026 09:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 5,
+        "time": "09:00",
         "timezone": "Z",
         "certainty": "complete"
       }

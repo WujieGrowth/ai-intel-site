@@ -26,6 +26,14 @@ import { PAGES_BASE_PATH, PAGES_SITE_ORIGIN, renderRssFeed } from "../../src/pag
 const root = join(dirname(fileURLToPath(import.meta.url)), "../..");
 const HAN = /[\u4e00-\u9fff]/;
 
+/**
+ * Verified-origin rows are written in Chinese, including ones whose evidence URL
+ * is also an official collected path. Collected official rows keep a Latin source title.
+ */
+function isVerifiedOrigin(item: { id: string }): boolean {
+  return item.id.startsWith("origin-");
+}
+
 /** Window mappings already shipped. New 过刊 keys must not replace these. */
 const WINDOW_DISPLAY_TITLES: Record<string, string> = {
   "claude-code-changelog-2ddc0711477ff332": "Claude Code 版本 2.1.331",
@@ -177,13 +185,15 @@ describe("official Chinese display titles", () => {
       } else {
         expect(display, item.id).toBe(releaseNoteSectionTitle(item) ?? item.title);
       }
-      expect(HAN.test(item.title), item.id).toBe(false);
+      if (!isVerifiedOrigin(item)) {
+        expect(HAN.test(item.title), item.id).toBe(false);
+        expect(item.facts[0]).toBe(`标题：${item.title}`);
+      }
       expect(
         display === item.title || HAN.test(display) || display === releaseNoteSectionTitle(item),
         item.id,
       ).toBe(true);
       expect(display).not.toMatch(/^Claude Platform release notes/);
-      expect(item.facts[0]).toBe(`标题：${item.title}`);
       expect(shown.has(display), display).toBe(false);
       shown.add(display);
     }
@@ -230,7 +240,7 @@ describe("official Chinese display titles", () => {
       } else {
         expect(display, entry.id).toBe(releaseNoteSectionTitle(entry) ?? entry.title);
       }
-      expect(HAN.test(entry.title), entry.id).toBe(false);
+      if (!isVerifiedOrigin(entry)) expect(HAN.test(entry.title), entry.id).toBe(false);
       expect(display, entry.id).not.toMatch(/^Claude Platform release notes/);
       expect(items.some((item) => item.id === entry.id), entry.id).toBe(false);
     }

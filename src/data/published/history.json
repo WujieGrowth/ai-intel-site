@@ -337,7 +337,12 @@
     "origin-d4861a95f9be3c7f",
     "origin-e632fbd56efa56a0",
     "origin-fb85f7578359e00f",
-    "origin-ffdbfba0e98021a5"
+    "origin-ffdbfba0e98021a5",
+    "huggingface-daily-papers-1ea2177cd17b7de6",
+    "huggingface-daily-papers-28020b0002ce0d58",
+    "huggingface-daily-papers-91f94cd222531272",
+    "huggingface-daily-papers-920ae2dd2cb74046",
+    "huggingface-daily-papers-a98ba04bb7ab1305"
   ],
   "entries": [
     {
@@ -5406,6 +5411,81 @@
         "month": 12,
         "day": 4,
         "time": "00:55",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-1ea2177cd17b7de6",
+      "title": "Robots Should Not Start Over",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.05284",
+      "sourcePublishedAt": {
+        "raw": "2026-12-03T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-28020b0002ce0d58",
+      "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.07628",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-91f94cd222531272",
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.07395",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-920ae2dd2cb74046",
+      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.07271",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-a98ba04bb7ab1305",
+      "title": "CodeV: Taming Video Generation via Agentic Coding",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.07890",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "00:00",
         "timezone": "Z",
         "certainty": "complete"
       }

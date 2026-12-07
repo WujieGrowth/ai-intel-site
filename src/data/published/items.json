@@ -1,5 +1,488 @@
 [
   {
+    "id": "origin-02043767cce7e0f6",
+    "title": "Hacker News 出现题为 MAI Transcribe 2.5: The new frontier of speech recognition 的讨论",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 gmays 于 2026-12-06 04:03:56 UTC（2026-12-06 12:03:56 新加坡时间，UTC+8）在 Hacker News 发布该帖，并链向 https://microsoft.ai/news/mai-transcribe-2-5/ 。不能把生财收录时刻当成发帖或文章时间。",
+      "微软 AI 新闻页文首日期为 Dec 3, 2026，只有日期，没有时刻，不能写成 00:00。页面称发布 MAI Transcribe 2.5，标价为每小时音频 0.10 美元，支持 65 种语言，并称可在 6 秒内处理 1 小时音频；还称在此前已支持的 60 种语言上，词错率较 MAI Transcribe 2 相对降低 23%。",
+      "该页还称模型现已通过 Microsoft Foundry、OpenRouter、Microsoft Labs 和 Vercel 提供；文中多项速度与准确率对比来自厂商或其引用的基准，本轮未做独立复现。microsoft.ai 不在现行交接允许的主机名单里，因此本条 evidenceUrl 只用这条 HN 讨论页。",
+      "独立核验该讨论页时（约 2026-12-07 00:00 UTC，08:00 新加坡时间，UTC+8），Firebase 接口记录 403 分、121 条后代评论计数（descendants）。热度和评论不能证明已有付费需求或可复制收入。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50780836",
+    "sourcePublishedAt": {
+      "raw": "2026-12-06T04:03:56Z",
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "time": "04:03",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-07T00:16:45Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-1833e646fb0796dc",
+    "title": "Hacker News 出现题为 Intellectual Debt After Generative AI 的讨论",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 theanonymousone 于 2026-12-04 07:24:44 UTC（2026-12-04 15:24:44 新加坡时间，UTC+8）在 Hacker News 发布标题为 “Intellectual Debt After Generative AI” 的帖子，并链向 https://www.noemamag.com/intellectual-debt-after-generative-ai/ 。不能把生财收录时刻当成发帖或文章时间。",
+      "该文刊登于 NOEMA，作者署名为 James O'Sullivan，文首日期为 December 3, 2026，副题为 “Who bears the cost when people and institutions stop cultivating real expertise?”。页面另有 article:modified_time 写作 2026-12-03 14:19:30，未标明时区，不能当作首次发布时间，也不能写成 00:00。",
+      "文章把 Ward Cunningham 的“技术债务”与 Jonathan Zittrain 2019 年提出的“智力债务”联系起来，并讨论生成式 AI 如何让这种“先求有效、后求理解”的负债在知识工作中变得日常；文中引用琼·狄迪恩《我为什么写作》中的句子：I write entirely to find out what I’m thinking。www.noemamag.com 不在现行交接允许的主机名单里，因此本条 evidenceUrl 只用这条 HN 讨论页。",
+      "独立核验该讨论页时（约 2026-12-04 09:54 UTC，17:54 新加坡时间，UTC+8），Firebase 接口记录 139 分、118 条后代评论计数（descendants）。热度和评论不能证明已有付费需求或可复制收入。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50757517",
+    "sourcePublishedAt": {
+      "raw": "2026-12-04T07:24:44Z",
+      "year": 2026,
+      "month": 12,
+      "day": 4,
+      "time": "07:24",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-07T00:16:45Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-4ce0fe7001600562",
+    "title": "Hacker News 出现题为 I gave Claude a $100 drone and some instructions 的讨论",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 oleksg 于 2026-12-05 23:13:03 UTC（2026-12-06 07:13:03 新加坡时间，UTC+8）在 Hacker News 发布该标题帖子，并链向 https://oleksgorpynich.com/blog/claude-drone 。不能把生财收录时刻当成发帖或文章时间。",
+      "作者博客文首日期为 05 Dec 2026，只有日期，没有时刻，不能写成 00:00。文中称其把一台约 100 美元的 Ryze Tello 无人机接到 Claude：无人机经 UDP 收指令并回传遥测与视频，Claude 不直接发指令，而由带深度估计和碰撞保护的本地程序决定是否执行。",
+      "作者写明这是概念验证：从取帧到模型决策约超过 6 秒，加上无人机执行，单步大约 9 秒，其中大部分时间花在模型思考上。oleksgorpynich.com 不在现行交接允许的主机名单里，因此本条 evidenceUrl 只用这条 HN 讨论页。",
+      "独立核验该讨论页时（约 2026-12-07 00:00 UTC，08:00 新加坡时间，UTC+8），Firebase 接口记录 318 分、120 条后代评论计数（descendants）。热度和评论不能证明已有付费需求或可复制收入。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50778976",
+    "sourcePublishedAt": {
+      "raw": "2026-12-05T23:13:03Z",
+      "year": 2026,
+      "month": 12,
+      "day": 5,
+      "time": "23:13",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-07T00:16:45Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-4dc1b7a8c0508de0",
+    "title": "Anthropic 发布与 OpenAI 的密码学进展联合声明",
+    "topics": [
+      "新闻"
+    ],
+    "priority": "P2",
+    "facts": [
+      "Anthropic 新闻页标注日期为 December 5, 2026（只有日期，没有时刻，不能写成 00:00），标题为 “Joint statement from Anthropic and OpenAI on recent advances in cryptography”。不能把生财收录时刻当成原文时间。",
+      "声明称，近几个月在测试未发布模型时，Anthropic 与 OpenAI 的研究人员分别发现了部分现有互联网密码学在底层数学上的弱点；并写明这些发现不影响 NIST 的后量子标准，也不是对公众的立即威胁。",
+      "声明称两家公司正把自身系统的迁移从数年之后提前到 2027 年上半年，关键系统更早完成；同时限制了相关发现的访问、收紧最强模型的安全措施，且不公布方法或确切发现时间。页面还提到，美国政府在 12 月 2 日的公告中提及了这些发现。",
+      "同一主题的 OpenAI 对应页 https://openai.com/index/joint-statement-recent-advances-cryptography 已出现在站点定时采集的已发布数据中；这是 Anthropic 自己的新闻页，按现行交接规则不能与 OpenAI 域名合并。它也不同于 2026-12-02 多家公司联署的后量子迁移声明。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Anthropic",
+    "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "sourcePublishedAt": {
+      "raw": "December 5, 2026",
+      "year": 2026,
+      "month": 12,
+      "day": 5,
+      "time": null,
+      "timezone": null,
+      "certainty": "date-only"
+    },
+    "updatedAt": "2026-12-07T00:16:45Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-5a7228fe9f503d3b",
+    "title": "Hacker News 出现题为 Qwen4-35B-A3B 的讨论",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 Philpax 于 2026-12-04 02:12:12 UTC（2026-12-04 10:12:12 新加坡时间，UTC+8）在 Hacker News 发布标题为 “Qwen4-35B-A3B” 的帖子，链向 https://huggingface.co/Qwen/Qwen4-35B-A3B ，正文中还给出 https://artificialanalysis.ai/models/qwen4-35b-a3b 。不能把生财收录时刻当成发帖时间。",
+      "独立核验时（约 2026-12-04 06:53 UTC，14:53 新加坡时间，UTC+8），官方模型卡 https://huggingface.co/Qwen/Qwen4-35B-A3B 为公开仓库，许可证 Apache-2.0，写明这是带视觉编码器的因果语言模型：35B 参数、激活 3B，另加 20B n-gram embedding 和 2B MTP，原生上下文 1,048,576 token。Hugging Face API 记录的 createdAt 为 2026-12-03T02:45:46.000Z（2026-12-03 10:45:46 新加坡时间，UTC+8）；lastModified 为 2026-12-04T04:11:15.000Z，那是最后修改时间，不能当成首次发布时间。",
+      "同期核验 Artificial Analysis 模型页 https://artificialanalysis.ai/models/qwen4-35b-a3b ：页面写明 Qwen4 35B A3B（Xhigh）在 Artificial Analysis Intelligence Index 上得 25 分，并标明该指数为 v5.0.2；发布说明只有 Released December 2026，没有日和时刻，不能写成 00:00。该页未能完整读出与其他模型的并排分数。",
+      "同期核验 Unsloth 的公开 GGUF 仓库 https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF 可以打开，基座标明为 Qwen/Qwen4-35B-A3B；文档 https://unsloth.ai/docs/models/qwen4 含量化分析。Hugging Face API 记录该仓库 createdAt 为 2026-12-03T04:11:31.000Z（2026-12-03 12:11:31 新加坡时间，UTC+8）。Hugging Face 模型仓库页、artificialanalysis.ai 和 unsloth.ai 都不在现行交接允许的主机名单里，因此本条 evidenceUrl 只用这条 HN 讨论页。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50755448",
+    "sourcePublishedAt": {
+      "raw": "2026-12-04T02:12:12Z",
+      "year": 2026,
+      "month": 12,
+      "day": 4,
+      "time": "02:12",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-07T00:16:45Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-8e1df32a548616f2",
+    "title": "预印本评估 15 款模型在企业工作流中的静默指令覆盖",
+    "topics": [
+      "预印本"
+    ],
+    "priority": "P2",
+    "facts": [
+      "arXiv 摘要页 https://arxiv.org/abs/2612.03914 的题名为 “I Know Better Than You”: Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows，作者署名为 Waseem AlShikh，页面日期为 December 2, 2026，没有时刻，不能写成 00:00。",
+      "摘要称进行了 2,175 次实时 API 评估，覆盖 145 条企业提示、12 个业务领域和 15 个模型，用于测量模型在未标明的情况下削弱或改写用户指令的频率。",
+      "摘要给出的评估结果包括：Claude Opus 5.5 在 42.8% 的预定提示中出现静默覆盖（62/145），Claude Fable 5.2 为 29.7%（43/145）；这两款合计 36.2%，其余 13 款合计 5.8%。文中写明结论仅反映作者在所记录提示、接口和评分规则下的评估。",
+      "独立核验时，Hacker News 亦有讨论页 https://news.ycombinator.com/item?id=50778581 ，由 extraextra 于 2026-12-05 22:28:18 UTC（2026-12-06 06:28:18 新加坡时间，UTC+8）发布；该讨论链向的 Robotics Center 索引页不在现行交接允许的主机名单里，因此本条 evidenceUrl 只用这篇 arXiv 摘要页。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.03914",
+    "sourcePublishedAt": {
+      "raw": "December 2, 2026",
+      "year": 2026,
+      "month": 12,
+      "day": 2,
+      "time": null,
+      "timezone": null,
+      "certainty": "date-only"
+    },
+    "updatedAt": "2026-12-07T00:16:45Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-a686e45b2b2d83d8",
+    "title": "Hacker News 出现题为 Making open-source models reliable research assistants for mathematicians 的讨论",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 iamjs 于 2026-12-06 16:04:41 UTC（2026-12-07 00:04:41 新加坡时间，UTC+8）在 Hacker News 发布该标题帖子，并链向 https://hy.tencent.ai/research/hymath?langVersion=en 。不能把生财收录时刻当成发帖或文章时间。",
+      "腾讯 Hy 文章页文首日期为 Dec 2, 2026，只有日期，没有时刻，不能写成 00:00。文中称其整理了 140 道未解开放数学问题作为基准；并称 Hy4 单独解出其中 52 道，与多智能体定理证明系统 HyProver 组合后又解决 13 道，同时开源了相关轨迹和 HyProver。",
+      "文章还称，Hy4 在几何断层成像中一个 1961 年由 Hammer 提出、1983 年后仍部分未决的问题上，8 次独立尝试中有 1 次给出完整证明，7 次承认未能解决。hy.tencent.ai 不在现行交接允许的主机名单里，因此本条 evidenceUrl 只用这条 HN 讨论页。",
+      "独立核验该讨论页时（约 2026-12-07 00:00 UTC，08:00 新加坡时间，UTC+8），Firebase 接口记录 734 分、279 条后代评论计数（descendants）。热度和评论不能证明已有付费需求或可复制收入。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50784883",
+    "sourcePublishedAt": {
+      "raw": "2026-12-06T16:04:41Z",
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "time": "16:04",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-07T00:16:45Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-d4861a95f9be3c7f",
+    "title": "Hacker News 出现题为 Brazil Sends Google the Bill for YouTube's Fake AI Doctors 的讨论",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 gnabgib 于 2026-12-05 21:20:56 UTC（2026-12-06 05:20:56 新加坡时间，UTC+8）在 Hacker News 发布该标题帖子，并链向 https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ 。不能把生财收录时刻当成发帖或文章时间。",
+      "LatinAmerican Post 的这篇文章没有给出可核的精确发布时间，不能补成年月日时刻，也不能写成 00:00。文中称圣保罗法官 Andrea de Abreu 在 11 月 25 日作出、并于报道所称“本周”公开的裁定中，要求 Google 关闭 14 个 YouTube 频道，并支付 200 万雷亚尔集体损害赔偿；Google 可以上诉。",
+      "文章还称，案情涉及用虚构医生向巴西老年观众推销疗法的视频；巴西卫生部曾在 1 月 1 日至 7 月 10 日间识别出 97 个相关账号。文中转述的观众停药等个案，以及观看量统计，都不能单独证明普遍伤害或可复制商业结果。latinamericanpost.com 不在现行交接允许的主机名单里，因此本条 evidenceUrl 只用这条 HN 讨论页。",
+      "独立核验该讨论页时（约 2026-12-07 00:00 UTC，08:00 新加坡时间，UTC+8），Firebase 接口记录 199 分、91 条后代评论计数（descendants）。热度和评论不能证明付费需求或可复制收入。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50777949",
+    "sourcePublishedAt": {
+      "raw": "2026-12-05T21:20:56Z",
+      "year": 2026,
+      "month": 12,
+      "day": 5,
+      "time": "21:20",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-07T00:16:45Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-e632fbd56efa56a0",
+    "title": "Hacker News 出现题为 Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements 的讨论",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 francislavoie 于 2026-12-05 08:17:20 UTC（2026-12-05 16:17:20 新加坡时间，UTC+8）在 Hacker News 发布该 Show HN 帖子，并链向 https://gitvolt.com/ 。不能把生财收录时刻当成发帖或产品时间。",
+      "作者在帖中称，GitVolt 是其使用多年的 GitKraken 替代品，近期把界面从 Tauri + CEF 改写为 Zed 编辑器所用的 GPUI；并称大约一个月前同事已改用 GitVolt，团队取消了 GitKraken 订阅。这些是作者自述。",
+      "GitHub 发布说明 https://github.com/GitVoltApp/gitvolt/releases/tag/v2.0.0 的 published 时间为 2026-12-05 06:47:27 UTC（2026-12-05 14:47:27 新加坡时间，UTC+8）。官网可见 2.0.2 下载，并写明免费且采用 MIT 许可。gitvolt.com 与 github.com 都不在现行交接允许的主机名单里，因此本条 evidenceUrl 只用这条 HN 讨论页。",
+      "独立核验该讨论页时（约 2026-12-07 00:00 UTC，08:00 新加坡时间，UTC+8），Firebase 接口记录 21 分、0 条后代评论计数（descendants），另有 2 条直接回复编号。热度和评论不能证明可复制收入。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50771404",
+    "sourcePublishedAt": {
+      "raw": "2026-12-05T08:17:20Z",
+      "year": 2026,
+      "month": 12,
+      "day": 5,
+      "time": "08:17",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-07T00:16:45Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-fb85f7578359e00f",
+    "title": "Hacker News 出现题为 Mistral Vibe: The coding agent for chonky codebases 的讨论",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 doener 于 2026-12-05 15:38:36 UTC（2026-12-05 23:38:36 新加坡时间，UTC+8）在 Hacker News 发布该标题帖子，并链向 https://mistral.ai/products/vibe/ 。不能把生财收录时刻当成发帖或文章时间。",
+      "Mistral 产品页把 Vibe 定位为面向大型代码库的编程代理，并写有 “The coding agent for chonky codebases.” 现行交接只接受 mistral.ai 的 /news/ 文章路径，不接受 /products/ 产品页，因此本条 evidenceUrl 只用这条 HN 讨论页。",
+      "独立核验该讨论页时（约 2026-12-07 00:00 UTC，08:00 新加坡时间，UTC+8），Firebase 接口记录 480 分、161 条后代评论计数（descendants）。热度和评论不能证明已有付费需求或可复制收入。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50774578",
+    "sourcePublishedAt": {
+      "raw": "2026-12-05T15:38:36Z",
+      "year": 2026,
+      "month": 12,
+      "day": 5,
+      "time": "15:38",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-07T00:16:45Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-ffdbfba0e98021a5",
+    "title": "Hacker News 出现题为 I quit big tech to build with AI 的讨论",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 James_Stryker_D 于 2026-12-04 00:55:48 UTC（2026-12-04 08:55:48 新加坡时间，UTC+8）在 Hacker News 发布标题为 “I quit big tech to build with AI” 的帖子，并链向 https://drawsolve.com/blog/building-with-ai 。不能把生财收录时刻当成发帖时间。",
+      "作者在帖中自称是有 23 年硬件经验的机械/产品设计工程师，这是首次真正的软件开发；4 月离开大型科技公司后，独自用编程代理搭建第一性原理工程物理引擎。帖中未写明离职年份，此处不补写。",
+      "他称由大模型构造符号残差方程 R(x)=0，另由独立的确定性求解器做数学计算和目标搜索；累计 1000 多次会话、约 30 万行代码，测试套件规模约为产品代码的 75%。他还称上线第二周时，新的前沿模型让原先花 5 个月搭建的 89 步无状态管线大部过时，随后改成 15 步并删除约 10 万行代码。",
+      "独立核验该讨论页时（约 2026-12-04 02:48 UTC，10:48 新加坡时间，UTC+8），Firebase 记录 117 分、73 条后代评论计数（descendants）。热度和评论不能证明已有付费需求或可复制收入。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50754860",
+    "sourcePublishedAt": {
+      "raw": "2026-12-04T00:55:48Z",
+      "year": 2026,
+      "month": 12,
+      "day": 4,
+      "time": "00:55",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-07T00:16:45Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
     "id": "arxiv-cs-2612-06308v1",
     "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
     "topics": [
@@ -1359,50 +1842,6 @@
     "titleZh": "从谱图到结构：用面向 Google Antigravity 的 Mass Spec Skills 识别分子"
   },
   {
-    "id": "deepmind-blog-895b540db6a8889e",
-    "title": "Finding faster quantum algorithms with agents and formal verification",
-    "topics": [
-      "研究"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Finding faster quantum algorithms with agents and formal verification",
-      "作者：来源未提供",
-      "来源页：https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Google DeepMind的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。供稿没有摘要时不补写内容。",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-    "sourcePublishedAt": {
-      "raw": "Mon, 23 Nov 2026 16:59:40 +0000",
-      "year": 2026,
-      "month": 11,
-      "day": 23,
-      "time": "16:59",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-06T04:47:59Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "用智能体与形式化验证寻找更快的量子算法"
-  },
-  {
     "id": "deepmind-blog-8a3a6b050a30c2cc",
     "title": "Accurate scientific data curation and citation verification with Google Antigravity",
     "topics": [
@@ -1489,224 +1928,6 @@
     }
   },
   {
-    "id": "deepmind-blog-a946de570e778246",
-    "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-    "topics": [
-      "研究"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "作者：来源未提供",
-      "来源页：https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Google DeepMind的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。供稿没有摘要时不补写内容。",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
-    "sourcePublishedAt": {
-      "raw": "Wed, 18 Nov 2026 21:35:43 +0000",
-      "year": 2026,
-      "month": 11,
-      "day": 18,
-      "time": "21:35",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-06T04:47:59Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "deepmind-blog-ba0fcf4e325b4115",
-    "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-    "topics": [
-      "研究"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "作者：来源未提供",
-      "来源页：https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Google DeepMind的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。供稿没有摘要时不补写内容。",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease",
-    "sourcePublishedAt": {
-      "raw": "Wed, 11 Nov 2026 15:00:15 +0000",
-      "year": 2026,
-      "month": 11,
-      "day": 11,
-      "time": "15:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-06T04:47:59Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "AlphaGenome 2：解读细胞如何读取 DNA，以便更好地理解疾病"
-  },
-  {
-    "id": "deepmind-blog-ca9ca0837de1673f",
-    "title": "Genie 4 is now available",
-    "topics": [
-      "研究"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Genie 4 is now available",
-      "作者：来源未提供",
-      "来源页：https://deepmind.google/blog/genie-4-is-now-available"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Google DeepMind的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。供稿没有摘要时不补写内容。",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/genie-4-is-now-available",
-    "sourcePublishedAt": {
-      "raw": "Wed, 18 Nov 2026 18:13:42 +0000",
-      "year": 2026,
-      "month": 11,
-      "day": 18,
-      "time": "18:13",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-06T04:47:59Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "Genie 4 现已可用"
-  },
-  {
-    "id": "deepmind-blog-fd9bebbff7e69286",
-    "title": "Introducing Gemini 4 Neon",
-    "topics": [
-      "研究"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Introducing Gemini 4 Neon",
-      "作者：来源未提供",
-      "来源页：https://deepmind.google/blog/introducing-gemini-4-neon"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Google DeepMind的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。供稿没有摘要时不补写内容。",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-neon",
-    "sourcePublishedAt": {
-      "raw": "Wed, 18 Nov 2026 21:35:43 +0000",
-      "year": 2026,
-      "month": 11,
-      "day": 18,
-      "time": "21:35",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-06T04:47:59Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "推出 Gemini 4 Neon"
-  },
-  {
-    "id": "huggingface-blog-08fba4038b5b168c",
-    "title": "AutoFA: Towards Targeted AI Improvement",
-    "topics": [
-      "模型"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：AutoFA: Towards Targeted AI Improvement",
-      "作者：来源未提供",
-      "来源页：https://huggingface.co/blog/nvidia/autofa"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Hugging Face 社区的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Hugging Face 博客上的社区帖，作者标识来自网址中的 nvidia，不是 Hugging Face 官方公告。只保留标题、时间和链接。",
-    "sourceName": "Hugging Face 社区",
-    "sourceUrl": "https://huggingface.co/blog/nvidia/autofa",
-    "sourcePublishedAt": {
-      "raw": "Mon, 30 Nov 2026 13:56:10 GMT",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "13:56",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-06T04:47:59Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
     "id": "huggingface-blog-10d2162787d225eb",
     "title": "State of Open Source on Hugging Face: Fall 2026",
     "topics": [
@@ -1749,221 +1970,6 @@
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
     },
     "titleZh": "Hugging Face 开源现状：2026 年秋季"
-  },
-  {
-    "id": "huggingface-blog-167cc122864d48b1",
-    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-    "topics": [
-      "模型"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "作者：来源未提供",
-      "来源页：https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Hugging Face 社区的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Hugging Face 博客上的社区帖，作者标识来自网址中的 ibm-research，不是 Hugging Face 官方公告。只保留标题、时间和链接。",
-    "sourceName": "Hugging Face 社区",
-    "sourceUrl": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-    "sourcePublishedAt": {
-      "raw": "Tue, 01 Dec 2026 15:50:26 GMT",
-      "year": 2026,
-      "month": 12,
-      "day": 1,
-      "time": "15:50",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-06T04:47:59Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-blog-4d233fcb8e8623e4",
-    "title": "Ash: a leading Physical AI model built for the edge",
-    "topics": [
-      "模型"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Ash: a leading Physical AI model built for the edge",
-      "作者：来源未提供",
-      "来源页：https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Hugging Face 社区的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Hugging Face 博客上的社区帖，作者标识来自网址中的 MultiverseComputingCAI，不是 Hugging Face 官方公告。只保留标题、时间和链接。",
-    "sourceName": "Hugging Face 社区",
-    "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-    "sourcePublishedAt": {
-      "raw": "Fri, 04 Dec 2026 15:30:06 GMT",
-      "year": 2026,
-      "month": 12,
-      "day": 4,
-      "time": "15:30",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-06T04:47:59Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-blog-5eca8860eaebf67e",
-    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-    "topics": [
-      "模型"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "作者：来源未提供",
-      "来源页：https://huggingface.co/blog/qwen4"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Hugging Face的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保存标题、时间和官方链接。",
-    "sourceName": "Hugging Face",
-    "sourceUrl": "https://huggingface.co/blog/qwen4",
-    "sourcePublishedAt": {
-      "raw": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "year": 2026,
-      "month": 12,
-      "day": 4,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-06T04:47:59Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-blog-8d911eb36001a8ea",
-    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-    "topics": [
-      "模型"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "作者：来源未提供",
-      "来源页：https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Hugging Face 社区的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Hugging Face 博客上的社区帖，作者标识来自网址中的 ServiceNow-AI，不是 Hugging Face 官方公告。只保留标题、时间和链接。",
-    "sourceName": "Hugging Face 社区",
-    "sourceUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-    "sourcePublishedAt": {
-      "raw": "Wed, 02 Dec 2026 15:06:47 GMT",
-      "year": 2026,
-      "month": 12,
-      "day": 2,
-      "time": "15:06",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-06T04:47:59Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-blog-8fe571ad384ef01f",
-    "title": "Voice Code Bench joins the Open ASR Leaderboard",
-    "topics": [
-      "模型"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Voice Code Bench joins the Open ASR Leaderboard",
-      "作者：来源未提供",
-      "来源页：https://huggingface.co/blog/voice-code-bench"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Hugging Face的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保存标题、时间和官方链接。",
-    "sourceName": "Hugging Face",
-    "sourceUrl": "https://huggingface.co/blog/voice-code-bench",
-    "sourcePublishedAt": {
-      "raw": "Wed, 02 Dec 2026 00:00:00 GMT",
-      "year": 2026,
-      "month": 12,
-      "day": 2,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-06T04:47:59Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
   },
   {
     "id": "mistral-news-1ccb733e36ad74d3",

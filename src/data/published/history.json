@@ -326,7 +326,18 @@
     "nvidia-tech-blog-173dc41b4f6961ff",
     "nvidia-tech-blog-d468bc9f4b51526f",
     "openai-news-7dd96501f27b5a89",
-    "openai-news-4f74d0be62886077"
+    "openai-news-4f74d0be62886077",
+    "origin-02043767cce7e0f6",
+    "origin-1833e646fb0796dc",
+    "origin-4ce0fe7001600562",
+    "origin-4dc1b7a8c0508de0",
+    "origin-5a7228fe9f503d3b",
+    "origin-8e1df32a548616f2",
+    "origin-a686e45b2b2d83d8",
+    "origin-d4861a95f9be3c7f",
+    "origin-e632fbd56efa56a0",
+    "origin-fb85f7578359e00f",
+    "origin-ffdbfba0e98021a5"
   ],
   "entries": [
     {
@@ -5230,6 +5241,171 @@
         "month": 12,
         "day": 5,
         "time": "09:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-02043767cce7e0f6",
+      "title": "Hacker News 出现题为 MAI Transcribe 2.5: The new frontier of speech recognition 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50780836",
+      "sourcePublishedAt": {
+        "raw": "2026-12-06T04:03:56Z",
+        "year": 2026,
+        "month": 12,
+        "day": 6,
+        "time": "04:03",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-1833e646fb0796dc",
+      "title": "Hacker News 出现题为 Intellectual Debt After Generative AI 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50757517",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T07:24:44Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "07:24",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-4ce0fe7001600562",
+      "title": "Hacker News 出现题为 I gave Claude a $100 drone and some instructions 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50778976",
+      "sourcePublishedAt": {
+        "raw": "2026-12-05T23:13:03Z",
+        "year": 2026,
+        "month": 12,
+        "day": 5,
+        "time": "23:13",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-4dc1b7a8c0508de0",
+      "title": "Anthropic 发布与 OpenAI 的密码学进展联合声明",
+      "sourceName": "Anthropic",
+      "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "sourcePublishedAt": {
+        "raw": "December 5, 2026",
+        "year": 2026,
+        "month": 12,
+        "day": 5,
+        "time": null,
+        "timezone": null,
+        "certainty": "date-only"
+      }
+    },
+    {
+      "id": "origin-5a7228fe9f503d3b",
+      "title": "Hacker News 出现题为 Qwen4-35B-A3B 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50755448",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T02:12:12Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "02:12",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-8e1df32a548616f2",
+      "title": "预印本评估 15 款模型在企业工作流中的静默指令覆盖",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.03914",
+      "sourcePublishedAt": {
+        "raw": "December 2, 2026",
+        "year": 2026,
+        "month": 12,
+        "day": 2,
+        "time": null,
+        "timezone": null,
+        "certainty": "date-only"
+      }
+    },
+    {
+      "id": "origin-a686e45b2b2d83d8",
+      "title": "Hacker News 出现题为 Making open-source models reliable research assistants for mathematicians 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50784883",
+      "sourcePublishedAt": {
+        "raw": "2026-12-06T16:04:41Z",
+        "year": 2026,
+        "month": 12,
+        "day": 6,
+        "time": "16:04",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-d4861a95f9be3c7f",
+      "title": "Hacker News 出现题为 Brazil Sends Google the Bill for YouTube's Fake AI Doctors 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50777949",
+      "sourcePublishedAt": {
+        "raw": "2026-12-05T21:20:56Z",
+        "year": 2026,
+        "month": 12,
+        "day": 5,
+        "time": "21:20",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-e632fbd56efa56a0",
+      "title": "Hacker News 出现题为 Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50771404",
+      "sourcePublishedAt": {
+        "raw": "2026-12-05T08:17:20Z",
+        "year": 2026,
+        "month": 12,
+        "day": 5,
+        "time": "08:17",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-fb85f7578359e00f",
+      "title": "Hacker News 出现题为 Mistral Vibe: The coding agent for chonky codebases 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50774578",
+      "sourcePublishedAt": {
+        "raw": "2026-12-05T15:38:36Z",
+        "year": 2026,
+        "month": 12,
+        "day": 5,
+        "time": "15:38",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-ffdbfba0e98021a5",
+      "title": "Hacker News 出现题为 I quit big tech to build with AI 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50754860",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T00:55:48Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "00:55",
         "timezone": "Z",
         "certainty": "complete"
       }

@@ -342,7 +342,25 @@
     "huggingface-daily-papers-28020b0002ce0d58",
     "huggingface-daily-papers-91f94cd222531272",
     "huggingface-daily-papers-920ae2dd2cb74046",
-    "huggingface-daily-papers-a98ba04bb7ab1305"
+    "huggingface-daily-papers-a98ba04bb7ab1305",
+    "arxiv-cs-2612-07921v1",
+    "arxiv-cs-2612-07926v1",
+    "arxiv-cs-2612-07929v1",
+    "arxiv-cs-2612-07941v1",
+    "arxiv-cs-2612-07943v1",
+    "arxiv-cs-2612-07950v1",
+    "arxiv-cs-2612-07980v1",
+    "arxiv-cs-2612-07984v1",
+    "claude-code-changelog-648aed64ffe27dca",
+    "huggingface-blog-d46886757902f8d6",
+    "huggingface-daily-papers-0451506cb14144d4",
+    "huggingface-daily-papers-100aae8d96d936e8",
+    "huggingface-daily-papers-581a8ebb3d1a988d",
+    "huggingface-daily-papers-629aa177f749a785",
+    "huggingface-daily-papers-91dbdd68f0e7c257",
+    "huggingface-daily-papers-a882ab01aedd0b1c",
+    "huggingface-daily-papers-afc410595dd90884",
+    "huggingface-daily-papers-ed4c9e6d9c212044"
   ],
   "entries": [
     {
@@ -5480,6 +5498,276 @@
       "title": "CodeV: Taming Video Generation via Agentic Coding",
       "sourceName": "HF 每日论文",
       "sourceUrl": "https://arxiv.org/abs/2612.07890",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-07921v1",
+      "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.07921v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T18:24:57Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "18:24",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-07926v1",
+      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.07926v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T18:31:24Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "18:31",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-07929v1",
+      "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.07929v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T18:32:25Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "18:32",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-07941v1",
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.07941v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T18:41:07Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "18:41",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-07943v1",
+      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.07943v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T18:41:24Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "18:41",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-07950v1",
+      "title": "Manifold-Weighted Neural Networks",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.07950v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T18:44:29Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "18:44",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-07980v1",
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.07980v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T18:59:39Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-07984v1",
+      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.07984v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T18:59:56Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-code-changelog-648aed64ffe27dca",
+      "title": "2.1.339",
+      "sourceName": "Claude Code",
+      "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-339",
+      "sourcePublishedAt": {
+        "raw": "Mon, 07 Dec 2026 21:28:23 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "21:28",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-d46886757902f8d6",
+      "title": "Harness Adapters for All, Now!",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/harness-adapters-for-all",
+      "sourcePublishedAt": {
+        "raw": "Mon, 07 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-0451506cb14144d4",
+      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.06945",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-100aae8d96d936e8",
+      "title": "BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.07080",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-581a8ebb3d1a988d",
+      "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2611.02509",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-629aa177f749a785",
+      "title": "Motion-Language Alignment Without Paired Motion-Text Supervision",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.06960",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-91dbdd68f0e7c257",
+      "title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.07598",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-a882ab01aedd0b1c",
+      "title": "Asynchronous Agentic Poisoning",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.06851",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-afc410595dd90884",
+      "title": "Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.07087",
+      "sourcePublishedAt": {
+        "raw": "2026-12-04T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-ed4c9e6d9c212044",
+      "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.07331",
       "sourcePublishedAt": {
         "raw": "2026-12-04T00:00:00.000Z",
         "year": 2026,

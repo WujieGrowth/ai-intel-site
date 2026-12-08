@@ -1,5 +1,359 @@
 [
   {
+    "id": "arxiv-cs-2612-07921v1",
+    "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+    "topics": [
+      "预印本",
+      "语言",
+      "人工智能"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+      "作者：Amartya Hatua",
+      "来源页：https://arxiv.org/abs/2612.07921v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.07921v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-04T18:24:57Z",
+      "year": 2026,
+      "month": 12,
+      "day": 4,
+      "time": "18:24",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-08T00:16:14Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-07926v1",
+    "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+    "topics": [
+      "预印本",
+      "人工智能"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "作者：Xinyu Guo、Zelin Zhao、Cassie S. Mitchell、Yongxin Chen",
+      "来源页：https://arxiv.org/abs/2612.07926v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.07926v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-04T18:31:24Z",
+      "year": 2026,
+      "month": 12,
+      "day": 4,
+      "time": "18:31",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-08T00:16:14Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-07929v1",
+    "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
+    "topics": [
+      "预印本",
+      "机器学习"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
+      "作者：Jinrui Fang、Mingke Tian、Zijie Liu、Zihao Zhu、Zhiwen Fan、Ying Ding、Song Wang、Gengwei Zhang",
+      "来源页：https://arxiv.org/abs/2612.07929v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.07929v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-04T18:32:25Z",
+      "year": 2026,
+      "month": 12,
+      "day": 4,
+      "time": "18:32",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-08T00:16:14Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-07941v1",
+    "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+    "topics": [
+      "预印本",
+      "人工智能"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Denoising Predictive Coding: End-to-End Generative World Models",
+      "作者：Dongwon Kim、Yeho Gwon、Gawon Seo、Ying Wang、Gaoyue Zhou、Jeany Son、Suha Kwak",
+      "来源页：https://arxiv.org/abs/2612.07941v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.07941v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-04T18:41:07Z",
+      "year": 2026,
+      "month": 12,
+      "day": 4,
+      "time": "18:41",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-08T00:16:14Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-07943v1",
+    "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+    "topics": [
+      "预印本",
+      "人工智能",
+      "机器学习"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+      "作者：Raphaël Couronné、Nicolas Berkouk、Benoît Marion、Javier Rojas Balderrama、Aurélien Bellet、Antoine Boutet、Patrick Bordes、Tudor Cebere",
+      "来源页：https://arxiv.org/abs/2612.07943v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.07943v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-04T18:41:24Z",
+      "year": 2026,
+      "month": 12,
+      "day": 4,
+      "time": "18:41",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-08T00:16:14Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-07950v1",
+    "title": "Manifold-Weighted Neural Networks",
+    "topics": [
+      "预印本",
+      "机器学习"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Manifold-Weighted Neural Networks",
+      "作者：Junyu Ren、Lek-Heng Lim",
+      "来源页：https://arxiv.org/abs/2612.07950v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.07950v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-04T18:44:29Z",
+      "year": 2026,
+      "month": 12,
+      "day": 4,
+      "time": "18:44",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-08T00:16:14Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-07980v1",
+    "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+    "topics": [
+      "预印本",
+      "人工智能"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "作者：Jaden Park、Yiqun Mei、Yong Jae Lee、Shraman Pramanick",
+      "来源页：https://arxiv.org/abs/2612.07980v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.07980v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-04T18:59:39Z",
+      "year": 2026,
+      "month": 12,
+      "day": 4,
+      "time": "18:59",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-08T00:16:14Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-07984v1",
+    "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+    "topics": [
+      "预印本",
+      "机器学习"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Predicting Final Model Behavior with Function Coordinates is Feasible",
+      "作者：George Stoica、Yashas Samaga、Ali Farhadi、Ranjay Krishna、Judy Hoffman",
+      "来源页：https://arxiv.org/abs/2612.07984v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.07984v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-04T18:59:56Z",
+      "year": 2026,
+      "month": 12,
+      "day": 4,
+      "time": "18:59",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-08T00:16:14Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
     "id": "claude-code-changelog-1b6d84f94b5d846d",
     "title": "2.1.337",
     "topics": [
@@ -26,7 +380,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -69,7 +423,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -85,6 +439,49 @@
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
     },
     "titleZh": "Claude Code 版本 2.1.331"
+  },
+  {
+    "id": "claude-code-changelog-648aed64ffe27dca",
+    "title": "2.1.339",
+    "topics": [
+      "发布说明"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：2.1.339",
+      "作者：来源未提供",
+      "来源页：https://code.claude.com/docs/en/changelog#2-1-339"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是Claude Code的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Claude Code 的工具发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
+    "sourceName": "Claude Code",
+    "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-339",
+    "sourcePublishedAt": {
+      "raw": "Mon, 07 Dec 2026 21:28:23 GMT",
+      "year": 2026,
+      "month": 12,
+      "day": 7,
+      "time": "21:28",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-08T00:16:14Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
   },
   {
     "id": "claude-code-changelog-7fbe543db8666748",
@@ -113,7 +510,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -157,7 +554,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -201,7 +598,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -245,7 +642,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -260,50 +657,6 @@
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
     }
-  },
-  {
-    "id": "claude-code-changelog-bb6af5c51b6716dc",
-    "title": "2.1.328",
-    "topics": [
-      "发布说明"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：2.1.328",
-      "作者：来源未提供",
-      "来源页：https://code.claude.com/docs/en/changelog#2-1-328"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Claude Code的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Claude Code 的工具发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
-    "sourceName": "Claude Code",
-    "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-328",
-    "sourcePublishedAt": {
-      "raw": "Thu, 19 Nov 2026 01:20:10 GMT",
-      "year": 2026,
-      "month": 11,
-      "day": 19,
-      "time": "01:20",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-07T05:06:54Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "Claude Code 版本 2.1.328"
   },
   {
     "id": "claude-code-changelog-ca0fe4080a1961d7",
@@ -332,7 +685,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -375,7 +728,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -418,7 +771,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -462,7 +815,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -506,7 +859,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -550,7 +903,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -593,7 +946,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -637,7 +990,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -681,7 +1034,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -725,7 +1078,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -769,7 +1122,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -812,7 +1165,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -856,7 +1209,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -899,7 +1252,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -943,7 +1296,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -987,7 +1340,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1003,50 +1356,6 @@
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
     },
     "titleZh": "从谱图到结构：用面向 Google Antigravity 的 Mass Spec Skills 识别分子"
-  },
-  {
-    "id": "deepmind-blog-895b540db6a8889e",
-    "title": "Finding faster quantum algorithms with agents and formal verification",
-    "topics": [
-      "研究"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Finding faster quantum algorithms with agents and formal verification",
-      "作者：来源未提供",
-      "来源页：https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Google DeepMind的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。供稿没有摘要时不补写内容。",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-    "sourcePublishedAt": {
-      "raw": "Mon, 23 Nov 2026 16:59:40 +0000",
-      "year": 2026,
-      "month": 11,
-      "day": 23,
-      "time": "16:59",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-07T05:06:54Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "用智能体与形式化验证寻找更快的量子算法"
   },
   {
     "id": "deepmind-blog-8a3a6b050a30c2cc",
@@ -1075,7 +1384,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1118,225 +1427,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "deepmind-blog-a946de570e778246",
-    "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-    "topics": [
-      "研究"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "作者：来源未提供",
-      "来源页：https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Google DeepMind的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。供稿没有摘要时不补写内容。",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
-    "sourcePublishedAt": {
-      "raw": "Wed, 18 Nov 2026 21:35:43 +0000",
-      "year": 2026,
-      "month": 11,
-      "day": 18,
-      "time": "21:35",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-07T05:06:54Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "deepmind-blog-ba0fcf4e325b4115",
-    "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-    "topics": [
-      "研究"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "作者：来源未提供",
-      "来源页：https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Google DeepMind的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。供稿没有摘要时不补写内容。",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease",
-    "sourcePublishedAt": {
-      "raw": "Wed, 11 Nov 2026 15:00:15 +0000",
-      "year": 2026,
-      "month": 11,
-      "day": 11,
-      "time": "15:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-07T05:06:54Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "AlphaGenome 2：解读细胞如何读取 DNA，以便更好地理解疾病"
-  },
-  {
-    "id": "deepmind-blog-ca9ca0837de1673f",
-    "title": "Genie 4 is now available",
-    "topics": [
-      "研究"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Genie 4 is now available",
-      "作者：来源未提供",
-      "来源页：https://deepmind.google/blog/genie-4-is-now-available"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Google DeepMind的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。供稿没有摘要时不补写内容。",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/genie-4-is-now-available",
-    "sourcePublishedAt": {
-      "raw": "Wed, 18 Nov 2026 18:13:42 +0000",
-      "year": 2026,
-      "month": 11,
-      "day": 18,
-      "time": "18:13",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-07T05:06:54Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "Genie 4 现已可用"
-  },
-  {
-    "id": "deepmind-blog-fd9bebbff7e69286",
-    "title": "Introducing Gemini 4 Neon",
-    "topics": [
-      "研究"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Introducing Gemini 4 Neon",
-      "作者：来源未提供",
-      "来源页：https://deepmind.google/blog/introducing-gemini-4-neon"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Google DeepMind的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。供稿没有摘要时不补写内容。",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-neon",
-    "sourcePublishedAt": {
-      "raw": "Wed, 18 Nov 2026 21:35:43 +0000",
-      "year": 2026,
-      "month": 11,
-      "day": 18,
-      "time": "21:35",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-07T05:06:54Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "推出 Gemini 4 Neon"
-  },
-  {
-    "id": "huggingface-blog-08fba4038b5b168c",
-    "title": "AutoFA: Towards Targeted AI Improvement",
-    "topics": [
-      "模型"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：AutoFA: Towards Targeted AI Improvement",
-      "作者：来源未提供",
-      "来源页：https://huggingface.co/blog/nvidia/autofa"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Hugging Face 社区的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Hugging Face 博客上的社区帖，作者标识来自网址中的 nvidia，不是 Hugging Face 官方公告。只保留标题、时间和链接。",
-    "sourceName": "Hugging Face 社区",
-    "sourceUrl": "https://huggingface.co/blog/nvidia/autofa",
-    "sourcePublishedAt": {
-      "raw": "Mon, 30 Nov 2026 13:56:10 GMT",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "13:56",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1379,7 +1470,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1395,92 +1486,6 @@
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
     },
     "titleZh": "Hugging Face 开源现状：2026 年秋季"
-  },
-  {
-    "id": "huggingface-blog-167cc122864d48b1",
-    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-    "topics": [
-      "模型"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "作者：来源未提供",
-      "来源页：https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Hugging Face 社区的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Hugging Face 博客上的社区帖，作者标识来自网址中的 ibm-research，不是 Hugging Face 官方公告。只保留标题、时间和链接。",
-    "sourceName": "Hugging Face 社区",
-    "sourceUrl": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-    "sourcePublishedAt": {
-      "raw": "Tue, 01 Dec 2026 15:50:26 GMT",
-      "year": 2026,
-      "month": 12,
-      "day": 1,
-      "time": "15:50",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-07T05:06:54Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "huggingface-blog-4d233fcb8e8623e4",
-    "title": "Ash: a leading Physical AI model built for the edge",
-    "topics": [
-      "模型"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Ash: a leading Physical AI model built for the edge",
-      "作者：来源未提供",
-      "来源页：https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Hugging Face 社区的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Hugging Face 博客上的社区帖，作者标识来自网址中的 MultiverseComputingCAI，不是 Hugging Face 官方公告。只保留标题、时间和链接。",
-    "sourceName": "Hugging Face 社区",
-    "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-    "sourcePublishedAt": {
-      "raw": "Fri, 04 Dec 2026 15:30:06 GMT",
-      "year": 2026,
-      "month": 12,
-      "day": 4,
-      "time": "15:30",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-07T05:06:54Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
   },
   {
     "id": "mistral-news-1ccb733e36ad74d3",
@@ -1509,7 +1514,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1552,7 +1557,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1569,33 +1574,33 @@
     }
   },
   {
-    "id": "nist-it-https-www-nist-gov-node-1924076",
-    "title": "NIST Project Aims to Accelerate Mobile Driver’s License Adoption",
+    "id": "nist-it-https-www-nist-gov-node-1921866",
+    "title": "Second Semiconductor Traceability and Provenance Workshop",
     "topics": [
       "标准"
     ],
     "priority": "P2",
     "facts": [
-      "标题：NIST Project Aims to Accelerate Mobile Driver’s License Adoption",
+      "标题：Second Semiconductor Traceability and Provenance Workshop",
       "作者：来源未提供",
-      "来源页：https://www.nist.gov/news-events/news/2026/11/nist-project-aims-accelerate-mobile-drivers-license-adoption"
+      "来源页：https://www.nist.gov/news-events/events/2026/12/second-semiconductor-traceability-and-provenance-workshop"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是NIST的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。条目标题链到 NIST。由美国联邦政府雇员完成的作品通常属于公有领域。",
     "sourceName": "NIST",
-    "sourceUrl": "https://www.nist.gov/news-events/news/2026/11/nist-project-aims-accelerate-mobile-drivers-license-adoption",
+    "sourceUrl": "https://www.nist.gov/news-events/events/2026/12/second-semiconductor-traceability-and-provenance-workshop",
     "sourcePublishedAt": {
-      "raw": "Thu, 19 Nov 2026 12:00:00 +0000",
+      "raw": "Tue, 08 Dec 2026 08:30:00 -0500",
       "year": 2026,
-      "month": 11,
-      "day": 19,
-      "time": "12:00",
+      "month": 12,
+      "day": 8,
+      "time": "13:30",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1610,7 +1615,7 @@
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
     },
-    "titleZh": "NIST 项目旨在加快移动驾照的采用"
+    "titleZh": "第二届半导体可追溯性与来源研讨会"
   },
   {
     "id": "nist-it-https-www-nist-gov-node-1924571",
@@ -1639,7 +1644,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1682,7 +1687,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1725,7 +1730,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1768,7 +1773,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1811,7 +1816,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-07T05:06:54Z",
+    "updatedAt": "2026-12-08T00:16:14Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,

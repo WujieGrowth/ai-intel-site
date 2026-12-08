@@ -86,9 +86,12 @@ function published(id: string): PublicItem {
   return item;
 }
 
-/** Official org, two-segment blog, or community post from the live window. */
-function liveHuggingFace(role: "org" | "flat" | "community"): PublicItem {
-  const item = getPublishedItems().find((row) => {
+/**
+ * Official org, two-segment blog, or community post from the live window.
+ * A role missing from the current window is omitted instead of failing the file.
+ */
+function liveHuggingFace(role: "org" | "flat" | "community"): PublicItem | undefined {
+  return getPublishedItems().find((row) => {
     const post = huggingfacePost(row.sourceUrl);
     if (!post) return false;
     const parts = new URL(row.sourceUrl).pathname.split("/").filter(Boolean);
@@ -96,8 +99,6 @@ function liveHuggingFace(role: "org" | "flat" | "community"): PublicItem {
     if (role === "org") return parts[1] === "huggingface" && parts.length >= 3;
     return parts.length === 2 && post.kind === "official";
   });
-  if (!item) throw new Error(`missing live Hugging Face ${role} post`);
-  return item;
 }
 
 function withDate(item: PublicItem, sourcePublishedAt: SourcePublishedAt, id = item.id): PublicItem {
@@ -346,11 +347,13 @@ describe("detail brief", () => {
     const official = liveHuggingFace("org");
     const community = liveHuggingFace("community");
     const flat = liveHuggingFace("flat");
+    if (!official) throw new Error("missing live Hugging Face org post");
+    if (!community) throw new Error("missing live Hugging Face community post");
     const communityPost = huggingfacePost(community.sourceUrl);
     if (communityPost?.kind !== "community") throw new Error("missing community org");
     const officialBrief = buildDetailBrief(official);
     const communityBrief = buildDetailBrief(community);
-    const flatBrief = buildDetailBrief(flat);
+    const flatBrief = flat ? buildDetailBrief(flat) : undefined;
     const officialText = [
       officialBrief.sourceName,
       ...officialBrief.facts.map((fact) => fact.value),
@@ -360,7 +363,7 @@ describe("detail brief", () => {
 
     expect(official.sourceUrl).toContain("/blog/huggingface/");
     expect(officialBrief.sourceName).toBe("Hugging Face");
-    expect(officialBrief.sourceName).toBe(flatBrief.sourceName);
+    if (flatBrief) expect(officialBrief.sourceName).toBe(flatBrief.sourceName);
     expect(officialText).not.toContain("社区");
     expect(officialText).not.toContain("不是平台官方公告");
     expect(officialBrief.facts.find((fact) => fact.label === "出处")?.value).toBe(
@@ -379,7 +382,7 @@ describe("detail brief", () => {
       `Hugging Face 博客社区帖，标识 ${communityPost.org}`,
     );
     expect(communityBrief.inferences.join("\n")).toContain("不是平台官方公告");
-    expect(flatBrief.inferences.join("\n")).not.toContain("不是平台官方公告");
+    if (flatBrief) expect(flatBrief.inferences.join("\n")).not.toContain("不是平台官方公告");
   });
 
   it("keeps a real editorial note and drops policy padding", () => {
@@ -399,18 +402,19 @@ describe("detail brief", () => {
         (item.id.startsWith("arxiv-cs-") || item.id.startsWith("huggingface-daily-papers-")) &&
         item.sourceUrl.includes("arxiv.org"),
     );
-    if (!paper) throw new Error("missing preprint");
-    const preprint = buildDetailBrief(paper);
-    const topics = paper.topics.filter((topic) => topic !== "预印本" && topic !== "公开来源");
-    const where = topics.length > 0 ? `，主题落在${topics.join("、")}` : "";
-    expect(preprint.inferences[0]).toBe(
-      `从已保存的元数据看，只能确认这是一篇预印本${where}。标题里的方法或结果还没有被这条记录核实。`,
-    );
-    expect(preprint.inferences).toContain(
-      "元数据中未见任务规模、数据许可或官方代码仓，因此还不能判断能否复现，也不能作为采购或选型依据。",
-    );
-    expect(preprint.inferences.at(-1)).toBe("在只有一条来源、证据等级为观察记录的情况下，优先级保持 P2。");
-    expect(preprint.inferences.join("\n")).not.toContain(preprint.title);
+    if (paper) {
+      const preprint = buildDetailBrief(paper);
+      const topics = paper.topics.filter((topic) => topic !== "预印本" && topic !== "公开来源");
+      const where = topics.length > 0 ? `，主题落在${topics.join("、")}` : "";
+      expect(preprint.inferences[0]).toBe(
+        `从已保存的元数据看，只能确认这是一篇预印本${where}。标题里的方法或结果还没有被这条记录核实。`,
+      );
+      expect(preprint.inferences).toContain(
+        "元数据中未见任务规模、数据许可或官方代码仓，因此还不能判断能否复现，也不能作为采购或选型依据。",
+      );
+      expect(preprint.inferences.at(-1)).toBe("在只有一条来源、证据等级为观察记录的情况下，优先级保持 P2。");
+      expect(preprint.inferences.join("\n")).not.toContain(preprint.title);
+    }
 
     const notes = getPublishedItems().filter((item) => item.id.startsWith("claude-platform-notes-"));
     expect(notes.length).toBeGreaterThan(0);

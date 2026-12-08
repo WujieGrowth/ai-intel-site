@@ -368,7 +368,26 @@
     "origin-708be4339042bdce",
     "origin-a940f9166ed8c776",
     "origin-c5b7b7284d4a284f",
-    "origin-d3c629629aa01979"
+    "origin-d3c629629aa01979",
+    "arxiv-cs-2612-11687v1",
+    "arxiv-cs-2612-11688v1",
+    "arxiv-cs-2612-11691v1",
+    "arxiv-cs-2612-11704v1",
+    "arxiv-cs-2612-11710v1",
+    "arxiv-cs-2612-11711v1",
+    "arxiv-cs-2612-11716v1",
+    "arxiv-cs-2612-11717v1",
+    "huggingface-blog-21baa3a3dd6fd4ff",
+    "huggingface-daily-papers-0633613088e0edba",
+    "huggingface-daily-papers-1a97ad8157b3b185",
+    "huggingface-daily-papers-27d3f745f51e0b5f",
+    "huggingface-daily-papers-5242673c5efde558",
+    "huggingface-daily-papers-7e44965ec26a7e36",
+    "huggingface-daily-papers-8adcfceea96b6601",
+    "huggingface-daily-papers-9dccded95c260966",
+    "huggingface-daily-papers-9df7a52bf3e8f3da",
+    "huggingface-daily-papers-da253181f16adeae",
+    "huggingface-daily-papers-f44dc0e8cb3009f1"
   ],
   "entries": [
     {
@@ -5902,6 +5921,291 @@
         "month": 12,
         "day": 6,
         "time": "22:53",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-11687v1",
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.11687v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T18:53:35Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "18:53",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-11688v1",
+      "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.11688v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T18:54:03Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "18:54",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-11691v1",
+      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.11691v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T18:54:29Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "18:54",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-11704v1",
+      "title": "Data-Aware Inductive Miner (Extended Version)",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.11704v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T18:58:19Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "18:58",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-11710v1",
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.11710v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T18:59:22Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-11711v1",
+      "title": "Action Decision Models for Computer Use",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.11711v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T18:59:22Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-11716v1",
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.11716v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T18:59:56Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-11717v1",
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.11717v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T18:59:56Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-21baa3a3dd6fd4ff",
+      "title": "Post-quantum SSH on the Hub",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/ssh-post-quantum",
+      "sourcePublishedAt": {
+        "raw": "Tue, 08 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-0633613088e0edba",
+      "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.10531",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-1a97ad8157b3b185",
+      "title": "TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.10823",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-27d3f745f51e0b5f",
+      "title": "Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.10365",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-5242673c5efde558",
+      "title": "PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.10880",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-7e44965ec26a7e36",
+      "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.10424",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-8adcfceea96b6601",
+      "title": "VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.11034",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-9dccded95c260966",
+      "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.11222",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-9df7a52bf3e8f3da",
+      "title": "StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2611.40377",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-da253181f16adeae",
+      "title": "Nanolize Code with Agents",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.10354",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-f44dc0e8cb3009f1",
+      "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.11007",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "00:00",
         "timezone": "Z",
         "certainty": "complete"
       }

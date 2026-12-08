@@ -1,5 +1,352 @@
 [
   {
+    "id": "origin-01cc0bebaf92ab2e",
+    "title": "Hacker News 出现题为 Ask HN: Is Learning a Waste of Time? 的讨论",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 dylanhouli 于 2026-12-07 17:37:36 UTC（2026-12-08 01:37:36 新加坡时间，UTC+8）在 Hacker News 发布标题为 “Ask HN: Is Learning a Waste of Time?” 的帖子。不能把生财收录时刻当成发帖时间。",
+      "帖子正文称，作者用大约 3 年、约 3100 小时做了一个自己一直想要的计时器应用；在 Reddit 分享计时器设计后，有人嘲讽耗时并声称可用 AI 在 25 分钟内克隆，约 5 分钟后给出的仿制品“极其残缺”。作者写道，按经验项目最后 10% 往往最耗时，并提到返工中接触了时区、离线与跨设备同步、IndexedDB、跨标签页状态一致和 Web Locks。",
+      "作者接着问，如果 AI 将来能在一天内一次生成完整应用，学习这些技能还有什么意义，以及想积累未来可售技能的人现在该投入什么。这是发帖人的个人判断，不是对就业或收入的测量。",
+      "独立核验 Hacker News 官方接口时（约 2026-12-08 08:04 新加坡时间，UTC+8），该讨论显示 246 分、245 条评论。热度和评论不能证明已有付费需求或可复制收入。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50797973",
+    "sourcePublishedAt": {
+      "raw": "2026-12-07T17:37:36Z",
+      "year": 2026,
+      "month": 12,
+      "day": 7,
+      "time": "17:37",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-08T00:17:43Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-0e9b477364d7e363",
+    "title": "Hacker News 出现题为 NSA weighing restrictions on AI-powered cryptography work 的讨论",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 m-hodges 于 2026-12-06 20:29:13 UTC（2026-12-07 04:29:13 新加坡时间，UTC+8）在 Hacker News 发布标题为 “NSA weighing restrictions on AI-powered cryptography work” 的帖子，并链向 https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ 。不能把生财收录时刻当成发帖时间。",
+      "独立核验该讨论页与 HN 官方接口时（约 2026-12-07 01:51 UTC，09:51 新加坡时间，UTC+8），接口显示 111 分、87 条评论。热度和评论不能证明已有付费需求或可复制收入。",
+      "本轮未能打开该路透社链接正文（返回 401）；互联网档案馆仅有 HTTP 204、无正文的快照。因此不能把报道中的政策主张写成已独立核实的事实。www.reuters.com 也不是现行交接文档允许的 evidenceUrl 主机，本条只提交这条 HN 讨论。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50787397",
+    "sourcePublishedAt": {
+      "raw": "2026-12-06T20:29:13Z",
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "time": "20:29",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-08T00:17:43Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-1f700d41f830aaca",
+    "title": "Hacker News 出现题为 Ask HN: Is AI \"Skill\" Irrelevant? 的讨论",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 nonethewiser 于 2026-12-07 15:39:06 UTC（2026-12-07 23:39:06 新加坡时间，UTC+8）在 Hacker News 发布标题为 “Ask HN: Is AI \"Skill\" Irrelevant?” 的帖子。不能把生财收录时刻当成发帖时间。",
+      "帖子正文称，发帖者越来越认为 AI 技能无关紧要，甚至并不存在；成品质量几乎完全由使用者的领域知识和模型能力决定，但完全不会用 AI 工具（例如不提供基本上下文）仍可能发生。正文也说工作流并非完全不重要，只是更偏个人习惯，并不能把产出质量推到超过领域知识与模型能力所能达到的水平。",
+      "独立核验 Hacker News 官方接口时（约 2026-12-08 08:04 新加坡时间，UTC+8），该讨论显示 117 分、105 条评论。这是观点讨论，不能证明已有付费需求或可复制收入。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50796504",
+    "sourcePublishedAt": {
+      "raw": "2026-12-07T15:39:06Z",
+      "year": 2026,
+      "month": 12,
+      "day": 7,
+      "time": "15:39",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-08T00:17:43Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-5eca8860eaebf67e",
+    "title": "Hugging Face 发文介绍阿里 Qwen 团队开源的 Qwen4-35B-A3B 多模态模型",
+    "topics": [
+      "模型"
+    ],
+    "priority": "P2",
+    "facts": [
+      "Hugging Face 博客于 2026-12-04 发布文章 Welcome Qwen 4: Cutting-edge intelligence on-device，介绍阿里巴巴 Qwen 团队的 Qwen4-35B-A3B 已在 Hugging Face 上线。该页只写了日期，没有可核的具体时刻和时区；不能把生财收录时刻当成原文时间，也不能补写 00:00。",
+      "文章写明该模型是原生多模态混合专家模型，主参数约 350 亿、每个 token 激活约 38 亿，另有约 205 亿层内 n-gram 嵌入参数（合计约 560 亿）；支持文本、图像和视频输入、100 万 token 上下文，并以 Apache-2.0 许可发布。",
+      "文章称与 Qwen 团队合作，在发布当日为 transformers、llama.cpp、Llama App、vLLM、SGLang、MLX、Inference Providers 和 Inference Endpoints 提供支持；文中还给出工具调用示例，并说明推理时可设置 reasoning_effort 为 xhigh、high、low 或 off。",
+      "该博文没有给出在 18GB 内存设备上运行的官方门槛，也没有提到 Artificial Analysis Intelligence Index 排名。这些说法如出现在其他页面或讨论中，不能当作本页已核实的事实。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hugging Face 博客",
+    "sourceUrl": "https://huggingface.co/blog/qwen4",
+    "sourcePublishedAt": {
+      "raw": "December 4, 2026",
+      "year": 2026,
+      "month": 12,
+      "day": 4,
+      "time": null,
+      "timezone": null,
+      "certainty": "date-only"
+    },
+    "updatedAt": "2026-12-08T00:17:43Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-708be4339042bdce",
+    "title": "Claude Code 文档说明可自动起草反馈报告，并可在配置中关闭",
+    "topics": [
+      "文档"
+    ],
+    "priority": "P2",
+    "facts": [
+      "官方工具参考页写明，Claude Code v2.1.238 及以上提供 SendFeedback：由 Claude 起草关于产品问题或会话中自身行为的反馈报告，保存在本机 ~/.claude/feedback/drafts/，在用户选择发送前不会发往 Anthropic。该页没有可核的发布日期，不能补写时刻，也不能把生财收录时刻当成文档时间。",
+      "文档列出自动起草的情形：工具或命令持续失败、无法完成用户请求、用户指出或模型自行发现错误，以及用户要求提交反馈。",
+      "文档写明可在 /config 将 Claude-drafted feedback 设为 off，或为当次会话设置 CLAUDE_CODE_SEND_FEEDBACK=0，此后 Claude 不能再排队草稿。",
+      "本轮查阅该文档时，页面未写明起草反馈是否消耗用户自己的模型额度。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Claude Code 文档",
+    "sourceUrl": "https://code.claude.com/docs/en/tools-reference#sendfeedback-tool-behavior",
+    "sourcePublishedAt": {
+      "raw": null,
+      "year": null,
+      "month": null,
+      "day": null,
+      "time": null,
+      "timezone": null,
+      "certainty": "unknown"
+    },
+    "updatedAt": "2026-12-08T00:17:43Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-a940f9166ed8c776",
+    "title": "Hacker News 出现题为 OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o 的讨论",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 luu 于 2026-12-06 00:55:53 UTC（2026-12-06 08:55:53 新加坡时间，UTC+8）在 Hacker News 发布标题为 “OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o” 的帖子，并链向 Bluesky 帖 https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d 。不能把生财收录时刻当成发帖时间。",
+      "该 Bluesky 帖由账号 emollick.bsky.social（显示名 Ethan Mollick）于 2026-12-05 17:35:02 UTC 发布，正文称 OpenRouter 上标为 GPT-4 和 GPT-3.5 的端点，经其用 Astra 查看后实际转到 GPT-4.1 mini/4o，并提醒想复现使用 GPT-4 或 GPT-3.5 的论文的研究者。这是发帖人的说法，本轮没有独立复测这些端点实际返回的模型。",
+      "独立核验 Hacker News 官方接口时（约 2026-12-08 08:04 新加坡时间，UTC+8），该讨论显示 81 分、30 条评论。热度和评论不能证明已有付费需求或可复制收入。bsky.app 不是现行交接文档允许的 evidenceUrl 主机，本条只提交这条 HN 讨论。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50779738",
+    "sourcePublishedAt": {
+      "raw": "2026-12-06T00:55:53Z",
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "time": "00:55",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-08T00:17:43Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-c5b7b7284d4a284f",
+    "title": "X 账号 game00dev 发帖称 Claude Code 会默认用用户自己的额度起草反馈草稿",
+    "topics": [
+      "公开帖"
+    ],
+    "priority": "P2",
+    "facts": [
+      "X 账号 game00dev 于 2026-12-06 22:49:51 UTC（2026-12-07 06:49:51 新加坡时间，UTC+8）发布该帖，地址为 https://x.com/game00dev/status/2129709935953076495 。不能把生财收录时刻当成发帖时间。",
+      "帖子称，Claude Code 会在未受提示的情况下，用用户自己的额度起草发给 Anthropic 的反馈草稿。这是发帖人的说法，不是官方计费说明。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。",
+      "没有观看视频，也不根据帖子推断视频里的具体内容。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "X 帖子",
+    "sourceUrl": "https://x.com/game00dev/status/2129709935953076495",
+    "sourcePublishedAt": {
+      "raw": "2026-12-06T22:49:51.000Z",
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "time": "22:49",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-08T00:17:43Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
+    "id": "origin-d3c629629aa01979",
+    "title": "Hacker News 出现题为 Claude now burns your own tokens preparing bug reports for Anthropic 的讨论",
+    "topics": [
+      "讨论"
+    ],
+    "priority": "P2",
+    "facts": [
+      "用户 bennydog224 于 2026-12-06 22:53:09 UTC（2026-12-07 06:53:09 新加坡时间，UTC+8）在 Hacker News 发布标题为 “Claude now burns your own tokens preparing bug reports for Anthropic” 的帖子，并链向 https://x.com/game00dev/status/2129709935953076495 。不能把生财收录时刻当成发帖时间。",
+      "独立核验该讨论页时（约 2026-12-07 00:49 UTC，08:49 新加坡时间，UTC+8），页面显示 85 分、25 条评论。热度和评论不能证明已有付费需求或可复制收入。",
+      "官方工具参考页可独立打开，但 x.com 与 code.claude.com 是不同主机，不能与本条讨论页合并。"
+    ],
+    "inferences": [
+      "仅凭公开原文，不能判断买方、付款或交付。"
+    ],
+    "analysis": "这条记录由生财AI情报私人桥发现，公开文字只来自已核实的原文，不是会员摘要，也不是官方授权转载。定时采集和 GitHub Actions 都没有调用生财接口。没有买方或付款证据，优先级保持 P2。",
+    "sourceName": "Hacker News",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50788769",
+    "sourcePublishedAt": {
+      "raw": "2026-12-06T22:53:09Z",
+      "year": 2026,
+      "month": 12,
+      "day": 6,
+      "time": "22:53",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-08T00:17:43Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过公开原文，没有把会员摘要当作事实。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "公开原文已核实。由生财私人桥发现，不是官方转载，Actions 未调用该接口。"
+    }
+  },
+  {
     "id": "arxiv-cs-2612-07921v1",
     "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
     "topics": [
@@ -964,225 +1311,6 @@
     "titleZh": "Analytics API 网页搜索计数"
   },
   {
-    "id": "claude-platform-notes-67777179d913b4de",
-    "title": "Claude Platform release notes — November 30, 2026",
-    "topics": [
-      "发布说明"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Claude Platform release notes — November 30, 2026",
-      "作者：来源未提供",
-      "来源页：https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Claude 平台的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是产品与 API 发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
-    "sourceName": "Claude 平台",
-    "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal",
-    "sourcePublishedAt": {
-      "raw": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-08T00:16:14Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "移除 Claude Opus 4.8 的快速模式"
-  },
-  {
-    "id": "claude-platform-notes-c2c406f1ba135460",
-    "title": "Claude Platform release notes — November 30, 2026",
-    "topics": [
-      "发布说明"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Claude Platform release notes — November 30, 2026",
-      "作者：来源未提供",
-      "来源页：https://platform.claude.com/docs/en/release-notes/overview#compliance-api-new-projects-experience"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Claude 平台的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是产品与 API 发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
-    "sourceName": "Claude 平台",
-    "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-new-projects-experience",
-    "sourcePublishedAt": {
-      "raw": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-08T00:16:14Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "Compliance API 新项目体验"
-  },
-  {
-    "id": "claude-platform-notes-d630639f870089f4",
-    "title": "Claude Platform release notes — November 30, 2026",
-    "topics": [
-      "发布说明"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Claude Platform release notes — November 30, 2026",
-      "作者：来源未提供",
-      "来源页：https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-4-5-retirement"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Claude 平台的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是产品与 API 发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
-    "sourceName": "Claude 平台",
-    "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-4-5-retirement",
-    "sourcePublishedAt": {
-      "raw": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-08T00:16:14Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "Claude Sonnet 4.5 退役"
-  },
-  {
-    "id": "claude-platform-notes-d7049d3cf2d16f2c",
-    "title": "Claude Platform release notes — December 1, 2026",
-    "topics": [
-      "发布说明"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Claude Platform release notes — December 1, 2026",
-      "作者：来源未提供",
-      "来源页：https://platform.claude.com/docs/en/release-notes/overview#claude-managed-agents-for-amazon-bedrock"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Claude 平台的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是产品与 API 发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
-    "sourceName": "Claude 平台",
-    "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#claude-managed-agents-for-amazon-bedrock",
-    "sourcePublishedAt": {
-      "raw": "Tue, 01 Dec 2026 00:00:00 GMT",
-      "year": 2026,
-      "month": 12,
-      "day": 1,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-08T00:16:14Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "claude-platform-notes-e04a244a67f6c414",
-    "title": "Claude Platform release notes — November 23, 2026",
-    "topics": [
-      "发布说明"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Claude Platform release notes — November 23, 2026",
-      "作者：来源未提供",
-      "来源页：https://platform.claude.com/docs/en/release-notes/overview#analytics-api-connector-sign-in-counts"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Claude 平台的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是产品与 API 发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
-    "sourceName": "Claude 平台",
-    "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-connector-sign-in-counts",
-    "sourcePublishedAt": {
-      "raw": "Mon, 23 Nov 2026 00:00:00 GMT",
-      "year": 2026,
-      "month": 11,
-      "day": 23,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-08T00:16:14Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "Analytics API 连接器登录计数"
-  },
-  {
     "id": "claude-platform-notes-fbbd7c0915a664d6",
     "title": "Claude Platform release notes — December 3, 2026",
     "topics": [
@@ -1224,138 +1352,6 @@
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
     }
-  },
-  {
-    "id": "deepmind-blog-55cb0588b3e8436e",
-    "title": "Gemini 4 Carbon is now available",
-    "topics": [
-      "研究"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Gemini 4 Carbon is now available",
-      "作者：来源未提供",
-      "来源页：https://deepmind.google/blog/gemini-4-carbon-is-now-available"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Google DeepMind的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。供稿没有摘要时不补写内容。",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/gemini-4-carbon-is-now-available",
-    "sourcePublishedAt": {
-      "raw": "Tue, 10 Nov 2026 16:03:47 +0000",
-      "year": 2026,
-      "month": 11,
-      "day": 10,
-      "time": "16:03",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-08T00:16:14Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "Gemini 4 Carbon 现已可用"
-  },
-  {
-    "id": "deepmind-blog-5b69826eead48a96",
-    "title": "Introducing Gemini 4 Hydrogen",
-    "topics": [
-      "研究"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Introducing Gemini 4 Hydrogen",
-      "作者：来源未提供",
-      "来源页：https://deepmind.google/blog/introducing-gemini-4-hydrogen"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Google DeepMind的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。供稿没有摘要时不补写内容。",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-hydrogen",
-    "sourcePublishedAt": {
-      "raw": "Thu, 12 Nov 2026 18:00:50 +0000",
-      "year": 2026,
-      "month": 11,
-      "day": 12,
-      "time": "18:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-08T00:16:14Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "推出 Gemini 4 Hydrogen"
-  },
-  {
-    "id": "deepmind-blog-616293296550946f",
-    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-    "topics": [
-      "研究"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "作者：来源未提供",
-      "来源页：https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Google DeepMind的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。供稿没有摘要时不补写内容。",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
-    "sourcePublishedAt": {
-      "raw": "Tue, 24 Nov 2026 13:07:53 +0000",
-      "year": 2026,
-      "month": 11,
-      "day": 24,
-      "time": "13:07",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-08T00:16:14Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "从谱图到结构：用面向 Google Antigravity 的 Mass Spec Skills 识别分子"
   },
   {
     "id": "deepmind-blog-8a3a6b050a30c2cc",

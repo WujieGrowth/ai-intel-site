@@ -360,7 +360,15 @@
     "huggingface-daily-papers-91dbdd68f0e7c257",
     "huggingface-daily-papers-a882ab01aedd0b1c",
     "huggingface-daily-papers-afc410595dd90884",
-    "huggingface-daily-papers-ed4c9e6d9c212044"
+    "huggingface-daily-papers-ed4c9e6d9c212044",
+    "origin-01cc0bebaf92ab2e",
+    "origin-0e9b477364d7e363",
+    "origin-1f700d41f830aaca",
+    "origin-5eca8860eaebf67e",
+    "origin-708be4339042bdce",
+    "origin-a940f9166ed8c776",
+    "origin-c5b7b7284d4a284f",
+    "origin-d3c629629aa01979"
   ],
   "entries": [
     {
@@ -5774,6 +5782,126 @@
         "month": 12,
         "day": 4,
         "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-01cc0bebaf92ab2e",
+      "title": "Hacker News 出现题为 Ask HN: Is Learning a Waste of Time? 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50797973",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T17:37:36Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "17:37",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-0e9b477364d7e363",
+      "title": "Hacker News 出现题为 NSA weighing restrictions on AI-powered cryptography work 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50787397",
+      "sourcePublishedAt": {
+        "raw": "2026-12-06T20:29:13Z",
+        "year": 2026,
+        "month": 12,
+        "day": 6,
+        "time": "20:29",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-1f700d41f830aaca",
+      "title": "Hacker News 出现题为 Ask HN: Is AI \"Skill\" Irrelevant? 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50796504",
+      "sourcePublishedAt": {
+        "raw": "2026-12-07T15:39:06Z",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "time": "15:39",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-5eca8860eaebf67e",
+      "title": "Hugging Face 发文介绍阿里 Qwen 团队开源的 Qwen4-35B-A3B 多模态模型",
+      "sourceName": "Hugging Face 博客",
+      "sourceUrl": "https://huggingface.co/blog/qwen4",
+      "sourcePublishedAt": {
+        "raw": "December 4, 2026",
+        "year": 2026,
+        "month": 12,
+        "day": 4,
+        "time": null,
+        "timezone": null,
+        "certainty": "date-only"
+      }
+    },
+    {
+      "id": "origin-708be4339042bdce",
+      "title": "Claude Code 文档说明可自动起草反馈报告，并可在配置中关闭",
+      "sourceName": "Claude Code 文档",
+      "sourceUrl": "https://code.claude.com/docs/en/tools-reference#sendfeedback-tool-behavior",
+      "sourcePublishedAt": {
+        "raw": null,
+        "year": null,
+        "month": null,
+        "day": null,
+        "time": null,
+        "timezone": null,
+        "certainty": "unknown"
+      }
+    },
+    {
+      "id": "origin-a940f9166ed8c776",
+      "title": "Hacker News 出现题为 OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50779738",
+      "sourcePublishedAt": {
+        "raw": "2026-12-06T00:55:53Z",
+        "year": 2026,
+        "month": 12,
+        "day": 6,
+        "time": "00:55",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-c5b7b7284d4a284f",
+      "title": "X 账号 game00dev 发帖称 Claude Code 会默认用用户自己的额度起草反馈草稿",
+      "sourceName": "X 帖子",
+      "sourceUrl": "https://x.com/game00dev/status/2129709935953076495",
+      "sourcePublishedAt": {
+        "raw": "2026-12-06T22:49:51.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 6,
+        "time": "22:49",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "origin-d3c629629aa01979",
+      "title": "Hacker News 出现题为 Claude now burns your own tokens preparing bug reports for Anthropic 的讨论",
+      "sourceName": "Hacker News",
+      "sourceUrl": "https://news.ycombinator.com/item?id=50788769",
+      "sourcePublishedAt": {
+        "raw": "2026-12-06T22:53:09Z",
+        "year": 2026,
+        "month": 12,
+        "day": 6,
+        "time": "22:53",
         "timezone": "Z",
         "certainty": "complete"
       }

@@ -387,7 +387,35 @@
     "huggingface-daily-papers-9dccded95c260966",
     "huggingface-daily-papers-9df7a52bf3e8f3da",
     "huggingface-daily-papers-da253181f16adeae",
-    "huggingface-daily-papers-f44dc0e8cb3009f1"
+    "huggingface-daily-papers-f44dc0e8cb3009f1",
+    "arxiv-cs-2612-13657v1",
+    "arxiv-cs-2612-13658v1",
+    "arxiv-cs-2612-13660v1",
+    "arxiv-cs-2612-13667v1",
+    "arxiv-cs-2612-13673v1",
+    "arxiv-cs-2612-13675v1",
+    "arxiv-cs-2612-13678v1",
+    "arxiv-cs-2612-13684v1",
+    "claude-code-changelog-47957c204aa612ca",
+    "claude-platform-notes-3f46dba3eedcec92",
+    "claude-platform-notes-ebc6f12546ec1128",
+    "claude-platform-notes-f355871896e5f836",
+    "deepmind-blog-d8b919d25b6982d0",
+    "huggingface-blog-4816f202c85eefc0",
+    "huggingface-daily-papers-062e67b158215a23",
+    "huggingface-daily-papers-41dec3d4d9ce78b6",
+    "huggingface-daily-papers-59dbd0bbbeb5ae98",
+    "huggingface-daily-papers-611138ab7bf8ae79",
+    "huggingface-daily-papers-7e8ccb6cc6f72d87",
+    "huggingface-daily-papers-8f45d5a19c19d3d2",
+    "huggingface-daily-papers-9d874ddba81c3bbf",
+    "huggingface-daily-papers-b25acff5a3837548",
+    "huggingface-daily-papers-da48207bdce5b059",
+    "huggingface-daily-papers-f8a0d00ff9debd6b",
+    "nvidia-tech-blog-4be7f359805b1b5a",
+    "nvidia-tech-blog-515ad748ff1bd072",
+    "openai-news-9d9823e93f22dcd6",
+    "openai-news-ed1489c8631c87b3"
   ],
   "entries": [
     {
@@ -6206,6 +6234,426 @@
         "month": 12,
         "day": 7,
         "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-13657v1",
+      "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.13657v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T18:38:55Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "18:38",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-13658v1",
+      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.13658v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T18:40:24Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "18:40",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-13660v1",
+      "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.13660v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T18:41:26Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "18:41",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-13667v1",
+      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.13667v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T18:46:57Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "18:46",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-13673v1",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.13673v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T18:53:15Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "18:53",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-13675v1",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.13675v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T18:54:25Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "18:54",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-13678v1",
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.13678v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T18:55:21Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "18:55",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-13684v1",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.13684v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T18:56:50Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "18:56",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-code-changelog-47957c204aa612ca",
+      "title": "2.1.340",
+      "sourceName": "Claude Code",
+      "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-340",
+      "sourcePublishedAt": {
+        "raw": "Tue, 08 Dec 2026 22:10:59 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "22:10",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-3f46dba3eedcec92",
+      "title": "Claude Platform release notes — December 8, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#centralized-management",
+      "sourcePublishedAt": {
+        "raw": "Tue, 08 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-ebc6f12546ec1128",
+      "title": "Claude Platform release notes — December 8, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#compliance-organization-activity-copies",
+      "sourcePublishedAt": {
+        "raw": "Tue, 08 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-f355871896e5f836",
+      "title": "Claude Platform release notes — December 8, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#managed-agents-workload-authorization-grants",
+      "sourcePublishedAt": {
+        "raw": "Tue, 08 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "deepmind-blog-d8b919d25b6982d0",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "sourcePublishedAt": {
+        "raw": "Tue, 08 Dec 2026 14:20:38 +0000",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "14:20",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-4816f202c85eefc0",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "sourceName": "Hugging Face 社区",
+      "sourceUrl": "https://huggingface.co/blog/allenai/specter3",
+      "sourcePublishedAt": {
+        "raw": "Tue, 08 Dec 2026 20:06:21 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "20:06",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-062e67b158215a23",
+      "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.12225",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-41dec3d4d9ce78b6",
+      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.12838",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-59dbd0bbbeb5ae98",
+      "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.12434",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-611138ab7bf8ae79",
+      "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.13005",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-7e8ccb6cc6f72d87",
+      "title": "JanusWorld: Your World Generator is Also a World Memorizer",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.13205",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-8f45d5a19c19d3d2",
+      "title": "Improving Hybrid Attention for Efficient Autoregressive Video Generation",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.13428",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-9d874ddba81c3bbf",
+      "title": "What Memory Do World Models Need?",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.13504",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-b25acff5a3837548",
+      "title": "Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.13303",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-da48207bdce5b059",
+      "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.12517",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-f8a0d00ff9debd6b",
+      "title": "UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.12298",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nvidia-tech-blog-4be7f359805b1b5a",
+      "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "sourceName": "NVIDIA",
+      "sourceUrl": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T18:23:01Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "18:23",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nvidia-tech-blog-515ad748ff1bd072",
+      "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+      "sourceName": "NVIDIA",
+      "sourceUrl": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell",
+      "sourcePublishedAt": {
+        "raw": "2026-12-08T15:33:42Z",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "15:33",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-9d9823e93f22dcd6",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/millennium-expands-openai-access",
+      "sourcePublishedAt": {
+        "raw": "Tue, 08 Dec 2026 05:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "05:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-ed1489c8631c87b3",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai",
+      "sourcePublishedAt": {
+        "raw": "Tue, 08 Dec 2026 18:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "18:00",
         "timezone": "Z",
         "certainty": "complete"
       }

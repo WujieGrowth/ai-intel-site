@@ -1,33 +1,33 @@
 [
   {
-    "id": "arxiv-cs-2612-13657v1",
-    "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
+    "id": "arxiv-cs-2612-15449v1",
+    "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
     "topics": [
       "预印本",
       "机器学习"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
-      "作者：Yong Sheng Koay、Thorsten Glüsenkamp、Stefano Moretti、Prashant Singh",
-      "来源页：https://arxiv.org/abs/2612.13657v1"
+      "标题：Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+      "作者：Md Mizanur Rahaman Nayan、Azad J Naeemi",
+      "来源页：https://arxiv.org/abs/2612.15449v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.13657v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.15449v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-08T18:38:55Z",
+      "raw": "2026-12-09T18:43:20Z",
       "year": 2026,
       "month": 12,
-      "day": 8,
-      "time": "18:38",
+      "day": 9,
+      "time": "18:43",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -44,34 +44,35 @@
     }
   },
   {
-    "id": "arxiv-cs-2612-13658v1",
-    "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+    "id": "arxiv-cs-2612-15466v1",
+    "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
     "topics": [
       "预印本",
-      "语言"
+      "人工智能",
+      "机器学习"
     ],
     "priority": "P2",
     "facts": [
-      "标题：A standardized schema for automated meta-analysis of white-matter tracts literature",
-      "作者：Stephen Kiilu、Kimberly L. Ray、Austin J. Leigh、Franco Pestilli",
-      "来源页：https://arxiv.org/abs/2612.13658v1"
+      "标题：Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+      "作者：Hongzhou Lin、Mikhail Belkin",
+      "来源页：https://arxiv.org/abs/2612.15466v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.13658v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.15466v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-08T18:40:24Z",
+      "raw": "2026-12-09T18:50:10Z",
       "year": 2026,
       "month": 12,
-      "day": 8,
-      "time": "18:40",
+      "day": 9,
+      "time": "18:50",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -88,34 +89,34 @@
     }
   },
   {
-    "id": "arxiv-cs-2612-13660v1",
-    "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+    "id": "arxiv-cs-2612-15467v1",
+    "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
     "topics": [
       "预印本",
       "机器学习"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Why Does Deep Learning Generalize? Coherent Fitting",
-      "作者：Takuo Hamaguchi",
-      "来源页：https://arxiv.org/abs/2612.13660v1"
+      "标题：MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+      "作者：Yongjun He、Boran Han、Annan Yu、Yu Huang、Xiyuan Zhang、Bernie Wang、Shuai Zhang",
+      "来源页：https://arxiv.org/abs/2612.15467v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.13660v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.15467v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-08T18:41:26Z",
+      "raw": "2026-12-09T18:50:22Z",
       "year": 2026,
       "month": 12,
-      "day": 8,
-      "time": "18:41",
+      "day": 9,
+      "time": "18:50",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -132,35 +133,34 @@
     }
   },
   {
-    "id": "arxiv-cs-2612-13667v1",
-    "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+    "id": "arxiv-cs-2612-15470v1",
+    "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
     "topics": [
       "预印本",
-      "机器学习",
-      "语言"
+      "机器学习"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
-      "作者：Mina Mikhael",
-      "来源页：https://arxiv.org/abs/2612.13667v1"
+      "标题：Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "作者：Xvyuan Liu、Honglin Zhang、Zhiheng Zheng、Zhaolu Wang、Zhuohang Li、Jingbo Xu、Yuwei Du、Jianjie Fang",
+      "来源页：https://arxiv.org/abs/2612.15470v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.13667v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.15470v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-08T18:46:57Z",
+      "raw": "2026-12-09T18:51:44Z",
       "year": 2026,
       "month": 12,
-      "day": 8,
-      "time": "18:46",
+      "day": 9,
+      "time": "18:51",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -177,8 +177,141 @@
     }
   },
   {
-    "id": "arxiv-cs-2612-13673v1",
-    "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+    "id": "arxiv-cs-2612-15475v1",
+    "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+    "topics": [
+      "预印本",
+      "人工智能"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+      "作者：Nidhal Jegham、Chan Young Koh、Boris Gamazaychikov、Sasha Luccioni",
+      "来源页：https://arxiv.org/abs/2612.15475v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.15475v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-09T18:54:52Z",
+      "year": 2026,
+      "month": 12,
+      "day": 9,
+      "time": "18:54",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-10T11:59:05Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-15487v1",
+    "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+    "topics": [
+      "预印本",
+      "人工智能"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "作者：Congrong Xu、Siyuan Bian、Jun Gao",
+      "来源页：https://arxiv.org/abs/2612.15487v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.15487v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-09T18:58:34Z",
+      "year": 2026,
+      "month": 12,
+      "day": 9,
+      "time": "18:58",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-10T11:59:05Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-15488v1",
+    "title": "On the science of autonomous research and discovery I",
+    "topics": [
+      "预印本",
+      "人工智能",
+      "机器学习"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：On the science of autonomous research and discovery I",
+      "作者：Tianze Jiang、Dayal Singh Kalra、Dhruva Karkada、Ethan Lake、Noam Levi、Boris Shigida、Sanae Lotfi、Andrey Gromov",
+      "来源页：https://arxiv.org/abs/2612.15488v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.15488v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-09T18:59:03Z",
+      "year": 2026,
+      "month": 12,
+      "day": 9,
+      "time": "18:59",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-10T11:59:05Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-15491v1",
+    "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
     "topics": [
       "预印本",
       "机器学习",
@@ -187,159 +320,26 @@
     ],
     "priority": "P2",
     "facts": [
-      "标题：Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
-      "作者：Laurentiu-Georgian Vasilescu、Ritvik Gupta、Pavlos Andreadis",
-      "来源页：https://arxiv.org/abs/2612.13673v1"
+      "标题：Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "作者：Yunjae Won、Hyeonbin Hwang、Minjoon Seo、Seong Joon Oh",
+      "来源页：https://arxiv.org/abs/2612.15491v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.13673v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.15491v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-08T18:53:15Z",
+      "raw": "2026-12-09T18:59:52Z",
       "year": 2026,
       "month": 12,
-      "day": 8,
-      "time": "18:53",
+      "day": 9,
+      "time": "18:59",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "arxiv-cs-2612-13675v1",
-    "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-    "topics": [
-      "预印本",
-      "人工智能"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-      "作者：Yaoyin Zhang、Chongjun Tu、Zhibo Wang、Wei Cheng、Shuang Li、Difan Zou、Gang Yu",
-      "来源页：https://arxiv.org/abs/2612.13675v1"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
-    "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.13675v1",
-    "sourcePublishedAt": {
-      "raw": "2026-12-08T18:54:25Z",
-      "year": 2026,
-      "month": 12,
-      "day": 8,
-      "time": "18:54",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-09T08:30:40Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "arxiv-cs-2612-13678v1",
-    "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
-    "topics": [
-      "预印本",
-      "人工智能"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
-      "作者：Niladri Shekhar Dutt、Hyeonho Jeong、Niloy J. Mitra、Jakub Fiser",
-      "来源页：https://arxiv.org/abs/2612.13678v1"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
-    "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.13678v1",
-    "sourcePublishedAt": {
-      "raw": "2026-12-08T18:55:21Z",
-      "year": 2026,
-      "month": 12,
-      "day": 8,
-      "time": "18:55",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-09T08:30:40Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "arxiv-cs-2612-13684v1",
-    "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-    "topics": [
-      "预印本",
-      "语言",
-      "人工智能"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-      "作者：Jiaqi Li、Yutong Bian、Yanglin Zhang、Zihao Wang、Wancheng Niu、Luoyuan Zhang、Junjie Ma、Yingda Shen",
-      "来源页：https://arxiv.org/abs/2612.13684v1"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
-    "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.13684v1",
-    "sourcePublishedAt": {
-      "raw": "2026-12-08T18:56:50Z",
-      "year": 2026,
-      "month": 12,
-      "day": 8,
-      "time": "18:56",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -382,7 +382,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -425,7 +425,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -469,7 +469,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -512,7 +512,50 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "claude-code-changelog-6f001930bb4534d7",
+    "title": "2.1.341",
+    "topics": [
+      "发布说明"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：2.1.341",
+      "作者：来源未提供",
+      "来源页：https://code.claude.com/docs/en/changelog#2-1-341"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是Claude Code的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Claude Code 的工具发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
+    "sourceName": "Claude Code",
+    "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-341",
+    "sourcePublishedAt": {
+      "raw": "Thu, 10 Dec 2026 00:09:49 GMT",
+      "year": 2026,
+      "month": 12,
+      "day": 10,
+      "time": "00:09",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -555,7 +598,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -599,7 +642,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -643,7 +686,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -686,7 +729,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -729,7 +772,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -746,121 +789,33 @@
     }
   },
   {
-    "id": "claude-code-changelog-e5334619574cec12",
-    "title": "2.1.330",
+    "id": "claude-platform-notes-31972ba53e0dd791",
+    "title": "Claude Platform release notes — December 9, 2026",
     "topics": [
       "发布说明"
     ],
     "priority": "P2",
     "facts": [
-      "标题：2.1.330",
+      "标题：Claude Platform release notes — December 9, 2026",
       "作者：来源未提供",
-      "来源页：https://code.claude.com/docs/en/changelog#2-1-330"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Claude Code的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Claude Code 的工具发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
-    "sourceName": "Claude Code",
-    "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-330",
-    "sourcePublishedAt": {
-      "raw": "Fri, 20 Nov 2026 22:38:51 GMT",
-      "year": 2026,
-      "month": 11,
-      "day": 20,
-      "time": "22:38",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-09T08:30:40Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "Claude Code 版本 2.1.330"
-  },
-  {
-    "id": "claude-platform-notes-001b0c96563ccb2e",
-    "title": "Claude Platform release notes — November 30, 2026",
-    "topics": [
-      "发布说明"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Claude Platform release notes — November 30, 2026",
-      "作者：来源未提供",
-      "来源页：https://platform.claude.com/docs/en/release-notes/overview#analytics-api-new-projects-experience"
+      "来源页：https://platform.claude.com/docs/en/release-notes/overview#admin-api-ip-allowlist"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是Claude 平台的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是产品与 API 发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
     "sourceName": "Claude 平台",
-    "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-new-projects-experience",
+    "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#admin-api-ip-allowlist",
     "sourcePublishedAt": {
-      "raw": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "00:00",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-09T08:30:40Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "Analytics API 新项目体验"
-  },
-  {
-    "id": "claude-platform-notes-1a452f0a1123426f",
-    "title": "Claude Platform release notes — December 4, 2026",
-    "topics": [
-      "发布说明"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Claude Platform release notes — December 4, 2026",
-      "作者：来源未提供",
-      "来源页：https://platform.claude.com/docs/en/release-notes/overview#inference-hooks-file-checks"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Claude 平台的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是产品与 API 发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
-    "sourceName": "Claude 平台",
-    "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#inference-hooks-file-checks",
-    "sourcePublishedAt": {
-      "raw": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "raw": "Wed, 09 Dec 2026 00:00:00 GMT",
       "year": 2026,
       "month": 12,
-      "day": 4,
+      "day": 9,
       "time": "00:00",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -877,33 +832,33 @@
     }
   },
   {
-    "id": "claude-platform-notes-3f46dba3eedcec92",
-    "title": "Claude Platform release notes — December 8, 2026",
+    "id": "claude-platform-notes-43a42dc5a242a8bd",
+    "title": "Claude Platform release notes — December 9, 2026",
     "topics": [
       "发布说明"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Claude Platform release notes — December 8, 2026",
+      "标题：Claude Platform release notes — December 9, 2026",
       "作者：来源未提供",
-      "来源页：https://platform.claude.com/docs/en/release-notes/overview#centralized-management"
+      "来源页：https://platform.claude.com/docs/en/release-notes/overview#self-hosted-pause-an-agent"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是Claude 平台的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是产品与 API 发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
     "sourceName": "Claude 平台",
-    "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#centralized-management",
+    "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#self-hosted-pause-an-agent",
     "sourcePublishedAt": {
-      "raw": "Tue, 08 Dec 2026 00:00:00 GMT",
+      "raw": "Wed, 09 Dec 2026 00:00:00 GMT",
       "year": 2026,
       "month": 12,
-      "day": 8,
+      "day": 9,
       "time": "00:00",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -920,33 +875,33 @@
     }
   },
   {
-    "id": "claude-platform-notes-67777179d913b4de",
-    "title": "Claude Platform release notes — November 30, 2026",
+    "id": "claude-platform-notes-4d96ce576dbf9298",
+    "title": "Claude Platform release notes — December 9, 2026",
     "topics": [
       "发布说明"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Claude Platform release notes — November 30, 2026",
+      "标题：Claude Platform release notes — December 9, 2026",
       "作者：来源未提供",
-      "来源页：https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal"
+      "来源页：https://platform.claude.com/docs/en/release-notes/overview#async-tools"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是Claude 平台的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是产品与 API 发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
     "sourceName": "Claude 平台",
-    "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal",
+    "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#async-tools",
     "sourcePublishedAt": {
-      "raw": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "raw": "Wed, 09 Dec 2026 00:00:00 GMT",
       "year": 2026,
-      "month": 11,
-      "day": 30,
+      "month": 12,
+      "day": 9,
       "time": "00:00",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -960,37 +915,79 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "移除 Claude Opus 4.8 的快速模式"
+    }
   },
   {
-    "id": "claude-platform-notes-ebc6f12546ec1128",
-    "title": "Claude Platform release notes — December 8, 2026",
+    "id": "claude-platform-notes-6841a3ee802dd63a",
+    "title": "Claude Platform release notes — December 9, 2026",
     "topics": [
       "发布说明"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Claude Platform release notes — December 8, 2026",
+      "标题：Claude Platform release notes — December 9, 2026",
       "作者：来源未提供",
-      "来源页：https://platform.claude.com/docs/en/release-notes/overview#compliance-organization-activity-copies"
+      "来源页：https://platform.claude.com/docs/en/release-notes/overview#compliance-api-sensitivity-labels"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是Claude 平台的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是产品与 API 发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
     "sourceName": "Claude 平台",
-    "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#compliance-organization-activity-copies",
+    "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-sensitivity-labels",
     "sourcePublishedAt": {
-      "raw": "Tue, 08 Dec 2026 00:00:00 GMT",
+      "raw": "Wed, 09 Dec 2026 00:00:00 GMT",
       "year": 2026,
       "month": 12,
-      "day": 8,
+      "day": 9,
       "time": "00:00",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "claude-platform-notes-848116ac0ba18b39",
+    "title": "Claude Platform release notes — December 9, 2026",
+    "topics": [
+      "发布说明"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Claude Platform release notes — December 9, 2026",
+      "作者：来源未提供",
+      "来源页：https://platform.claude.com/docs/en/release-notes/overview#compliance-api-connector-requests"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是Claude 平台的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是产品与 API 发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
+    "sourceName": "Claude 平台",
+    "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-connector-requests",
+    "sourcePublishedAt": {
+      "raw": "Wed, 09 Dec 2026 00:00:00 GMT",
+      "year": 2026,
+      "month": 12,
+      "day": 9,
+      "time": "00:00",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1033,7 +1030,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1076,7 +1073,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1091,50 +1088,6 @@
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
     }
-  },
-  {
-    "id": "huggingface-blog-10d2162787d225eb",
-    "title": "State of Open Source on Hugging Face: Fall 2026",
-    "topics": [
-      "模型"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：State of Open Source on Hugging Face: Fall 2026",
-      "作者：来源未提供",
-      "来源页：https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Hugging Face的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保存标题、时间和官方链接。",
-    "sourceName": "Hugging Face",
-    "sourceUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-    "sourcePublishedAt": {
-      "raw": "Mon, 30 Nov 2026 22:15:02 GMT",
-      "year": 2026,
-      "month": 11,
-      "day": 30,
-      "time": "22:15",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-09T08:30:40Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "Hugging Face 开源现状：2026 年秋季"
   },
   {
     "id": "mistral-news-1ccb733e36ad74d3",
@@ -1163,7 +1116,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1206,7 +1159,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1249,7 +1202,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1267,33 +1220,33 @@
     "titleZh": "第二届半导体可追溯性与来源研讨会"
   },
   {
-    "id": "nist-it-https-www-nist-gov-node-1924571",
-    "title": "NIST CSF 2.0 Semiconductor Manufacturing Profile: Revised Draft",
+    "id": "nist-it-https-www-nist-gov-node-1924066",
+    "title": "NIST CSF 2.0 Semiconductor Manufacturing Profile Kick-Off Webinar",
     "topics": [
       "标准"
     ],
     "priority": "P2",
     "facts": [
-      "标题：NIST CSF 2.0 Semiconductor Manufacturing Profile: Revised Draft",
+      "标题：NIST CSF 2.0 Semiconductor Manufacturing Profile Kick-Off Webinar",
       "作者：来源未提供",
-      "来源页：https://www.nist.gov/news-events/news/2026/12/nist-csf-20-semiconductor-manufacturing-profile-revised-draft"
+      "来源页：https://www.nist.gov/news-events/events/2026/12/nist-csf-20-semiconductor-manufacturing-profile-kick-webinar"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是NIST的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。条目标题链到 NIST。由美国联邦政府雇员完成的作品通常属于公有领域。",
     "sourceName": "NIST",
-    "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-csf-20-semiconductor-manufacturing-profile-revised-draft",
+    "sourceUrl": "https://www.nist.gov/news-events/events/2026/12/nist-csf-20-semiconductor-manufacturing-profile-kick-webinar",
     "sourcePublishedAt": {
-      "raw": "Wed, 02 Dec 2026 12:00:00 +0000",
+      "raw": "Thu, 10 Dec 2026 12:00:00 -0500",
       "year": 2026,
       "month": 12,
-      "day": 2,
-      "time": "12:00",
+      "day": 10,
+      "time": "17:00",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1307,7 +1260,8 @@
     "publication": {
       "confirmed": true,
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
+    },
+    "titleZh": "NIST CSF 2.0 半导体制造 Profile 启动网络研讨会"
   },
   {
     "id": "nvidia-tech-blog-4be7f359805b1b5a",
@@ -1336,7 +1290,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1379,7 +1333,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1396,33 +1350,33 @@
     }
   },
   {
-    "id": "openai-news-9d9823e93f22dcd6",
-    "title": "Millennium expands access to OpenAI models and expertise",
+    "id": "openai-news-8e6b1c07d0ac437b",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
     "topics": [
       "新闻"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Millennium expands access to OpenAI models and expertise",
+      "标题：How Mazda and OpenAI are rethinking automotive design with Astra",
       "作者：来源未提供",
-      "来源页：https://openai.com/index/millennium-expands-openai-access"
+      "来源页：https://openai.com/index/mazda-openai-automotive-design-astra"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是OpenAI的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载全文的许可。只保存标题、时间和官方链接。",
     "sourceName": "OpenAI",
-    "sourceUrl": "https://openai.com/index/millennium-expands-openai-access",
+    "sourceUrl": "https://openai.com/index/mazda-openai-automotive-design-astra",
     "sourcePublishedAt": {
-      "raw": "Tue, 08 Dec 2026 05:00:00 GMT",
+      "raw": "Wed, 09 Dec 2026 16:00:00 GMT",
       "year": 2026,
       "month": 12,
-      "day": 8,
-      "time": "05:00",
+      "day": 9,
+      "time": "16:00",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-09T08:30:40Z",
+    "updatedAt": "2026-12-10T11:59:05Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1439,29 +1393,73 @@
     }
   },
   {
-    "id": "openai-news-ed1489c8631c87b3",
-    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "id": "openai-news-9aaa3714ce73d712",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
     "topics": [
       "新闻"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Scaling a coordinated response to critical vulnerabilities",
+      "标题：OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
       "作者：来源未提供",
-      "来源页：https://openai.com/index/vulnerability-response-with-ai"
+      "来源页：https://openai.com/index/violence-interventions-in-chatgpt"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是OpenAI的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载全文的许可。只保存标题、时间和官方链接。",
     "sourceName": "OpenAI",
-    "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai",
+    "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt",
     "sourcePublishedAt": {
-      "raw": "Tue, 08 Dec 2026 18:00:00 GMT",
+      "raw": "Wed, 09 Dec 2026 18:00:00 GMT",
       "year": 2026,
       "month": 12,
-      "day": 8,
+      "day": 9,
       "time": "18:00",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-10T11:59:05Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "huggingface-blog-10d2162787d225eb",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "titleZh": "Hugging Face 开源现状：2026 年秋季",
+    "topics": [
+      "模型"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：State of Open Source on Hugging Face: Fall 2026",
+      "作者：来源未提供",
+      "来源页：https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是Hugging Face的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保存标题、时间和官方链接。",
+    "sourceName": "Hugging Face",
+    "sourceUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "sourcePublishedAt": {
+      "raw": "Mon, 30 Nov 2026 22:15:02 GMT",
+      "year": 2026,
+      "month": 11,
+      "day": 30,
+      "time": "22:15",
       "timezone": "Z",
       "certainty": "complete"
     },

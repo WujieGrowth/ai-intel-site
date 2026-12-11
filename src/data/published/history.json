@@ -451,7 +451,40 @@
     "huggingface-daily-papers-f2a99213ecef7159",
     "openai-news-8e6b1c07d0ac437b",
     "openai-news-9aaa3714ce73d712",
-    "openai-news-d07834eb3d561c92"
+    "openai-news-d07834eb3d561c92",
+    "arxiv-cs-2612-17322v1",
+    "arxiv-cs-2612-17324v1",
+    "arxiv-cs-2612-17326v1",
+    "arxiv-cs-2612-17333v1",
+    "arxiv-cs-2612-17336v1",
+    "arxiv-cs-2612-17340v1",
+    "arxiv-cs-2612-17344v1",
+    "arxiv-cs-2612-17347v1",
+    "claude-code-changelog-b37182a91565ecbb",
+    "claude-platform-notes-ccf4fccbb8adff2d",
+    "claude-platform-notes-d1ff275a78e746f1",
+    "deepmind-blog-a66c1182f9780ed0",
+    "deepmind-blog-f3b98ebd5cc3efb0",
+    "huggingface-blog-33270ab39ee3c0db",
+    "huggingface-blog-361e2de483d07cc4",
+    "huggingface-blog-413991a54afca56a",
+    "huggingface-blog-5232e4b68b587092",
+    "huggingface-blog-cfa192dac0f252fe",
+    "huggingface-blog-e139230d88f71be2",
+    "huggingface-daily-papers-11a210799d35dc72",
+    "huggingface-daily-papers-2a97e7df60274b39",
+    "huggingface-daily-papers-352262881df0ff7e",
+    "huggingface-daily-papers-3e79fc3c6de21e59",
+    "huggingface-daily-papers-41927271c5ed3c2f",
+    "huggingface-daily-papers-602fbfcb0d84978e",
+    "huggingface-daily-papers-7ceb2c220a1fd0c5",
+    "huggingface-daily-papers-91d968ec4261e7a8",
+    "huggingface-daily-papers-e252b5e7f9423d8a",
+    "huggingface-daily-papers-f8478abd96768eb9",
+    "nist-it-https-www-nist-gov-node-1924801",
+    "openai-news-4009cd96dd729370",
+    "openai-news-41662e5aecd5b067",
+    "openai-news-cf030aa2cfc26279"
   ],
   "entries": [
     {
@@ -7230,6 +7263,501 @@
         "month": 12,
         "day": 9,
         "time": "09:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-17322v1",
+      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17322v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-10T18:58:23Z",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "18:58",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-17324v1",
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17324v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-10T18:58:45Z",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "18:58",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-17326v1",
+      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17326v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-10T18:58:48Z",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "18:58",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-17333v1",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17333v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-10T18:59:30Z",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-17336v1",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17336v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-10T18:59:33Z",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-17340v1",
+      "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17340v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-10T18:59:51Z",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-17344v1",
+      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17344v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-10T18:59:55Z",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-17347v1",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17347v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-10T18:59:59Z",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-code-changelog-b37182a91565ecbb",
+      "title": "2.1.345",
+      "sourceName": "Claude Code",
+      "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-345",
+      "sourcePublishedAt": {
+        "raw": "Thu, 10 Dec 2026 22:11:56 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "22:11",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-ccf4fccbb8adff2d",
+      "title": "Claude Platform release notes — December 10, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-message-batch-spans",
+      "sourcePublishedAt": {
+        "raw": "Thu, 10 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-d1ff275a78e746f1",
+      "title": "Claude Platform release notes — December 10, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#admin-api-project-tags",
+      "sourcePublishedAt": {
+        "raw": "Thu, 10 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "deepmind-blog-a66c1182f9780ed0",
+      "title": "Accurate, robust transcription for real-world audio",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+      "sourcePublishedAt": {
+        "raw": "Thu, 10 Dec 2026 17:06:40 +0000",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "17:06",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "deepmind-blog-f3b98ebd5cc3efb0",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+      "sourcePublishedAt": {
+        "raw": "Thu, 10 Dec 2026 13:59:25 +0000",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "13:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-33270ab39ee3c0db",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "sourceName": "Hugging Face 社区",
+      "sourceUrl": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "sourcePublishedAt": {
+        "raw": "Thu, 10 Dec 2026 15:05:52 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "15:05",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-361e2de483d07cc4",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "sourcePublishedAt": {
+        "raw": "Thu, 10 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-413991a54afca56a",
+      "title": "The Open Data Behind Nemotron Models",
+      "sourceName": "Hugging Face 社区",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "sourcePublishedAt": {
+        "raw": "Thu, 10 Dec 2026 19:15:09 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "19:15",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-5232e4b68b587092",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/hf-s3ream",
+      "sourcePublishedAt": {
+        "raw": "Fri, 11 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-cfa192dac0f252fe",
+      "title": "Phonon TTS now speaks 15 languages",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/phonon-15-languages",
+      "sourcePublishedAt": {
+        "raw": "Thu, 10 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-e139230d88f71be2",
+      "title": "Accelerating Color’s beta development with open models",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/color-speech",
+      "sourcePublishedAt": {
+        "raw": "Thu, 10 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-11a210799d35dc72",
+      "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.16118",
+      "sourcePublishedAt": {
+        "raw": "2026-12-10T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-2a97e7df60274b39",
+      "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.16694",
+      "sourcePublishedAt": {
+        "raw": "2026-12-10T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-352262881df0ff7e",
+      "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.16310",
+      "sourcePublishedAt": {
+        "raw": "2026-12-10T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-3e79fc3c6de21e59",
+      "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.16400",
+      "sourcePublishedAt": {
+        "raw": "2026-12-10T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-41927271c5ed3c2f",
+      "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.16321",
+      "sourcePublishedAt": {
+        "raw": "2026-12-10T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-602fbfcb0d84978e",
+      "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.16851",
+      "sourcePublishedAt": {
+        "raw": "2026-12-10T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-7ceb2c220a1fd0c5",
+      "title": "Flow Model Post-Training as Representation Distribution Matching",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.16508",
+      "sourcePublishedAt": {
+        "raw": "2026-12-10T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-91d968ec4261e7a8",
+      "title": "GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.16034",
+      "sourcePublishedAt": {
+        "raw": "2026-12-10T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-e252b5e7f9423d8a",
+      "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.16424",
+      "sourcePublishedAt": {
+        "raw": "2026-12-10T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-f8478abd96768eb9",
+      "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.16496",
+      "sourcePublishedAt": {
+        "raw": "2026-12-10T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nist-it-https-www-nist-gov-node-1924801",
+      "title": "Save the Date: 2027 NICE Conference & Expo",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/save-date-2027-nice-conference-expo",
+      "sourcePublishedAt": {
+        "raw": "Thu, 10 Dec 2026 12:00:00 +0000",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "12:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-4009cd96dd729370",
+      "title": "Reconstructing molecular structures with AI",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "sourcePublishedAt": {
+        "raw": "Thu, 10 Dec 2026 08:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "08:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-41662e5aecd5b067",
+      "title": "Investing in San Francisco",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/investing-in-san-francisco-housing",
+      "sourcePublishedAt": {
+        "raw": "Thu, 10 Dec 2026 15:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "15:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-cf030aa2cfc26279",
+      "title": "Honoring human rights defenders",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/honoring-human-rights-defenders",
+      "sourcePublishedAt": {
+        "raw": "Thu, 10 Dec 2026 14:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "14:00",
         "timezone": "Z",
         "certainty": "complete"
       }

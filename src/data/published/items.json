@@ -27,7 +27,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -71,7 +71,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -115,7 +115,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -159,7 +159,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -203,7 +203,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -247,7 +247,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -291,7 +291,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -335,7 +335,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -378,7 +378,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -421,7 +421,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -464,7 +464,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -507,7 +507,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -550,7 +550,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -566,50 +566,6 @@
       "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
     },
     "titleZh": "Claude Code 版本 2.1.333"
-  },
-  {
-    "id": "claude-code-changelog-92904e77c21f917b",
-    "title": "2.1.332",
-    "topics": [
-      "发布说明"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：2.1.332",
-      "作者：来源未提供",
-      "来源页：https://code.claude.com/docs/en/changelog#2-1-332"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Claude Code的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Claude Code 的工具发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
-    "sourceName": "Claude Code",
-    "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-332",
-    "sourcePublishedAt": {
-      "raw": "Wed, 25 Nov 2026 01:37:45 GMT",
-      "year": 2026,
-      "month": 11,
-      "day": 25,
-      "time": "01:37",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-11T12:45:56Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    },
-    "titleZh": "Claude Code 版本 2.1.332"
   },
   {
     "id": "claude-code-changelog-937070256de93600",
@@ -638,7 +594,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -681,7 +637,50 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "claude-code-changelog-bbbb206120472b5e",
+    "title": "2.1.346",
+    "topics": [
+      "发布说明"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：2.1.346",
+      "作者：来源未提供",
+      "来源页：https://code.claude.com/docs/en/changelog#2-1-346"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是Claude Code的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Claude Code 的工具发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
+    "sourceName": "Claude Code",
+    "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-346",
+    "sourcePublishedAt": {
+      "raw": "Sat, 12 Dec 2026 00:09:59 GMT",
+      "year": 2026,
+      "month": 12,
+      "day": 12,
+      "time": "00:09",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -724,7 +723,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -767,7 +766,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -810,7 +809,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -853,7 +852,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -896,7 +895,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -939,7 +938,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -956,33 +955,76 @@
     }
   },
   {
-    "id": "claude-platform-notes-d1ff275a78e746f1",
-    "title": "Claude Platform release notes — December 10, 2026",
+    "id": "claude-platform-notes-f273a16c3b75f325",
+    "title": "Claude Platform release notes — December 11, 2026",
     "topics": [
       "发布说明"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Claude Platform release notes — December 10, 2026",
+      "标题：Claude Platform release notes — December 11, 2026",
       "作者：来源未提供",
-      "来源页：https://platform.claude.com/docs/en/release-notes/overview#admin-api-project-tags"
+      "来源页：https://platform.claude.com/docs/en/release-notes/overview#compliance-api-delete-new-projects"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是Claude 平台的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是产品与 API 发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
     "sourceName": "Claude 平台",
-    "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#admin-api-project-tags",
+    "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-delete-new-projects",
     "sourcePublishedAt": {
-      "raw": "Thu, 10 Dec 2026 00:00:00 GMT",
+      "raw": "Fri, 11 Dec 2026 00:00:00 GMT",
       "year": 2026,
       "month": 12,
-      "day": 10,
+      "day": 11,
       "time": "00:00",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "deepmind-blog-7ca95df875c0ffa1",
+    "title": "Easing power grid congestion",
+    "topics": [
+      "研究"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Easing power grid congestion",
+      "作者：来源未提供",
+      "来源页：https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是Google DeepMind的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。供稿没有摘要时不补写内容。",
+    "sourceName": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+    "sourcePublishedAt": {
+      "raw": "Fri, 11 Dec 2026 14:59:34 +0000",
+      "year": 2026,
+      "month": 12,
+      "day": 11,
+      "time": "14:59",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1025,50 +1067,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "deepmind-blog-f3b98ebd5cc3efb0",
-    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-    "topics": [
-      "研究"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "作者：来源未提供",
-      "来源页：https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Google DeepMind的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。供稿没有摘要时不补写内容。",
-    "sourceName": "Google DeepMind",
-    "sourceUrl": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-    "sourcePublishedAt": {
-      "raw": "Thu, 10 Dec 2026 13:59:25 +0000",
-      "year": 2026,
-      "month": 12,
-      "day": 10,
-      "time": "13:59",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1111,7 +1110,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1154,7 +1153,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1197,7 +1196,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1241,7 +1240,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1284,7 +1283,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1301,33 +1300,33 @@
     }
   },
   {
-    "id": "nvidia-tech-blog-515ad748ff1bd072",
-    "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+    "id": "nvidia-tech-blog-cfa0ae296747d571",
+    "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
     "topics": [
       "模型"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
-      "作者：Amr Elmeleegy",
-      "来源页：https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell"
+      "标题：Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "作者：Ruchika Kharwar",
+      "来源页：https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是NVIDIA的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载正文的许可。只保留与推理、训练、模型或基础设施相关的条目，不转载正文。",
     "sourceName": "NVIDIA",
-    "sourceUrl": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell",
+    "sourceUrl": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron",
     "sourcePublishedAt": {
-      "raw": "2026-12-08T15:33:42Z",
+      "raw": "2026-12-11T22:35:56Z",
       "year": 2026,
       "month": 12,
-      "day": 8,
-      "time": "15:33",
+      "day": 11,
+      "time": "22:35",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1370,7 +1369,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1387,33 +1386,33 @@
     }
   },
   {
-    "id": "openai-news-cf030aa2cfc26279",
-    "title": "Honoring human rights defenders",
+    "id": "openai-news-c530ccf1893932c2",
+    "title": "Introducing GPT‑6.3 Astra",
     "topics": [
       "新闻"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Honoring human rights defenders",
+      "标题：Introducing GPT‑6.3 Astra",
       "作者：来源未提供",
-      "来源页：https://openai.com/index/honoring-human-rights-defenders"
+      "来源页：https://openai.com/index/introducing-gpt-6-3-astra"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是OpenAI的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载全文的许可。只保存标题、时间和官方链接。",
     "sourceName": "OpenAI",
-    "sourceUrl": "https://openai.com/index/honoring-human-rights-defenders",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
     "sourcePublishedAt": {
-      "raw": "Thu, 10 Dec 2026 14:00:00 GMT",
+      "raw": "Fri, 11 Dec 2026 19:00:00 GMT",
       "year": 2026,
       "month": 12,
-      "day": 10,
-      "time": "14:00",
+      "day": 11,
+      "time": "19:00",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-11T12:45:56Z",
+    "updatedAt": "2026-12-12T12:55:16Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,

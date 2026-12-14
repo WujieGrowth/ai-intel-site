@@ -491,7 +491,25 @@
     "huggingface-blog-3b891474f1ec041d",
     "huggingface-daily-papers-b6ae1442f6d34deb",
     "nvidia-tech-blog-cfa0ae296747d571",
-    "openai-news-c530ccf1893932c2"
+    "openai-news-c530ccf1893932c2",
+    "arxiv-cs-2612-19022v1",
+    "arxiv-cs-2612-19026v1",
+    "arxiv-cs-2612-19027v1",
+    "arxiv-cs-2612-19029v1",
+    "arxiv-cs-2612-19030v1",
+    "arxiv-cs-2612-19031v1",
+    "arxiv-cs-2612-19034v1",
+    "arxiv-cs-2612-19037v1",
+    "huggingface-daily-papers-0213da76db6e85c0",
+    "huggingface-daily-papers-0422cc59f9173592",
+    "huggingface-daily-papers-44be508937ab41cc",
+    "huggingface-daily-papers-525106dd3d667eac",
+    "huggingface-daily-papers-9187cbda0576c309",
+    "huggingface-daily-papers-9d10dfb33ecac601",
+    "huggingface-daily-papers-b196169a792411e0",
+    "huggingface-daily-papers-c7076c194959c115",
+    "huggingface-daily-papers-e7021ff7385ba9fd",
+    "huggingface-daily-papers-f49d58d4e5a0ea53"
   ],
   "entries": [
     {
@@ -7870,6 +7888,276 @@
         "month": 12,
         "day": 11,
         "time": "19:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-19022v1",
+      "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.19022v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-11T18:57:36Z",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "time": "18:57",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-19026v1",
+      "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.19026v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-11T18:58:44Z",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "time": "18:58",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-19027v1",
+      "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.19027v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-11T18:58:56Z",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "time": "18:58",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-19029v1",
+      "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.19029v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-11T18:59:04Z",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-19030v1",
+      "title": "EigenMark : Robust and Undetectable Image Watermarking",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.19030v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-11T18:59:06Z",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-19031v1",
+      "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.19031v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-11T18:59:07Z",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-19034v1",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.19034v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-11T18:59:41Z",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-19037v1",
+      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.19037v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-11T18:59:57Z",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-0213da76db6e85c0",
+      "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.18631",
+      "sourcePublishedAt": {
+        "raw": "2026-12-11T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-0422cc59f9173592",
+      "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.18769",
+      "sourcePublishedAt": {
+        "raw": "2026-12-11T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-44be508937ab41cc",
+      "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.18943",
+      "sourcePublishedAt": {
+        "raw": "2026-12-11T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-525106dd3d667eac",
+      "title": "MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.18167",
+      "sourcePublishedAt": {
+        "raw": "2026-12-11T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-9187cbda0576c309",
+      "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.18922",
+      "sourcePublishedAt": {
+        "raw": "2026-12-11T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-9d10dfb33ecac601",
+      "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.18043",
+      "sourcePublishedAt": {
+        "raw": "2026-12-11T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-b196169a792411e0",
+      "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.18226",
+      "sourcePublishedAt": {
+        "raw": "2026-12-11T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-c7076c194959c115",
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.18627",
+      "sourcePublishedAt": {
+        "raw": "2026-12-11T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-e7021ff7385ba9fd",
+      "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.18324",
+      "sourcePublishedAt": {
+        "raw": "2026-12-11T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-f49d58d4e5a0ea53",
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.17072",
+      "sourcePublishedAt": {
+        "raw": "2026-12-11T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "time": "00:00",
         "timezone": "Z",
         "certainty": "complete"
       }

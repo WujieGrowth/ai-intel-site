@@ -1,33 +1,77 @@
 [
   {
-    "id": "arxiv-cs-2612-17322v1",
-    "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+    "id": "arxiv-cs-2612-19022v1",
+    "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
     "topics": [
       "预印本",
       "人工智能"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
-      "作者：Yulun Zhang、Ren-jian Wang、Zixiang Jiang、Haopu Shang、Shishen Lin、Chao Qian",
-      "来源页：https://arxiv.org/abs/2612.17322v1"
+      "标题：PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+      "作者：Guoyue Xu、Renzheng Zhang、Yuhan Liu、Sobin Alosious、Mengzhao Jia、Zehong Wang、Qian Ouyang、Yanfang Ye",
+      "来源页：https://arxiv.org/abs/2612.19022v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.17322v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.19022v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-10T18:58:23Z",
+      "raw": "2026-12-11T18:57:36Z",
       "year": 2026,
       "month": 12,
-      "day": 10,
+      "day": 11,
+      "time": "18:57",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-14T11:30:21Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-19026v1",
+    "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+    "topics": [
+      "预印本",
+      "人工智能"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+      "作者：Dheeraj Vattikonda、Michael Noukhovitch、Haolun Wu、Quan Shi、Aaron Courville、Christopher Pal、Siva Reddy、Laurent Charlin",
+      "来源页：https://arxiv.org/abs/2612.19026v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.19026v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-11T18:58:44Z",
+      "year": 2026,
+      "month": 12,
+      "day": 11,
       "time": "18:58",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -44,34 +88,34 @@
     }
   },
   {
-    "id": "arxiv-cs-2612-17324v1",
-    "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+    "id": "arxiv-cs-2612-19027v1",
+    "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
     "topics": [
       "预印本",
-      "人工智能"
+      "语言"
     ],
     "priority": "P2",
     "facts": [
-      "标题：PhysHow: Grounding Procedural Knowledge into Physical Experience",
-      "作者：Jieneng Chen、Ruihong Shen、Chengxin Qian、Evans Han、Haowen Zhou、Sean Wu、Joshua B. Tenenbaum、Zhanpeng He",
-      "来源页：https://arxiv.org/abs/2612.17324v1"
+      "标题：True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+      "作者：Jenny Kunz",
+      "来源页：https://arxiv.org/abs/2612.19027v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.17324v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.19027v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-10T18:58:45Z",
+      "raw": "2026-12-11T18:58:56Z",
       "year": 2026,
       "month": 12,
-      "day": 10,
+      "day": 11,
       "time": "18:58",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -88,166 +132,34 @@
     }
   },
   {
-    "id": "arxiv-cs-2612-17326v1",
-    "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
-    "topics": [
-      "预印本",
-      "人工智能"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
-      "作者：Nataliya Kosmyna、Eugene Hauptmann、Diane Balallo、Pattie Maes",
-      "来源页：https://arxiv.org/abs/2612.17326v1"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
-    "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.17326v1",
-    "sourcePublishedAt": {
-      "raw": "2026-12-10T18:58:48Z",
-      "year": 2026,
-      "month": 12,
-      "day": 10,
-      "time": "18:58",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-13T10:44:21Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "arxiv-cs-2612-17333v1",
-    "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-    "topics": [
-      "预印本",
-      "人工智能"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-      "作者：Jiacheng Zhu、Yuxiang Wei、Fred Zhang、Kilian Lieret、John Yang、Yichuan Wang、Zhifei Li、Andy Su",
-      "来源页：https://arxiv.org/abs/2612.17333v1"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
-    "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.17333v1",
-    "sourcePublishedAt": {
-      "raw": "2026-12-10T18:59:30Z",
-      "year": 2026,
-      "month": 12,
-      "day": 10,
-      "time": "18:59",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-13T10:44:21Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "arxiv-cs-2612-17336v1",
-    "title": "Agentic Video Motion Editing with Point Tracks",
-    "topics": [
-      "预印本",
-      "人工智能"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Agentic Video Motion Editing with Point Tracks",
-      "作者：Cheng-De Fan、Mian-Heng Shan、Ming-Lun Lee、Kun-Ru Wu、Yu-Chee Tseng、Yao-Chih Lee、Jia-Bin Huang、Yu-Lun Liu",
-      "来源页：https://arxiv.org/abs/2612.17336v1"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
-    "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.17336v1",
-    "sourcePublishedAt": {
-      "raw": "2026-12-10T18:59:33Z",
-      "year": 2026,
-      "month": 12,
-      "day": 10,
-      "time": "18:59",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-13T10:44:21Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "arxiv-cs-2612-17340v1",
-    "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+    "id": "arxiv-cs-2612-19029v1",
+    "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
     "topics": [
       "预印本",
       "机器学习"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
-      "作者：Alejandro J. Garza、Duccio Malinverni、Nidhin Thomas、Franco Pellegrini、Debojyoti Das、Ishan Nadkarni、Mario Geiger、Mohammad Ghazi-Vakili",
-      "来源页：https://arxiv.org/abs/2612.17340v1"
+      "标题：Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+      "作者：Daniel Sanchez、Tolga Birdal、Stefanos Zafeiriou、Simone Foti、Massimiliano Esposito",
+      "来源页：https://arxiv.org/abs/2612.19029v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.17340v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.19029v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-10T18:59:51Z",
+      "raw": "2026-12-11T18:59:04Z",
       "year": 2026,
       "month": 12,
-      "day": 10,
+      "day": 11,
       "time": "18:59",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -264,34 +176,35 @@
     }
   },
   {
-    "id": "arxiv-cs-2612-17344v1",
-    "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+    "id": "arxiv-cs-2612-19030v1",
+    "title": "EigenMark : Robust and Undetectable Image Watermarking",
     "topics": [
       "预印本",
+      "人工智能",
       "机器学习"
     ],
     "priority": "P2",
     "facts": [
-      "标题：SoPhy: Physically Plausible Video Generation via Self-Distillation",
-      "作者：Md Haider Zama、David Romero、Salman Khan、Ivan Laptev、Fabio Pizzati",
-      "来源页：https://arxiv.org/abs/2612.17344v1"
+      "标题：EigenMark : Robust and Undetectable Image Watermarking",
+      "作者：Syamantak Kumar、Brian Jiang、Noah Golowich、Purnamrita Sarkar",
+      "来源页：https://arxiv.org/abs/2612.19030v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.17344v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.19030v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-10T18:59:55Z",
+      "raw": "2026-12-11T18:59:06Z",
       "year": 2026,
       "month": 12,
-      "day": 10,
+      "day": 11,
       "time": "18:59",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -308,34 +221,122 @@
     }
   },
   {
-    "id": "arxiv-cs-2612-17347v1",
-    "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+    "id": "arxiv-cs-2612-19031v1",
+    "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
     "topics": [
       "预印本",
       "人工智能"
     ],
     "priority": "P2",
     "facts": [
-      "标题：MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-      "作者：Kartik Narayan、Tian Cao、Zhen Yang、Peng Zhou、Vishal M. Patel、Lunbo Xu、Xiaohui Tao、Zhe Gan",
-      "来源页：https://arxiv.org/abs/2612.17347v1"
+      "标题：Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+      "作者：Yining Yuan、Weiru Liu、Nirav Ajmeri",
+      "来源页：https://arxiv.org/abs/2612.19031v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.17347v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.19031v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-10T18:59:59Z",
+      "raw": "2026-12-11T18:59:07Z",
       "year": 2026,
       "month": 12,
-      "day": 10,
+      "day": 11,
       "time": "18:59",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-19034v1",
+    "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+    "topics": [
+      "预印本",
+      "人工智能"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "作者：Sara Pieri、Paul Pacaud、Josef Sivic、Shizhe Chen、Cordelia Schmid",
+      "来源页：https://arxiv.org/abs/2612.19034v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.19034v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-11T18:59:41Z",
+      "year": 2026,
+      "month": 12,
+      "day": 11,
+      "time": "18:59",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-14T11:30:21Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-19037v1",
+    "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+    "topics": [
+      "预印本",
+      "人工智能"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+      "作者：Qinpei Luo、Ruichun Ma、Xinyu Zhang、Lili Qiu",
+      "来源页：https://arxiv.org/abs/2612.19037v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.19037v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-11T18:59:57Z",
+      "year": 2026,
+      "month": 12,
+      "day": 11,
+      "time": "18:59",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -378,7 +379,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -421,7 +422,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -464,7 +465,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -507,7 +508,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -550,7 +551,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -594,7 +595,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -637,7 +638,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -680,7 +681,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -723,7 +724,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -766,7 +767,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -809,7 +810,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -852,7 +853,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -895,7 +896,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -938,7 +939,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -981,7 +982,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1024,7 +1025,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1067,7 +1068,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1110,7 +1111,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1153,7 +1154,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1196,7 +1197,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1240,7 +1241,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1283,7 +1284,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1326,7 +1327,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1369,7 +1370,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1412,7 +1413,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-13T10:44:21Z",
+    "updatedAt": "2026-12-14T11:30:21Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,

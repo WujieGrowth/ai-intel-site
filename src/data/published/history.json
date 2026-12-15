@@ -509,7 +509,31 @@
     "huggingface-daily-papers-b196169a792411e0",
     "huggingface-daily-papers-c7076c194959c115",
     "huggingface-daily-papers-e7021ff7385ba9fd",
-    "huggingface-daily-papers-f49d58d4e5a0ea53"
+    "huggingface-daily-papers-f49d58d4e5a0ea53",
+    "claude-code-changelog-70eb8be8065a61a3",
+    "claude-platform-notes-d265af536fa16142",
+    "claude-platform-notes-f4c1801c41f8d166",
+    "huggingface-blog-1e8315f87ebad291",
+    "huggingface-blog-a83e276b86e03943",
+    "huggingface-blog-b0322f4778df8572",
+    "huggingface-blog-b8d15c129b8995d5",
+    "huggingface-daily-papers-438ad3af67ee94f6",
+    "huggingface-daily-papers-48ad5131a0648190",
+    "huggingface-daily-papers-626e43afa6718b12",
+    "huggingface-daily-papers-6fd399d715a3ecb4",
+    "huggingface-daily-papers-8d9b001c3713daea",
+    "huggingface-daily-papers-94add46c7fde580e",
+    "huggingface-daily-papers-b3c55d7e25478228",
+    "huggingface-daily-papers-cc1da3059d23f54a",
+    "huggingface-daily-papers-d755ea6fca2b2aa7",
+    "huggingface-daily-papers-fc4b6881a21284d2",
+    "nvidia-tech-blog-1bbfacbf7e00fdfc",
+    "nvidia-tech-blog-aaad0062b6c5af23",
+    "openai-news-062ab09e0119b326",
+    "openai-news-07658956d3a44794",
+    "openai-news-297804c941d40c1c",
+    "openai-news-974ad9b2839a5e5f",
+    "openai-news-db0dc8bb8f489155"
   ],
   "entries": [
     {
@@ -8158,6 +8182,366 @@
         "month": 12,
         "day": 11,
         "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-code-changelog-70eb8be8065a61a3",
+      "title": "2.1.347",
+      "sourceName": "Claude Code",
+      "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-347",
+      "sourcePublishedAt": {
+        "raw": "Tue, 15 Dec 2026 00:09:59 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "00:09",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-d265af536fa16142",
+      "title": "Claude Platform release notes — December 10, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#usage-cost-reports-by-project",
+      "sourcePublishedAt": {
+        "raw": "Thu, 10 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 10,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-f4c1801c41f8d166",
+      "title": "Claude Platform release notes — December 14, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#plugins-api-out-of-beta",
+      "sourcePublishedAt": {
+        "raw": "Mon, 14 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-1e8315f87ebad291",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/diffusersjs",
+      "sourcePublishedAt": {
+        "raw": "Tue, 15 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-a83e276b86e03943",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "sourceName": "Hugging Face 社区",
+      "sourceUrl": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "sourcePublishedAt": {
+        "raw": "Tue, 15 Dec 2026 15:13:08 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "15:13",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-b0322f4778df8572",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "sourceName": "Hugging Face 社区",
+      "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "sourcePublishedAt": {
+        "raw": "Tue, 15 Dec 2026 15:47:52 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "15:47",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-b8d15c129b8995d5",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/phonon-small",
+      "sourcePublishedAt": {
+        "raw": "Tue, 15 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-438ad3af67ee94f6",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.22396",
+      "sourcePublishedAt": {
+        "raw": "2026-12-14T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-48ad5131a0648190",
+      "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.22746",
+      "sourcePublishedAt": {
+        "raw": "2026-12-14T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-626e43afa6718b12",
+      "title": "Auditing Rank-Based Evaluation with Finite Reference Banks",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.21959",
+      "sourcePublishedAt": {
+        "raw": "2026-12-14T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-6fd399d715a3ecb4",
+      "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.22772",
+      "sourcePublishedAt": {
+        "raw": "2026-12-14T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-8d9b001c3713daea",
+      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.21970",
+      "sourcePublishedAt": {
+        "raw": "2026-12-14T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-94add46c7fde580e",
+      "title": "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.22658",
+      "sourcePublishedAt": {
+        "raw": "2026-12-14T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-b3c55d7e25478228",
+      "title": "Dual Stream Visual Perception for High-Frame-Rate Video Understanding",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.21727",
+      "sourcePublishedAt": {
+        "raw": "2026-12-14T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-cc1da3059d23f54a",
+      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.21728",
+      "sourcePublishedAt": {
+        "raw": "2026-12-14T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-d755ea6fca2b2aa7",
+      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.21487",
+      "sourcePublishedAt": {
+        "raw": "2026-12-14T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-fc4b6881a21284d2",
+      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.21946",
+      "sourcePublishedAt": {
+        "raw": "2026-12-14T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nvidia-tech-blog-1bbfacbf7e00fdfc",
+      "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+      "sourceName": "NVIDIA",
+      "sourceUrl": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin",
+      "sourcePublishedAt": {
+        "raw": "2026-12-14T17:00:00Z",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "time": "17:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nvidia-tech-blog-aaad0062b6c5af23",
+      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "sourceName": "NVIDIA",
+      "sourceUrl": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
+      "sourcePublishedAt": {
+        "raw": "2026-12-15T16:00:00Z",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "16:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-062ab09e0119b326",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/preserving-human-understanding",
+      "sourcePublishedAt": {
+        "raw": "Mon, 14 Dec 2026 12:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "time": "12:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-07658956d3a44794",
+      "title": "Is insurance the answer?",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/is-insurance-the-answer",
+      "sourcePublishedAt": {
+        "raw": "Mon, 14 Dec 2026 18:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "time": "18:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-297804c941d40c1c",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/enterprise-ai-in-2027",
+      "sourcePublishedAt": {
+        "raw": "Tue, 15 Dec 2026 06:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "06:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-974ad9b2839a5e5f",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/norad-tracks-santa-2026",
+      "sourcePublishedAt": {
+        "raw": "Mon, 14 Dec 2026 20:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "time": "20:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-db0dc8bb8f489155",
+      "title": "Meet Skydive",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/meet-skydive",
+      "sourcePublishedAt": {
+        "raw": "Mon, 14 Dec 2026 18:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "time": "18:00",
         "timezone": "Z",
         "certainty": "complete"
       }

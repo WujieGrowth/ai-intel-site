@@ -5,15 +5,15 @@
       "lastModified": null
     },
     "nist-it": {
-      "etag": "\"1797246815-gzip\"",
-      "lastModified": "Mon, 14 Dec 2026 11:13:35 GMT"
+      "etag": "\"1797356079-gzip\"",
+      "lastModified": "Tue, 15 Dec 2026 17:34:39 GMT"
     },
     "deepmind-blog": {
-      "etag": "\"2cvtLw\"",
+      "etag": "\"jbuVdw\"",
       "lastModified": null
     },
     "huggingface-blog": {
-      "etag": "W/\"43bbe-IYD8SA9X5QPs2QtdwwRiQ9DX0VU\"",
+      "etag": "W/\"43e16-UqwpmyCwMObZ2QMAdNxUVhIvmiY\"",
       "lastModified": null
     },
     "claude-platform-notes": {
@@ -34,15 +34,15 @@
     },
     "claude-code-changelog": {
       "etag": null,
-      "lastModified": "Mon, 14 Dec 2026 10:01:52 GMT"
+      "lastModified": "Tue, 15 Dec 2026 17:21:45 GMT"
     },
     "huggingface-daily-papers": {
-      "etag": "W/\"4c044-W+A8aXez7nk4T05FMe4uN1asVEs\"",
+      "etag": "W/\"49782-n4w29XZjbz1SN77CiLqfpfSGctE\"",
       "lastModified": null
     },
     "nvidia-tech-blog": {
-      "etag": "\"d33ed46660effc201a96338e302189e2\"",
-      "lastModified": "Fri, 11 Dec 2026 22:36:00 GMT"
+      "etag": "\"a522277bcf8ea1679c0d83b6b75c91ea\"",
+      "lastModified": "Tue, 15 Dec 2026 16:57:18 GMT"
     }
   }
 }

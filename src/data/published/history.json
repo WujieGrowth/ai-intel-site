@@ -533,7 +533,32 @@
     "openai-news-07658956d3a44794",
     "openai-news-297804c941d40c1c",
     "openai-news-974ad9b2839a5e5f",
-    "openai-news-db0dc8bb8f489155"
+    "openai-news-db0dc8bb8f489155",
+    "claude-code-changelog-88ab29a6f8b82634",
+    "claude-platform-notes-0624db91a35da68a",
+    "claude-platform-notes-14fd377711bc2a0b",
+    "claude-platform-notes-17c9de3c75607194",
+    "claude-platform-notes-562a91b365408d1d",
+    "claude-platform-notes-9781aca66801f1c4",
+    "claude-platform-notes-b35ba63ad8139eb8",
+    "claude-platform-notes-fccce4144993b206",
+    "deepmind-blog-33f75fa8623c51b0",
+    "deepmind-blog-c6f69cb6981c8bfd",
+    "deepmind-blog-f32437f6f03eec58",
+    "huggingface-blog-470c3da240f30e89",
+    "huggingface-daily-papers-1d0f7e7dba71a67e",
+    "huggingface-daily-papers-28042d661c789c1e",
+    "huggingface-daily-papers-5617ba8d9f3b95d0",
+    "huggingface-daily-papers-6d162290aa5ffd42",
+    "huggingface-daily-papers-8e12046e289b65b0",
+    "huggingface-daily-papers-8e51b240245f0502",
+    "huggingface-daily-papers-8f87927fb01d51c5",
+    "huggingface-daily-papers-94e14a17b809fd6d",
+    "huggingface-daily-papers-992121c9cfaf27e1",
+    "huggingface-daily-papers-bffa1ed25a000aef",
+    "nvidia-tech-blog-7d8cfcbe7be17356",
+    "openai-news-4e15380ee7ce05b5",
+    "openai-news-e86aae62215a24bc"
   ],
   "entries": [
     {
@@ -8541,6 +8566,381 @@
         "year": 2026,
         "month": 12,
         "day": 14,
+        "time": "18:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-code-changelog-88ab29a6f8b82634",
+      "title": "2.1.348",
+      "sourceName": "Claude Code",
+      "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-348",
+      "sourcePublishedAt": {
+        "raw": "Wed, 16 Dec 2026 00:18:01 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "00:18",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-0624db91a35da68a",
+      "title": "Claude Platform release notes — December 16, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-compaction-spans",
+      "sourcePublishedAt": {
+        "raw": "Wed, 16 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-14fd377711bc2a0b",
+      "title": "Claude Platform release notes — December 15, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-api-tracing-google-cloud",
+      "sourcePublishedAt": {
+        "raw": "Tue, 15 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-17c9de3c75607194",
+      "title": "Claude Platform release notes — December 15, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#terraform-provider-object-arguments",
+      "sourcePublishedAt": {
+        "raw": "Tue, 15 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-562a91b365408d1d",
+      "title": "Claude Platform release notes — December 15, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#managed-agents-limited-sandbox-api-calls",
+      "sourcePublishedAt": {
+        "raw": "Tue, 15 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-9781aca66801f1c4",
+      "title": "Claude Platform release notes — December 15, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-chat-completions-spans",
+      "sourcePublishedAt": {
+        "raw": "Tue, 15 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-b35ba63ad8139eb8",
+      "title": "Claude Platform release notes — December 16, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-advisor-call-spans",
+      "sourcePublishedAt": {
+        "raw": "Wed, 16 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-fccce4144993b206",
+      "title": "Claude Platform release notes — December 15, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-mcp-client-spans",
+      "sourcePublishedAt": {
+        "raw": "Tue, 15 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "deepmind-blog-33f75fa8623c51b0",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+      "sourcePublishedAt": {
+        "raw": "Tue, 15 Dec 2026 09:55:26 +0000",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "09:55",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "deepmind-blog-c6f69cb6981c8bfd",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+      "sourcePublishedAt": {
+        "raw": "Tue, 15 Dec 2026 17:53:30 +0000",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "17:53",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "deepmind-blog-f32437f6f03eec58",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "sourcePublishedAt": {
+        "raw": "Tue, 15 Dec 2026 18:01:30 +0000",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "18:01",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-470c3da240f30e89",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "sourceName": "Hugging Face 社区",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "sourcePublishedAt": {
+        "raw": "Tue, 15 Dec 2026 18:00:53 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "18:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-1d0f7e7dba71a67e",
+      "title": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.24195",
+      "sourcePublishedAt": {
+        "raw": "2026-12-15T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-28042d661c789c1e",
+      "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.24625",
+      "sourcePublishedAt": {
+        "raw": "2026-12-15T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-5617ba8d9f3b95d0",
+      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.24800",
+      "sourcePublishedAt": {
+        "raw": "2026-12-15T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-6d162290aa5ffd42",
+      "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.24271",
+      "sourcePublishedAt": {
+        "raw": "2026-12-15T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-8e12046e289b65b0",
+      "title": "Finding scientific opportunities for artificial intelligence",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.23625",
+      "sourcePublishedAt": {
+        "raw": "2026-12-15T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-8e51b240245f0502",
+      "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.24280",
+      "sourcePublishedAt": {
+        "raw": "2026-12-15T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-8f87927fb01d51c5",
+      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.11004",
+      "sourcePublishedAt": {
+        "raw": "2026-12-15T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-94e14a17b809fd6d",
+      "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.24780",
+      "sourcePublishedAt": {
+        "raw": "2026-12-15T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-992121c9cfaf27e1",
+      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.24502",
+      "sourcePublishedAt": {
+        "raw": "2026-12-15T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-bffa1ed25a000aef",
+      "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.24482",
+      "sourcePublishedAt": {
+        "raw": "2026-12-15T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nvidia-tech-blog-7d8cfcbe7be17356",
+      "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+      "sourceName": "NVIDIA",
+      "sourceUrl": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry",
+      "sourcePublishedAt": {
+        "raw": "2026-12-15T18:00:00Z",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "18:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-4e15380ee7ce05b5",
+      "title": "The judgement bubble",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/the-judgement-bubble",
+      "sourcePublishedAt": {
+        "raw": "Tue, 15 Dec 2026 18:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "18:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-e86aae62215a24bc",
+      "title": "Dynamic Weird Machine Programming",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming",
+      "sourcePublishedAt": {
+        "raw": "Tue, 15 Dec 2026 18:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
         "time": "18:00",
         "timezone": "Z",
         "certainty": "complete"

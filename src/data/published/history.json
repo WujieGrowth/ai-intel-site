@@ -558,7 +558,31 @@
     "huggingface-daily-papers-bffa1ed25a000aef",
     "nvidia-tech-blog-7d8cfcbe7be17356",
     "openai-news-4e15380ee7ce05b5",
-    "openai-news-e86aae62215a24bc"
+    "openai-news-e86aae62215a24bc",
+    "arxiv-cs-2612-26319v1",
+    "arxiv-cs-2612-26327v1",
+    "arxiv-cs-2612-26329v1",
+    "arxiv-cs-2612-26341v1",
+    "arxiv-cs-2612-26350v1",
+    "arxiv-cs-2612-26357v1",
+    "arxiv-cs-2612-26359v1",
+    "arxiv-cs-2612-26367v1",
+    "claude-code-changelog-2aa160c2153d6f02",
+    "claude-code-changelog-650790459c8b3d15",
+    "claude-code-changelog-a5f01df799fa51fc",
+    "claude-platform-notes-0573259c9ee34859",
+    "claude-platform-notes-4b433410dd401301",
+    "claude-platform-notes-6e4dc76ba3a7961f",
+    "claude-platform-notes-9be09f6e17994be5",
+    "claude-platform-notes-c14b13ab789c9d7b",
+    "claude-platform-notes-f09766856173188d",
+    "deepmind-blog-426d0015ac991523",
+    "deepmind-blog-4cebee8e00bfdb0d",
+    "huggingface-blog-21f8014500f758da",
+    "huggingface-blog-b274f631b75044d1",
+    "huggingface-daily-papers-8c3f5e0ff56d0ede",
+    "huggingface-daily-papers-e3fb13156f94a411",
+    "nvidia-tech-blog-397a4f611f6c9cd3"
   ],
   "entries": [
     {
@@ -8942,6 +8966,366 @@
         "month": 12,
         "day": 15,
         "time": "18:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-26319v1",
+      "title": "Factor Reuse Leaks: Recovering TEE-Shielded Models from Obfuscated Weights",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.26319v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T10:36:18Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "10:36",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-26327v1",
+      "title": "Structural Limits of Parallel Search in Continuous Chain-of-Thought",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.26327v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T10:40:56Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "10:40",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-26329v1",
+      "title": "STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.26329v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T10:43:35Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "10:43",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-26341v1",
+      "title": "Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.26341v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T10:49:10Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "10:49",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-26350v1",
+      "title": "LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.26350v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T10:53:29Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "10:53",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-26357v1",
+      "title": "LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.26357v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T10:58:40Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "10:58",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-26359v1",
+      "title": "Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.26359v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T10:59:22Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "10:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-26367v1",
+      "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.26367v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T11:06:54Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "11:06",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-code-changelog-2aa160c2153d6f02",
+      "title": "2.1.349",
+      "sourceName": "Claude Code",
+      "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-349",
+      "sourcePublishedAt": {
+        "raw": "Thu, 17 Dec 2026 00:19:49 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "00:19",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-code-changelog-650790459c8b3d15",
+      "title": "2.1.350",
+      "sourceName": "Claude Code",
+      "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-350",
+      "sourcePublishedAt": {
+        "raw": "Thu, 17 Dec 2026 00:19:49 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "00:19",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-code-changelog-a5f01df799fa51fc",
+      "title": "2.1.351",
+      "sourceName": "Claude Code",
+      "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-351",
+      "sourcePublishedAt": {
+        "raw": "Thu, 17 Dec 2026 00:19:49 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "00:19",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-0573259c9ee34859",
+      "title": "Claude Platform release notes — December 16, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#usage-cost-reports-by-chat-and-session-tag",
+      "sourcePublishedAt": {
+        "raw": "Wed, 16 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-4b433410dd401301",
+      "title": "Claude Platform release notes — December 16, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude",
+      "sourcePublishedAt": {
+        "raw": "Wed, 16 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-6e4dc76ba3a7961f",
+      "title": "Claude Platform release notes — December 16, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude-self-serve",
+      "sourcePublishedAt": {
+        "raw": "Wed, 16 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-9be09f6e17994be5",
+      "title": "Claude Platform release notes — December 16, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-out-of-beta",
+      "sourcePublishedAt": {
+        "raw": "Wed, 16 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-c14b13ab789c9d7b",
+      "title": "Claude Platform release notes — December 16, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#rust-sdk",
+      "sourcePublishedAt": {
+        "raw": "Wed, 16 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-f09766856173188d",
+      "title": "Claude Platform release notes — December 16, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#activity-feed-telemetry-destination-urls",
+      "sourcePublishedAt": {
+        "raw": "Wed, 16 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "deepmind-blog-426d0015ac991523",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "sourcePublishedAt": {
+        "raw": "Wed, 16 Dec 2026 20:03:38 +0000",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "20:03",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "deepmind-blog-4cebee8e00bfdb0d",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "sourcePublishedAt": {
+        "raw": "Wed, 16 Dec 2026 16:00:35 +0000",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "16:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-21f8014500f758da",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/tokenizers-v1-release",
+      "sourcePublishedAt": {
+        "raw": "Wed, 16 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-b274f631b75044d1",
+      "title": "Hugging Face Memo Series",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "sourcePublishedAt": {
+        "raw": "Wed, 16 Dec 2026 12:20:44 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "12:20",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-8c3f5e0ff56d0ede",
+      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.26079",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-e3fb13156f94a411",
+      "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.25599",
+      "sourcePublishedAt": {
+        "raw": "2026-12-15T23:06:26.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "time": "23:06",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nvidia-tech-blog-397a4f611f6c9cd3",
+      "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+      "sourceName": "NVIDIA",
+      "sourceUrl": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T16:00:00Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "16:00",
         "timezone": "Z",
         "certainty": "complete"
       }

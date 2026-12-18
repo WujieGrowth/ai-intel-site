@@ -582,7 +582,39 @@
     "huggingface-blog-b274f631b75044d1",
     "huggingface-daily-papers-8c3f5e0ff56d0ede",
     "huggingface-daily-papers-e3fb13156f94a411",
-    "nvidia-tech-blog-397a4f611f6c9cd3"
+    "nvidia-tech-blog-397a4f611f6c9cd3",
+    "arxiv-cs-2612-27765v1",
+    "arxiv-cs-2612-27768v1",
+    "arxiv-cs-2612-27786v1",
+    "arxiv-cs-2612-27792v1",
+    "arxiv-cs-2612-27802v1",
+    "arxiv-cs-2612-27806v1",
+    "arxiv-cs-2612-27807v1",
+    "arxiv-cs-2612-27812v1",
+    "claude-code-changelog-bdfb8cabc577059a",
+    "claude-platform-notes-e473da134c3401e8",
+    "huggingface-blog-26040c66e29ca444",
+    "huggingface-blog-2a314de7e8671607",
+    "huggingface-blog-41ca1e71c1d1023b",
+    "huggingface-blog-995fb32450b59999",
+    "huggingface-blog-ee706ac258555a12",
+    "huggingface-daily-papers-1c3e1a7104c4a0dd",
+    "huggingface-daily-papers-2438cd0035164d9e",
+    "huggingface-daily-papers-247e7d2b3f47be07",
+    "huggingface-daily-papers-851eb151a1f5b0ee",
+    "huggingface-daily-papers-882d27b0c2e4710a",
+    "huggingface-daily-papers-9a2c39817b5c8729",
+    "huggingface-daily-papers-be4946e8cc76efa7",
+    "huggingface-daily-papers-d683e49a70c46ecb",
+    "huggingface-daily-papers-df779a21f01e8dd8",
+    "huggingface-daily-papers-e4054e98462a1c18",
+    "mistral-news-12be5a024826a820",
+    "nist-it-https-www-nist-gov-node-1923551",
+    "nist-it-https-www-nist-gov-node-1927381",
+    "nvidia-tech-blog-046fc6aa7fd4d727",
+    "nvidia-tech-blog-23899f6c7072b831",
+    "nvidia-tech-blog-8483b1efd9a4276f",
+    "openai-news-87588e29dd0215bb"
   ],
   "entries": [
     {
@@ -9326,6 +9358,486 @@
         "month": 12,
         "day": 16,
         "time": "16:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-27765v1",
+      "title": "Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27765v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T02:17:16Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "02:17",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-27768v1",
+      "title": "What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study of Topographic Guidance",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27768v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T02:20:46Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "02:20",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-27786v1",
+      "title": "CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27786v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T02:39:56Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "02:39",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-27792v1",
+      "title": "TerriFi: Territory Fields of the Earth",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27792v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T02:55:00Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "02:55",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-27802v1",
+      "title": "Large language models augment human estimates of emotion judgments of body movement but fail to replicate interpretive diversity",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27802v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T03:04:01Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "03:04",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-27806v1",
+      "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27806v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T03:07:24Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "03:07",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-27807v1",
+      "title": "Query-Aware Truncation and Evidence Recall for Long Inputs",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27807v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T03:08:21Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "03:08",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-27812v1",
+      "title": "How Language Structure Shapes Cross-Lingual Model Merging",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27812v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T03:11:31Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "03:11",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-code-changelog-bdfb8cabc577059a",
+      "title": "2.1.352",
+      "sourceName": "Claude Code",
+      "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-352",
+      "sourcePublishedAt": {
+        "raw": "Fri, 18 Dec 2026 00:09:58 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "00:09",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-e473da134c3401e8",
+      "title": "Claude Platform release notes — December 17, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#enterprise-frontier-safeguards-for-your-customers",
+      "sourcePublishedAt": {
+        "raw": "Thu, 17 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-26040c66e29ca444",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "sourceName": "Hugging Face 社区",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "sourcePublishedAt": {
+        "raw": "Thu, 17 Dec 2026 19:24:18 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "19:24",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-2a314de7e8671607",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "sourceName": "Hugging Face 社区",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "sourcePublishedAt": {
+        "raw": "Thu, 17 Dec 2026 22:51:03 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "22:51",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-41ca1e71c1d1023b",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/smolswarm",
+      "sourcePublishedAt": {
+        "raw": "Thu, 17 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-995fb32450b59999",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "sourcePublishedAt": {
+        "raw": "Thu, 17 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-ee706ac258555a12",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "sourceName": "Hugging Face 社区",
+      "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "sourcePublishedAt": {
+        "raw": "Thu, 17 Dec 2026 17:52:43 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "17:52",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-1c3e1a7104c4a0dd",
+      "title": "Implicit Neural Tokenizers",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.26601",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T13:53:58.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "13:53",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-2438cd0035164d9e",
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.25958",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-247e7d2b3f47be07",
+      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.25663",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-851eb151a1f5b0ee",
+      "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.25838",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-882d27b0c2e4710a",
+      "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.25719",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T01:28:18.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "01:28",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-9a2c39817b5c8729",
+      "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.26861",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T16:05:24.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "16:05",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-be4946e8cc76efa7",
+      "title": "Online Context Distillation: Learning from a Single Forward Pass",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.26372",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T11:09:37.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "11:09",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-d683e49a70c46ecb",
+      "title": "Fast Weight External Memory",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.27029",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T17:37:31.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "17:37",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-df779a21f01e8dd8",
+      "title": "Tensor Restriction and Next-Token Response in Power Law Graph Attention",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.25854",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T04:09:21.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "04:09",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-e4054e98462a1c18",
+      "title": "AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.26110",
+      "sourcePublishedAt": {
+        "raw": "2026-12-16T08:06:26.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "08:06",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "mistral-news-12be5a024826a820",
+      "title": "Mistral 5. Nano and Flash",
+      "sourceName": "Mistral",
+      "sourceUrl": "https://mistral.ai/news/mistral-5",
+      "sourcePublishedAt": {
+        "raw": "Thu, 17 Dec 2026 12:00:06 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "12:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nist-it-https-www-nist-gov-node-1923551",
+      "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+      "sourcePublishedAt": {
+        "raw": "Thu, 17 Dec 2026 12:00:00 +0000",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "12:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nist-it-https-www-nist-gov-node-1927381",
+      "title": "NIST Open-Source Reference Implementation for Supply Chain Traceability Meta-Framework",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-open-source-reference-implementation-supply-chain-traceability-meta",
+      "sourcePublishedAt": {
+        "raw": "Wed, 16 Dec 2026 12:00:00 +0000",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "time": "12:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nvidia-tech-blog-046fc6aa7fd4d727",
+      "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+      "sourceName": "NVIDIA",
+      "sourceUrl": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T16:00:00Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "16:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nvidia-tech-blog-23899f6c7072b831",
+      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+      "sourceName": "NVIDIA",
+      "sourceUrl": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T18:00:00Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "18:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nvidia-tech-blog-8483b1efd9a4276f",
+      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+      "sourceName": "NVIDIA",
+      "sourceUrl": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T16:00:00Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "16:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-87588e29dd0215bb",
+      "title": "Global post-election report",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/global-post-election-report",
+      "sourcePublishedAt": {
+        "raw": "Thu, 17 Dec 2026 17:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "17:00",
         "timezone": "Z",
         "certainty": "complete"
       }

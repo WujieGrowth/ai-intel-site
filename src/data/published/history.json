@@ -614,7 +614,37 @@
     "nvidia-tech-blog-046fc6aa7fd4d727",
     "nvidia-tech-blog-23899f6c7072b831",
     "nvidia-tech-blog-8483b1efd9a4276f",
-    "openai-news-87588e29dd0215bb"
+    "openai-news-87588e29dd0215bb",
+    "arxiv-cs-2612-29421v1",
+    "arxiv-cs-2612-29424v1",
+    "arxiv-cs-2612-29429v1",
+    "arxiv-cs-2612-29435v1",
+    "arxiv-cs-2612-29437v1",
+    "arxiv-cs-2612-29444v1",
+    "arxiv-cs-2612-29447v1",
+    "arxiv-cs-2612-29450v1",
+    "claude-code-changelog-e2fd1b3d56a29042",
+    "claude-platform-notes-60d906334cd59b22",
+    "claude-platform-notes-b52003279dad1e53",
+    "claude-platform-notes-f4049e89dd10cec8",
+    "deepmind-blog-225b3409f5f46e70",
+    "huggingface-blog-69748ed582278ac1",
+    "huggingface-blog-bfb1dfb3f52ab1a9",
+    "huggingface-daily-papers-423e102750d04617",
+    "huggingface-daily-papers-444c12f6bb6b1014",
+    "huggingface-daily-papers-6fd1d683bc952fe7",
+    "huggingface-daily-papers-7d863d40d073deab",
+    "huggingface-daily-papers-838ba0e5846be107",
+    "huggingface-daily-papers-90ebbe3f552ddd4a",
+    "huggingface-daily-papers-aa3aca5c48bda4ff",
+    "huggingface-daily-papers-b497f4bb50a860b7",
+    "huggingface-daily-papers-cbecf56ad4490272",
+    "nvidia-tech-blog-01e93580bc305207",
+    "openai-news-30bc467cf00aa228",
+    "openai-news-59a3bc9939b05d6b",
+    "openai-news-88243b2551bd3a7b",
+    "openai-news-88f5bfc0a828ea1a",
+    "openai-news-d83a856607b58afd"
   ],
   "entries": [
     {
@@ -9838,6 +9868,456 @@
         "month": 12,
         "day": 17,
         "time": "17:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-29421v1",
+      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.29421v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T18:57:40Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "18:57",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-29424v1",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.29424v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T18:58:00Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "18:58",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-29429v1",
+      "title": "Hybrid Analytic Differentiability for Physics Simulation",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.29429v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T18:58:36Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "18:58",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-29435v1",
+      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.29435v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T18:59:19Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-29437v1",
+      "title": "Joint Discrete Diffusion",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.29437v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T18:59:35Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-29444v1",
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.29444v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T18:59:57Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-29447v1",
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.29447v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T18:59:58Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-29450v1",
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.29450v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T18:59:59Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-code-changelog-e2fd1b3d56a29042",
+      "title": "2.1.353",
+      "sourceName": "Claude Code",
+      "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-353",
+      "sourcePublishedAt": {
+        "raw": "Sat, 19 Dec 2026 00:08:53 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 19,
+        "time": "00:08",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-60d906334cd59b22",
+      "title": "Claude Platform release notes — December 18, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#mcp-tool-images-beta",
+      "sourcePublishedAt": {
+        "raw": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-b52003279dad1e53",
+      "title": "Claude Platform release notes — December 18, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates",
+      "sourcePublishedAt": {
+        "raw": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-f4049e89dd10cec8",
+      "title": "Claude Platform release notes — December 18, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#plugins-api-synced-updates-wait-for-scan",
+      "sourcePublishedAt": {
+        "raw": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "deepmind-blog-225b3409f5f46e70",
+      "title": "Introducing Gemini Helium",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-helium",
+      "sourcePublishedAt": {
+        "raw": "Tue, 08 Dec 2026 14:20:38 +0000",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "time": "14:20",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-69748ed582278ac1",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "sourcePublishedAt": {
+        "raw": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-bfb1dfb3f52ab1a9",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "sourceName": "Hugging Face 社区",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "sourcePublishedAt": {
+        "raw": "Fri, 18 Dec 2026 05:00:13 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "05:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-423e102750d04617",
+      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.29446",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T18:59:57.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-444c12f6bb6b1014",
+      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.29327",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T18:27:25.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "18:27",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-6fd1d683bc952fe7",
+      "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.29300",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T18:13:16.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "18:13",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-7d863d40d073deab",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.29393",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T18:51:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "18:51",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-838ba0e5846be107",
+      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.29408",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T18:54:49.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "18:54",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-90ebbe3f552ddd4a",
+      "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.29253",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T17:52:14.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "17:52",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-aa3aca5c48bda4ff",
+      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.29360",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T18:41:32.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "18:41",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-b497f4bb50a860b7",
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.29449",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T18:59:59.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-cbecf56ad4490272",
+      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.29238",
+      "sourcePublishedAt": {
+        "raw": "2026-12-17T17:43:42.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "time": "17:43",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nvidia-tech-blog-01e93580bc305207",
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "sourceName": "NVIDIA",
+      "sourceUrl": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo",
+      "sourcePublishedAt": {
+        "raw": "2026-12-18T17:00:00Z",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "17:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-30bc467cf00aa228",
+      "title": "From better models to faster inference with Etched",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/faster-inference-with-etched",
+      "sourcePublishedAt": {
+        "raw": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-59a3bc9939b05d6b",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+      "sourcePublishedAt": {
+        "raw": "Fri, 18 Dec 2026 08:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "08:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-88243b2551bd3a7b",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui",
+      "sourcePublishedAt": {
+        "raw": "Fri, 18 Dec 2026 08:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "08:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-88f5bfc0a828ea1a",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
+      "sourcePublishedAt": {
+        "raw": "Fri, 18 Dec 2026 11:30:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "11:30",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-d83a856607b58afd",
+      "title": "Market beyond your means",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/market-beyond-your-means",
+      "sourcePublishedAt": {
+        "raw": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "00:00",
         "timezone": "Z",
         "certainty": "complete"
       }

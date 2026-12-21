@@ -1,34 +1,33 @@
 [
   {
-    "id": "arxiv-cs-2612-29421v1",
-    "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+    "id": "arxiv-cs-2612-30001v1",
+    "title": "Quotients Beyond Explicit Group Actions: Learning Variable Equivalence with Local Geometry",
     "topics": [
       "预印本",
-      "人工智能",
-      "语言"
+      "机器学习"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
-      "作者：Tommaso Galliena、Austin T. Wang、Angel X. Chang",
-      "来源页：https://arxiv.org/abs/2612.29421v1"
+      "标题：Quotients Beyond Explicit Group Actions: Learning Variable Equivalence with Local Geometry",
+      "作者：Tai Hyoung Rhee、Chaehyeon Song、Maani Ghaffari、Ayoung Kim",
+      "来源页：https://arxiv.org/abs/2612.30001v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.29421v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.30001v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-17T18:57:40Z",
+      "raw": "2026-12-18T04:05:59Z",
       "year": 2026,
       "month": 12,
-      "day": 17,
-      "time": "18:57",
+      "day": 18,
+      "time": "04:05",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -45,34 +44,78 @@
     }
   },
   {
-    "id": "arxiv-cs-2612-29424v1",
-    "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+    "id": "arxiv-cs-2612-30003v1",
+    "title": "Restricted Eigenvalues and Max-Norm Bounds for Normal-Score Correlation Matrices",
+    "topics": [
+      "预印本",
+      "机器学习"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Restricted Eigenvalues and Max-Norm Bounds for Normal-Score Correlation Matrices",
+      "作者：Tuo Zhao",
+      "来源页：https://arxiv.org/abs/2612.30003v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.30003v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-18T04:07:56Z",
+      "year": 2026,
+      "month": 12,
+      "day": 18,
+      "time": "04:07",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-21T03:03:13Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-30006v1",
+    "title": "VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents",
     "topics": [
       "预印本",
       "人工智能"
     ],
     "priority": "P2",
     "facts": [
-      "标题：FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-      "作者：Qingle Liu、Chunyu Liu、Wenyi Li、Deyao Hong、Yong Yan、Kaicheng Yang、Kaituo Feng、Mingju Gao",
-      "来源页：https://arxiv.org/abs/2612.29424v1"
+      "标题：VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents",
+      "作者：Kangsan Kim、Bhagyashree Puranik、Rohit Gupta、Jayakrishnan Unnikrishnan",
+      "来源页：https://arxiv.org/abs/2612.30006v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.29424v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.30006v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-17T18:58:00Z",
+      "raw": "2026-12-18T04:12:17Z",
       "year": 2026,
       "month": 12,
-      "day": 17,
-      "time": "18:58",
+      "day": 18,
+      "time": "04:12",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -89,168 +132,34 @@
     }
   },
   {
-    "id": "arxiv-cs-2612-29429v1",
-    "title": "Hybrid Analytic Differentiability for Physics Simulation",
-    "topics": [
-      "预印本",
-      "机器学习"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Hybrid Analytic Differentiability for Physics Simulation",
-      "作者：Eliot Xing、Eric Heiden、Miles Macklin",
-      "来源页：https://arxiv.org/abs/2612.29429v1"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
-    "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.29429v1",
-    "sourcePublishedAt": {
-      "raw": "2026-12-17T18:58:36Z",
-      "year": 2026,
-      "month": 12,
-      "day": 17,
-      "time": "18:58",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-20T02:47:41Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "arxiv-cs-2612-29435v1",
-    "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
-    "topics": [
-      "预印本",
-      "机器学习"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
-      "作者：Zehao Chen、Guojun Liu",
-      "来源页：https://arxiv.org/abs/2612.29435v1"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
-    "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.29435v1",
-    "sourcePublishedAt": {
-      "raw": "2026-12-17T18:59:19Z",
-      "year": 2026,
-      "month": 12,
-      "day": 17,
-      "time": "18:59",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-20T02:47:41Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "arxiv-cs-2612-29437v1",
-    "title": "Joint Discrete Diffusion",
-    "topics": [
-      "预印本",
-      "机器学习",
-      "人工智能",
-      "语言"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Joint Discrete Diffusion",
-      "作者：Andreas Bjerregaard、Ole Winther",
-      "来源页：https://arxiv.org/abs/2612.29437v1"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
-    "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.29437v1",
-    "sourcePublishedAt": {
-      "raw": "2026-12-17T18:59:35Z",
-      "year": 2026,
-      "month": 12,
-      "day": 17,
-      "time": "18:59",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-20T02:47:41Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "arxiv-cs-2612-29444v1",
-    "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+    "id": "arxiv-cs-2612-30014v1",
+    "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
     "topics": [
       "预印本",
       "人工智能"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-      "作者：Umair Nawaz、Ufaq Khan、Abdelrahman M. Shaker、Muhammad Haris Khan、Salman Khan、Fahad Shahbaz Khan",
-      "来源页：https://arxiv.org/abs/2612.29444v1"
+      "标题：DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+      "作者：Wenxin Xu、Chen Jason Zhang、Xiao-Yong Wei、Yuanfeng Song",
+      "来源页：https://arxiv.org/abs/2612.30014v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.29444v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.30014v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-17T18:59:57Z",
+      "raw": "2026-12-18T04:21:03Z",
       "year": 2026,
       "month": 12,
-      "day": 17,
-      "time": "18:59",
+      "day": 18,
+      "time": "04:21",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -267,78 +176,166 @@
     }
   },
   {
-    "id": "arxiv-cs-2612-29447v1",
-    "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-    "topics": [
-      "预印本",
-      "机器学习"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-      "作者：Shravan Venkatraman、Abdelrahman Shaker、Rao Muhammad Anwer、Salman Khan、Fahad Khan",
-      "来源页：https://arxiv.org/abs/2612.29447v1"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
-    "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.29447v1",
-    "sourcePublishedAt": {
-      "raw": "2026-12-17T18:59:58Z",
-      "year": 2026,
-      "month": 12,
-      "day": 17,
-      "time": "18:59",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-20T02:47:41Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "arxiv-cs-2612-29450v1",
-    "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+    "id": "arxiv-cs-2612-30020v1",
+    "title": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
     "topics": [
       "预印本",
       "语言"
     ],
     "priority": "P2",
     "facts": [
-      "标题：On Post-Hoc Dimensionality Reduction of Text Embeddings",
-      "作者：Konstantinos Kalyfommatos、Andrianos Michail、Marius Huber、Bill Psomas、Simon Clematide、Juri Opitz",
-      "来源页：https://arxiv.org/abs/2612.29450v1"
+      "标题：KNIT: Recovering the Passage That Top-k Truncation Cuts",
+      "作者：Zongye Lyu、Yu Liu、Lizhen Qu",
+      "来源页：https://arxiv.org/abs/2612.30020v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.29450v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.30020v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-17T18:59:59Z",
+      "raw": "2026-12-18T04:27:02Z",
       "year": 2026,
       "month": 12,
-      "day": 17,
-      "time": "18:59",
+      "day": 18,
+      "time": "04:27",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-30024v1",
+    "title": "Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?",
+    "topics": [
+      "预印本",
+      "机器学习"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?",
+      "作者：Johnpaul Ogah",
+      "来源页：https://arxiv.org/abs/2612.30024v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.30024v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-18T04:29:01Z",
+      "year": 2026,
+      "month": 12,
+      "day": 18,
+      "time": "04:29",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-21T03:03:13Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-30028v1",
+    "title": "Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence",
+    "topics": [
+      "预印本",
+      "人工智能"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence",
+      "作者：Daniel M. Muepu、Yutaka Watanobe、Md Faizul Ibne Amin、Kenta Nanaumi、Misaka Kuryu",
+      "来源页：https://arxiv.org/abs/2612.30028v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.30028v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-18T04:35:07Z",
+      "year": 2026,
+      "month": 12,
+      "day": 18,
+      "time": "04:35",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-21T03:03:13Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-30031v1",
+    "title": "ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models",
+    "topics": [
+      "预印本",
+      "机器学习"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models",
+      "作者：Somayajulu L. N. Dhulipala、Nicholas J. Forman、Purna Vindhya Kota、Himanshu Sharma、Deep Ray",
+      "来源页：https://arxiv.org/abs/2612.30031v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.30031v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-18T04:38:44Z",
+      "year": 2026,
+      "month": 12,
+      "day": 18,
+      "time": "04:38",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -381,7 +378,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -424,7 +421,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -467,7 +464,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -510,7 +507,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -553,7 +550,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -596,7 +593,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -639,7 +636,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -682,7 +679,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -725,7 +722,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -768,7 +765,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -811,7 +808,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -854,7 +851,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -897,7 +894,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -940,7 +937,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -983,7 +980,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1026,7 +1023,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1069,7 +1066,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1112,7 +1109,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1155,7 +1152,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1198,7 +1195,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1241,7 +1238,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1284,7 +1281,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1327,7 +1324,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1370,7 +1367,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1413,7 +1410,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-20T02:47:41Z",
+    "updatedAt": "2026-12-21T03:03:13Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,

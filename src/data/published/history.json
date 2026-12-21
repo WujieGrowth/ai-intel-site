@@ -644,7 +644,16 @@
     "openai-news-59a3bc9939b05d6b",
     "openai-news-88243b2551bd3a7b",
     "openai-news-88f5bfc0a828ea1a",
-    "openai-news-d83a856607b58afd"
+    "openai-news-d83a856607b58afd",
+    "arxiv-cs-2612-30001v1",
+    "arxiv-cs-2612-30003v1",
+    "arxiv-cs-2612-30006v1",
+    "arxiv-cs-2612-30014v1",
+    "arxiv-cs-2612-30020v1",
+    "arxiv-cs-2612-30024v1",
+    "arxiv-cs-2612-30028v1",
+    "arxiv-cs-2612-30031v1",
+    "huggingface-daily-papers-b5155407e70463f2"
   ],
   "entries": [
     {
@@ -10314,6 +10323,141 @@
       "sourceUrl": "https://openai.com/index/market-beyond-your-means",
       "sourcePublishedAt": {
         "raw": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-30001v1",
+      "title": "Quotients Beyond Explicit Group Actions: Learning Variable Equivalence with Local Geometry",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.30001v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-18T04:05:59Z",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "04:05",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-30003v1",
+      "title": "Restricted Eigenvalues and Max-Norm Bounds for Normal-Score Correlation Matrices",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.30003v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-18T04:07:56Z",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "04:07",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-30006v1",
+      "title": "VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.30006v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-18T04:12:17Z",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "04:12",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-30014v1",
+      "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.30014v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-18T04:21:03Z",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "04:21",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-30020v1",
+      "title": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.30020v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-18T04:27:02Z",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "04:27",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-30024v1",
+      "title": "Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.30024v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-18T04:29:01Z",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "04:29",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-30028v1",
+      "title": "Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.30028v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-18T04:35:07Z",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "04:35",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-30031v1",
+      "title": "ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.30031v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-18T04:38:44Z",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "04:38",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-b5155407e70463f2",
+      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.30215",
+      "sourcePublishedAt": {
+        "raw": "2026-12-18T00:00:00.000Z",
         "year": 2026,
         "month": 12,
         "day": 18,

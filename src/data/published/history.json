@@ -653,7 +653,38 @@
     "arxiv-cs-2612-30024v1",
     "arxiv-cs-2612-30028v1",
     "arxiv-cs-2612-30031v1",
-    "huggingface-daily-papers-b5155407e70463f2"
+    "huggingface-daily-papers-b5155407e70463f2",
+    "arxiv-cs-2612-31368v1",
+    "arxiv-cs-2612-33079v1",
+    "arxiv-cs-2612-33088v1",
+    "arxiv-cs-2612-33089v1",
+    "arxiv-cs-2612-33093v1",
+    "arxiv-cs-2612-33094v1",
+    "arxiv-cs-2612-33102v1",
+    "arxiv-cs-2612-33108v1",
+    "claude-code-changelog-332e0d4220fcadf3",
+    "claude-platform-notes-03b3d82709fb1190",
+    "claude-platform-notes-0c7300ed7ce46c3d",
+    "claude-platform-notes-251d9f0c65b35052",
+    "claude-platform-notes-3d649051b4401d2f",
+    "claude-platform-notes-af4237e692e8d85d",
+    "claude-platform-notes-c45cb8287e2c7bdd",
+    "claude-platform-notes-c48f58392883d622",
+    "huggingface-blog-52890464b930b8e6",
+    "huggingface-blog-67626c11204e8ab4",
+    "huggingface-daily-papers-0acb5ee1264aa9ed",
+    "huggingface-daily-papers-0bd514cbef95a47a",
+    "huggingface-daily-papers-1abed09ed38fabd3",
+    "huggingface-daily-papers-3d08eed761f761d9",
+    "huggingface-daily-papers-af324fe5f77843ea",
+    "huggingface-daily-papers-cca5333e2e742ab0",
+    "huggingface-daily-papers-d9c4d12625ee0413",
+    "huggingface-daily-papers-e71a99741e59c16a",
+    "huggingface-daily-papers-fa61a1f2f9cfdc71",
+    "openai-news-446ffdd3202a17c5",
+    "openai-news-7686e777aa8296aa",
+    "openai-news-7bcfd617ed679f32",
+    "openai-news-9935b53850acd722"
   ],
   "entries": [
     {
@@ -10462,6 +10493,471 @@
         "month": 12,
         "day": 18,
         "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-31368v1",
+      "title": "A Graded Delegation Architecture for Agentic Commerce",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.31368v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-20T11:42:11Z",
+        "year": 2026,
+        "month": 12,
+        "day": 20,
+        "time": "11:42",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-33079v1",
+      "title": "How Much Is Inferred? Measuring Lexically-Grounded Inferential Distance in Datasets and Models",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.33079v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-20T09:57:28Z",
+        "year": 2026,
+        "month": 12,
+        "day": 20,
+        "time": "09:57",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-33088v1",
+      "title": "Breaking the High-Frequency Transmission Bottleneck of SAM3 for Complex Scene Segmentation",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.33088v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-20T10:11:50Z",
+        "year": 2026,
+        "month": 12,
+        "day": 20,
+        "time": "10:11",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-33089v1",
+      "title": "Transformers Are Hard for Machines, Not Only for Circuits",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.33089v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-20T10:12:01Z",
+        "year": 2026,
+        "month": 12,
+        "day": 20,
+        "time": "10:12",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-33093v1",
+      "title": "Before, After, and Four Years On: How ChatGPT Changed Global and Sri Lankan IT Careers (2022-2026)",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.33093v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-20T10:16:57Z",
+        "year": 2026,
+        "month": 12,
+        "day": 20,
+        "time": "10:16",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-33094v1",
+      "title": "Frontier vision-language models match specialised models on chest X-rays and locate findings better",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.33094v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-20T10:17:59Z",
+        "year": 2026,
+        "month": 12,
+        "day": 20,
+        "time": "10:17",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-33102v1",
+      "title": "DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.33102v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-20T10:23:43Z",
+        "year": 2026,
+        "month": 12,
+        "day": 20,
+        "time": "10:23",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-33108v1",
+      "title": "Stochastic Constraint Sampling for Energy-Based Constraint Satisfaction Problems: A Two-Stage Analysis",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.33108v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-20T10:33:06Z",
+        "year": 2026,
+        "month": 12,
+        "day": 20,
+        "time": "10:33",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-code-changelog-332e0d4220fcadf3",
+      "title": "2.1.354",
+      "sourceName": "Claude Code",
+      "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-354",
+      "sourcePublishedAt": {
+        "raw": "Tue, 22 Dec 2026 00:10:46 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "00:10",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-03b3d82709fb1190",
+      "title": "Claude Platform release notes — December 21, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#academy-enrollments",
+      "sourcePublishedAt": {
+        "raw": "Mon, 21 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-0c7300ed7ce46c3d",
+      "title": "Claude Platform release notes — December 21, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-5-6",
+      "sourcePublishedAt": {
+        "raw": "Mon, 21 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-251d9f0c65b35052",
+      "title": "Claude Platform release notes — December 21, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-5-6-google-cloud-google-managed",
+      "sourcePublishedAt": {
+        "raw": "Mon, 21 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-3d649051b4401d2f",
+      "title": "Claude Platform release notes — December 21, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-5-6",
+      "sourcePublishedAt": {
+        "raw": "Mon, 21 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-af4237e692e8d85d",
+      "title": "Claude Platform release notes — December 21, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-5-6-google-cloud-anthropic-managed",
+      "sourcePublishedAt": {
+        "raw": "Mon, 21 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-c45cb8287e2c7bdd",
+      "title": "Claude Platform release notes — December 21, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#structured-outputs-later-models",
+      "sourcePublishedAt": {
+        "raw": "Mon, 21 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-c48f58392883d622",
+      "title": "Claude Platform release notes — December 21, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#thinking-titles",
+      "sourcePublishedAt": {
+        "raw": "Mon, 21 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-52890464b930b8e6",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "sourceName": "Hugging Face 社区",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "sourcePublishedAt": {
+        "raw": "Mon, 21 Dec 2026 17:08:49 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "17:08",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-67626c11204e8ab4",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "sourceName": "Hugging Face 社区",
+      "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "sourcePublishedAt": {
+        "raw": "Mon, 21 Dec 2026 18:12:39 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "18:12",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-0acb5ee1264aa9ed",
+      "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.30465",
+      "sourcePublishedAt": {
+        "raw": "2026-12-18T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-0bd514cbef95a47a",
+      "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.30467",
+      "sourcePublishedAt": {
+        "raw": "2026-12-18T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-1abed09ed38fabd3",
+      "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.29867",
+      "sourcePublishedAt": {
+        "raw": "2026-12-18T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-3d08eed761f761d9",
+      "title": "Cloning Atari Worlds: Learning Games in the Weights",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.13841",
+      "sourcePublishedAt": {
+        "raw": "2026-12-18T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-af324fe5f77843ea",
+      "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.30317",
+      "sourcePublishedAt": {
+        "raw": "2026-12-18T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-cca5333e2e742ab0",
+      "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.30448",
+      "sourcePublishedAt": {
+        "raw": "2026-12-18T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-d9c4d12625ee0413",
+      "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.30218",
+      "sourcePublishedAt": {
+        "raw": "2026-12-18T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-e71a99741e59c16a",
+      "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.04365",
+      "sourcePublishedAt": {
+        "raw": "2026-12-18T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-fa61a1f2f9cfdc71",
+      "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.30758",
+      "sourcePublishedAt": {
+        "raw": "2026-12-18T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-446ffdd3202a17c5",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/gpt-ada-physics",
+      "sourcePublishedAt": {
+        "raw": "Mon, 21 Dec 2026 06:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "06:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-7686e777aa8296aa",
+      "title": "The next generation of game development",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/next-generation-game-development",
+      "sourcePublishedAt": {
+        "raw": "Mon, 21 Dec 2026 05:44:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "05:44",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-7bcfd617ed679f32",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "sourcePublishedAt": {
+        "raw": "Mon, 21 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-9935b53850acd722",
+      "title": "Introducing OpenAI Voyager",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/voyager",
+      "sourcePublishedAt": {
+        "raw": "Mon, 21 Dec 2026 14:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "14:00",
         "timezone": "Z",
         "certainty": "complete"
       }

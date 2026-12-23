@@ -684,7 +684,35 @@
     "openai-news-446ffdd3202a17c5",
     "openai-news-7686e777aa8296aa",
     "openai-news-7bcfd617ed679f32",
-    "openai-news-9935b53850acd722"
+    "openai-news-9935b53850acd722",
+    "arxiv-cs-2612-36615v1",
+    "arxiv-cs-2612-36617v1",
+    "arxiv-cs-2612-36620v1",
+    "arxiv-cs-2612-36623v1",
+    "arxiv-cs-2612-36630v1",
+    "arxiv-cs-2612-36631v1",
+    "arxiv-cs-2612-36633v1",
+    "arxiv-cs-2612-36638v1",
+    "claude-code-changelog-3a1b9eed6815d916",
+    "claude-code-changelog-ba90367430b3d6b0",
+    "claude-platform-notes-212289893f35bd28",
+    "claude-platform-notes-49afd908cdaf4f3c",
+    "claude-platform-notes-c1221597e3446fc5",
+    "deepmind-blog-405742c61e44c0a9",
+    "huggingface-daily-papers-050c659249a42ce5",
+    "huggingface-daily-papers-0a600555510da710",
+    "huggingface-daily-papers-10d3d4cdee21a99c",
+    "huggingface-daily-papers-38f8157355787e3b",
+    "huggingface-daily-papers-43db11803c73e1bc",
+    "huggingface-daily-papers-4b0cb5ff7c8e5b92",
+    "huggingface-daily-papers-527977ea185c0a8f",
+    "huggingface-daily-papers-5eeba7d70c541e13",
+    "huggingface-daily-papers-bf9b22049be5b380",
+    "huggingface-daily-papers-e6da39b52199afa4",
+    "mistral-news-2a519ed88fc78ce2",
+    "openai-news-485b3725f878d0a2",
+    "openai-news-bcb138e2775990be",
+    "openai-news-f0d10c2831494cc6"
   ],
   "entries": [
     {
@@ -10958,6 +10986,426 @@
         "month": 12,
         "day": 21,
         "time": "14:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-36615v1",
+      "title": "Piecewise Bernstein Networks: Scalable, Compatible and Universal Learnable Activations",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.36615v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-22T09:21:11Z",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "09:21",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-36617v1",
+      "title": "TopTree: Generating 3D Tree Models from Aerial Images",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.36617v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-22T09:21:38Z",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "09:21",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-36620v1",
+      "title": "ROOT: Trajectory-Guided RTL Optimization via Imitation Learning from Synthesis-Selected Rewriting",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.36620v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-22T09:24:11Z",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "09:24",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-36623v1",
+      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.36623v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-22T09:25:37Z",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "09:25",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-36630v1",
+      "title": "DeltaMap: Learning Node-Level Decisions from Physical Feedback with Selective Tree Search for Technology Mapping",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.36630v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-22T09:30:03Z",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "09:30",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-36631v1",
+      "title": "Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.36631v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-22T09:30:04Z",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "09:30",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-36633v1",
+      "title": "Discovering Recurring Tasks in Language Model Agent Logs by Clustering Execution Traces",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.36633v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-22T09:31:29Z",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "09:31",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-36638v1",
+      "title": "Learning Layer-Specific Ternary Thresholds via Hypernetwork Meta-Optimization",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.36638v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-22T09:35:35Z",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "09:35",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-code-changelog-3a1b9eed6815d916",
+      "title": "2.1.356",
+      "sourceName": "Claude Code",
+      "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-356",
+      "sourcePublishedAt": {
+        "raw": "Wed, 23 Dec 2026 00:11:12 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "00:11",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-code-changelog-ba90367430b3d6b0",
+      "title": "2.1.355",
+      "sourceName": "Claude Code",
+      "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-355",
+      "sourcePublishedAt": {
+        "raw": "Tue, 22 Dec 2026 06:10:10 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "06:10",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-212289893f35bd28",
+      "title": "Claude Platform release notes — December 22, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#resumption",
+      "sourcePublishedAt": {
+        "raw": "Tue, 22 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-49afd908cdaf4f3c",
+      "title": "Claude Platform release notes — December 22, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#claude-tag-bundle-credentials-and-domains",
+      "sourcePublishedAt": {
+        "raw": "Tue, 22 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-platform-notes-c1221597e3446fc5",
+      "title": "Claude Platform release notes — December 22, 2026",
+      "sourceName": "Claude 平台",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-rows-without-model-or-product",
+      "sourcePublishedAt": {
+        "raw": "Tue, 22 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "deepmind-blog-405742c61e44c0a9",
+      "title": "Bringing real-time security oversight to AI agents",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "sourcePublishedAt": {
+        "raw": "Tue, 22 Dec 2026 14:02:46 +0000",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "14:02",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-050c659249a42ce5",
+      "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.34253",
+      "sourcePublishedAt": {
+        "raw": "2026-12-21T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-0a600555510da710",
+      "title": "Looping Can Improve LLM Self-Assessment",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.36998",
+      "sourcePublishedAt": {
+        "raw": "2026-12-22T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-10d3d4cdee21a99c",
+      "title": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.36522",
+      "sourcePublishedAt": {
+        "raw": "2026-12-22T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-38f8157355787e3b",
+      "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.34022",
+      "sourcePublishedAt": {
+        "raw": "2026-12-21T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-43db11803c73e1bc",
+      "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.34082",
+      "sourcePublishedAt": {
+        "raw": "2026-12-21T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-4b0cb5ff7c8e5b92",
+      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.33998",
+      "sourcePublishedAt": {
+        "raw": "2026-12-21T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-527977ea185c0a8f",
+      "title": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.33907",
+      "sourcePublishedAt": {
+        "raw": "2026-12-21T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-5eeba7d70c541e13",
+      "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.33947",
+      "sourcePublishedAt": {
+        "raw": "2026-12-21T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-bf9b22049be5b380",
+      "title": "DragAV: Motion-Controllable Joint Audio-Video Generation",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.34078",
+      "sourcePublishedAt": {
+        "raw": "2026-12-21T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-e6da39b52199afa4",
+      "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.29884",
+      "sourcePublishedAt": {
+        "raw": "2026-12-21T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "mistral-news-2a519ed88fc78ce2",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "sourceName": "Mistral",
+      "sourceUrl": "https://mistral.ai/news/mistral-discovery",
+      "sourcePublishedAt": {
+        "raw": "Tue, 22 Dec 2026 12:00:42 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "12:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-485b3725f878d0a2",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
+      "sourcePublishedAt": {
+        "raw": "Tue, 22 Dec 2026 19:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "19:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-bcb138e2775990be",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/openai-safety-cases-update",
+      "sourcePublishedAt": {
+        "raw": "Tue, 22 Dec 2026 12:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "12:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-f0d10c2831494cc6",
+      "title": "Opening an OpenAI Office in Canada",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "sourcePublishedAt": {
+        "raw": "Tue, 22 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "00:00",
         "timezone": "Z",
         "certainty": "complete"
       }

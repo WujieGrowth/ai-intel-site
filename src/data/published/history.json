@@ -712,7 +712,27 @@
     "mistral-news-2a519ed88fc78ce2",
     "openai-news-485b3725f878d0a2",
     "openai-news-bcb138e2775990be",
-    "openai-news-f0d10c2831494cc6"
+    "openai-news-f0d10c2831494cc6",
+    "arxiv-cs-2612-38821v1",
+    "arxiv-cs-2612-38824v1",
+    "arxiv-cs-2612-38825v1",
+    "arxiv-cs-2612-38836v1",
+    "arxiv-cs-2612-38845v1",
+    "arxiv-cs-2612-38860v1",
+    "arxiv-cs-2612-38862v1",
+    "arxiv-cs-2612-38866v1",
+    "claude-code-changelog-5b4dcdc353177b06",
+    "huggingface-daily-papers-3923256ea9f0c42e",
+    "huggingface-daily-papers-4d580e7d6ca99858",
+    "huggingface-daily-papers-53ea89e24fc72d51",
+    "huggingface-daily-papers-6cb484820246c498",
+    "huggingface-daily-papers-794c449e5c24063d",
+    "huggingface-daily-papers-8264f5b887a4752f",
+    "huggingface-daily-papers-8d8f622093b5e50c",
+    "huggingface-daily-papers-af9d240234716c7b",
+    "huggingface-daily-papers-c3791a9a24c696cf",
+    "openai-news-4fab33da78714cc2",
+    "openai-news-7c825765ca7384c2"
   ],
   "entries": [
     {
@@ -11405,6 +11425,306 @@
         "year": 2026,
         "month": 12,
         "day": 22,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-38821v1",
+      "title": "Raster-200k: Exposing and Bridging the Modality Gap in Visually-Rendered Question Answering",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.38821v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-23T10:54:53Z",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "10:54",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-38824v1",
+      "title": "OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathematical Conjectures",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.38824v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-23T10:55:52Z",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "10:55",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-38825v1",
+      "title": "CONO: Chain of Neural Operators",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.38825v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-23T10:56:50Z",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "10:56",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-38836v1",
+      "title": "The Style-Authorship Trade-off: Stopping Contrastive Content-Robust Authorship learning before style degrades",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.38836v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-23T11:06:07Z",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "11:06",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-38845v1",
+      "title": "SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.38845v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-23T11:10:40Z",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "11:10",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-38860v1",
+      "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.38860v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-23T11:18:34Z",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "11:18",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-38862v1",
+      "title": "Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.38862v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-23T11:19:02Z",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "11:19",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-38866v1",
+      "title": "When Should Gene Semantics Correct Graph-Based Perturbation Predictions?",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.38866v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-23T11:21:57Z",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "11:21",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-code-changelog-5b4dcdc353177b06",
+      "title": "2.1.357",
+      "sourceName": "Claude Code",
+      "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-357",
+      "sourcePublishedAt": {
+        "raw": "Wed, 23 Dec 2026 06:09:02 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "06:09",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-3923256ea9f0c42e",
+      "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.25545",
+      "sourcePublishedAt": {
+        "raw": "2026-12-22T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-4d580e7d6ca99858",
+      "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.36271",
+      "sourcePublishedAt": {
+        "raw": "2026-12-22T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-53ea89e24fc72d51",
+      "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.36561",
+      "sourcePublishedAt": {
+        "raw": "2026-12-22T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-6cb484820246c498",
+      "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.28209",
+      "sourcePublishedAt": {
+        "raw": "2026-12-22T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-794c449e5c24063d",
+      "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.36757",
+      "sourcePublishedAt": {
+        "raw": "2026-12-22T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-8264f5b887a4752f",
+      "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.38500",
+      "sourcePublishedAt": {
+        "raw": "2026-12-23T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-8d8f622093b5e50c",
+      "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.38896",
+      "sourcePublishedAt": {
+        "raw": "2026-12-23T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-af9d240234716c7b",
+      "title": "Gated and Higher-Rank Delta Learning",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.38228",
+      "sourcePublishedAt": {
+        "raw": "2026-12-23T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-c3791a9a24c696cf",
+      "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.36354",
+      "sourcePublishedAt": {
+        "raw": "2026-12-22T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-4fab33da78714cc2",
+      "title": "A Sonnet for Another Machine",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "sourcePublishedAt": {
+        "raw": "Wed, 23 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "openai-news-7c825765ca7384c2",
+      "title": "Animating worlds",
+      "sourceName": "OpenAI",
+      "sourceUrl": "https://openai.com/index/animating-worlds",
+      "sourcePublishedAt": {
+        "raw": "Wed, 23 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
         "time": "00:00",
         "timezone": "Z",
         "certainty": "complete"

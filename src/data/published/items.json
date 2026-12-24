@@ -1,33 +1,33 @@
 [
   {
-    "id": "arxiv-cs-2612-36615v1",
-    "title": "Piecewise Bernstein Networks: Scalable, Compatible and Universal Learnable Activations",
+    "id": "arxiv-cs-2612-38821v1",
+    "title": "Raster-200k: Exposing and Bridging the Modality Gap in Visually-Rendered Question Answering",
     "topics": [
       "预印本",
-      "机器学习"
+      "语言"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Piecewise Bernstein Networks: Scalable, Compatible and Universal Learnable Activations",
-      "作者：Ibrahim Albool、Siqi Li、Yasser Shoukry",
-      "来源页：https://arxiv.org/abs/2612.36615v1"
+      "标题：Raster-200k: Exposing and Bridging the Modality Gap in Visually-Rendered Question Answering",
+      "作者：Linyi Li、Zhenyuan Chen、Zitang Wang、Ming-Ming Cheng、Xiang Li",
+      "来源页：https://arxiv.org/abs/2612.38821v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.36615v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.38821v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-22T09:21:11Z",
+      "raw": "2026-12-23T10:54:53Z",
       "year": 2026,
       "month": 12,
-      "day": 22,
-      "time": "09:21",
+      "day": 23,
+      "time": "10:54",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -44,140 +44,8 @@
     }
   },
   {
-    "id": "arxiv-cs-2612-36617v1",
-    "title": "TopTree: Generating 3D Tree Models from Aerial Images",
-    "topics": [
-      "预印本",
-      "机器学习"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：TopTree: Generating 3D Tree Models from Aerial Images",
-      "作者：Sarker Miraz Mahfuz、Niklas C. Koser、Xiaochen Zhou、Yulong Dai、Dominik L. Michels、Wojtek Pałubicki、Bedrich Benes、Sören Pirk",
-      "来源页：https://arxiv.org/abs/2612.36617v1"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
-    "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.36617v1",
-    "sourcePublishedAt": {
-      "raw": "2026-12-22T09:21:38Z",
-      "year": 2026,
-      "month": 12,
-      "day": 22,
-      "time": "09:21",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-23T03:58:27Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "arxiv-cs-2612-36620v1",
-    "title": "ROOT: Trajectory-Guided RTL Optimization via Imitation Learning from Synthesis-Selected Rewriting",
-    "topics": [
-      "预印本",
-      "机器学习"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：ROOT: Trajectory-Guided RTL Optimization via Imitation Learning from Synthesis-Selected Rewriting",
-      "作者：Kexin Chen、Yi Liu、Dongsheng Zuo、Xuhang Wang、Qiang Xu、Gang Chen",
-      "来源页：https://arxiv.org/abs/2612.36620v1"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
-    "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.36620v1",
-    "sourcePublishedAt": {
-      "raw": "2026-12-22T09:24:11Z",
-      "year": 2026,
-      "month": 12,
-      "day": 22,
-      "time": "09:24",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-23T03:58:27Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "arxiv-cs-2612-36623v1",
-    "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
-    "topics": [
-      "预印本",
-      "人工智能"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
-      "作者：Jonathan Kuzmanko",
-      "来源页：https://arxiv.org/abs/2612.36623v1"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
-    "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.36623v1",
-    "sourcePublishedAt": {
-      "raw": "2026-12-22T09:25:37Z",
-      "year": 2026,
-      "month": 12,
-      "day": 22,
-      "time": "09:25",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-23T03:58:27Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "arxiv-cs-2612-36630v1",
-    "title": "DeltaMap: Learning Node-Level Decisions from Physical Feedback with Selective Tree Search for Technology Mapping",
+    "id": "arxiv-cs-2612-38824v1",
+    "title": "OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathematical Conjectures",
     "topics": [
       "预印本",
       "人工智能",
@@ -185,26 +53,26 @@
     ],
     "priority": "P2",
     "facts": [
-      "标题：DeltaMap: Learning Node-Level Decisions from Physical Feedback with Selective Tree Search for Technology Mapping",
-      "作者：Shukai Liu、Peiyu Wang、Siyuan Xu、Mingxuan Yuan、Qimin Xu、Cailian Chen",
-      "来源页：https://arxiv.org/abs/2612.36630v1"
+      "标题：OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathematical Conjectures",
+      "作者：Tianning Xiao、Zhiyi Li、Sihan Hu、Ruisi Wang、Youjin Deng、Kun Chen",
+      "来源页：https://arxiv.org/abs/2612.38824v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.36630v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.38824v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-22T09:30:03Z",
+      "raw": "2026-12-23T10:55:52Z",
       "year": 2026,
       "month": 12,
-      "day": 22,
-      "time": "09:30",
+      "day": 23,
+      "time": "10:55",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -221,35 +89,168 @@
     }
   },
   {
-    "id": "arxiv-cs-2612-36631v1",
-    "title": "Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus",
+    "id": "arxiv-cs-2612-38825v1",
+    "title": "CONO: Chain of Neural Operators",
+    "topics": [
+      "预印本",
+      "机器学习"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：CONO: Chain of Neural Operators",
+      "作者：Maosen Tang、Ning Wang、Zhengxin Zhang、Yifu Wang、Claire Cardie、Sainyam Galhotra、Alex Townsend",
+      "来源页：https://arxiv.org/abs/2612.38825v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.38825v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-23T10:56:50Z",
+      "year": 2026,
+      "month": 12,
+      "day": 23,
+      "time": "10:56",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-24T04:02:20Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-38836v1",
+    "title": "The Style-Authorship Trade-off: Stopping Contrastive Content-Robust Authorship learning before style degrades",
+    "topics": [
+      "预印本",
+      "语言"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：The Style-Authorship Trade-off: Stopping Contrastive Content-Robust Authorship learning before style degrades",
+      "作者：Javier Huertas-Tato、Adrián Girón、Pablo Miralles-González、Alejandro Martín",
+      "来源页：https://arxiv.org/abs/2612.38836v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.38836v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-23T11:06:07Z",
+      "year": 2026,
+      "month": 12,
+      "day": 23,
+      "time": "11:06",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-24T04:02:20Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-38845v1",
+    "title": "SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution",
     "topics": [
       "预印本",
       "语言",
+      "机器学习"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution",
+      "作者：Ting Liu",
+      "来源页：https://arxiv.org/abs/2612.38845v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.38845v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-23T11:10:40Z",
+      "year": 2026,
+      "month": 12,
+      "day": 23,
+      "time": "11:10",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-24T04:02:20Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-38860v1",
+    "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+    "topics": [
+      "预印本",
+      "机器学习",
       "人工智能"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus",
-      "作者：Zou Li、Jinzhi Liao、Hao Guo、Chengye Wang、Xiang Zhao",
-      "来源页：https://arxiv.org/abs/2612.36631v1"
+      "标题：The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+      "作者：Alejandro Flores Sepúlveda、Jean-Louis Reymond",
+      "来源页：https://arxiv.org/abs/2612.38860v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.36631v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.38860v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-22T09:30:04Z",
+      "raw": "2026-12-23T11:18:34Z",
       "year": 2026,
       "month": 12,
-      "day": 22,
-      "time": "09:30",
+      "day": 23,
+      "time": "11:18",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -266,34 +267,34 @@
     }
   },
   {
-    "id": "arxiv-cs-2612-36633v1",
-    "title": "Discovering Recurring Tasks in Language Model Agent Logs by Clustering Execution Traces",
+    "id": "arxiv-cs-2612-38862v1",
+    "title": "Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series",
     "topics": [
       "预印本",
       "机器学习"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Discovering Recurring Tasks in Language Model Agent Logs by Clustering Execution Traces",
-      "作者：Jorge García-Carrasco、Alejandro Maté、Juan Trujillo",
-      "来源页：https://arxiv.org/abs/2612.36633v1"
+      "标题：Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series",
+      "作者：Emanuele Nardone",
+      "来源页：https://arxiv.org/abs/2612.38862v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.36633v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.38862v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-22T09:31:29Z",
+      "raw": "2026-12-23T11:19:02Z",
       "year": 2026,
       "month": 12,
-      "day": 22,
-      "time": "09:31",
+      "day": 23,
+      "time": "11:19",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -310,34 +311,34 @@
     }
   },
   {
-    "id": "arxiv-cs-2612-36638v1",
-    "title": "Learning Layer-Specific Ternary Thresholds via Hypernetwork Meta-Optimization",
+    "id": "arxiv-cs-2612-38866v1",
+    "title": "When Should Gene Semantics Correct Graph-Based Perturbation Predictions?",
     "topics": [
       "预印本",
       "机器学习"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Learning Layer-Specific Ternary Thresholds via Hypernetwork Meta-Optimization",
-      "作者：Cornelius Maroa Masese、Ali Hussein、Ashery Mbilinyi",
-      "来源页：https://arxiv.org/abs/2612.36638v1"
+      "标题：When Should Gene Semantics Correct Graph-Based Perturbation Predictions?",
+      "作者：Binrui Zhang、Chunchen Wang、Li Sun、Guangyu Wang、Philip S. Yu、Chuan Shi",
+      "来源页：https://arxiv.org/abs/2612.38866v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.36638v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.38866v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-22T09:35:35Z",
+      "raw": "2026-12-23T11:21:57Z",
       "year": 2026,
       "month": 12,
-      "day": 22,
-      "time": "09:35",
+      "day": 23,
+      "time": "11:21",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -380,7 +381,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -423,7 +424,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -466,7 +467,50 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "claude-code-changelog-5b4dcdc353177b06",
+    "title": "2.1.357",
+    "topics": [
+      "发布说明"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：2.1.357",
+      "作者：来源未提供",
+      "来源页：https://code.claude.com/docs/en/changelog#2-1-357"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是Claude Code的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Claude Code 的工具发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
+    "sourceName": "Claude Code",
+    "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-357",
+    "sourcePublishedAt": {
+      "raw": "Wed, 23 Dec 2026 06:09:02 GMT",
+      "year": 2026,
+      "month": 12,
+      "day": 23,
+      "time": "06:09",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -509,50 +553,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "claude-code-changelog-70eb8be8065a61a3",
-    "title": "2.1.347",
-    "topics": [
-      "发布说明"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：2.1.347",
-      "作者：来源未提供",
-      "来源页：https://code.claude.com/docs/en/changelog#2-1-347"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是Claude Code的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。这是 Claude Code 的工具发布说明，不是 Anthropic 的全部新闻。不转载说明正文。",
-    "sourceName": "Claude Code",
-    "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-347",
-    "sourcePublishedAt": {
-      "raw": "Tue, 15 Dec 2026 00:09:59 GMT",
-      "year": 2026,
-      "month": 12,
-      "day": 15,
-      "time": "00:09",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -595,7 +596,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -638,7 +639,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -681,7 +682,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -724,7 +725,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -767,7 +768,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -810,7 +811,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -853,7 +854,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -896,7 +897,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -939,7 +940,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -982,7 +983,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1025,7 +1026,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1068,7 +1069,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1111,7 +1112,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1154,7 +1155,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1197,7 +1198,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1240,7 +1241,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1283,7 +1284,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1326,7 +1327,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1343,33 +1344,33 @@
     }
   },
   {
-    "id": "openai-news-485b3725f878d0a2",
-    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "id": "openai-news-4fab33da78714cc2",
+    "title": "A Sonnet for Another Machine",
     "topics": [
       "新闻"
     ],
     "priority": "P2",
     "facts": [
-      "标题：The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "标题：A Sonnet for Another Machine",
       "作者：来源未提供",
-      "来源页：https://openai.com/index/chatgpt-financial-services-updates"
+      "来源页：https://openai.com/index/surprising-agent-behavior-in-eim1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是OpenAI的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载全文的许可。只保存标题、时间和官方链接。",
     "sourceName": "OpenAI",
-    "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
+    "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
     "sourcePublishedAt": {
-      "raw": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "raw": "Wed, 23 Dec 2026 00:00:00 GMT",
       "year": 2026,
       "month": 12,
-      "day": 22,
-      "time": "19:00",
+      "day": 23,
+      "time": "00:00",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1386,33 +1387,33 @@
     }
   },
   {
-    "id": "openai-news-bcb138e2775990be",
-    "title": "An update on OpenAI’s approach to safety cases",
+    "id": "openai-news-7c825765ca7384c2",
+    "title": "Animating worlds",
     "topics": [
       "新闻"
     ],
     "priority": "P2",
     "facts": [
-      "标题：An update on OpenAI’s approach to safety cases",
+      "标题：Animating worlds",
       "作者：来源未提供",
-      "来源页：https://openai.com/index/openai-safety-cases-update"
+      "来源页：https://openai.com/index/animating-worlds"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是OpenAI的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。没有核对到可以转载全文的许可。只保存标题、时间和官方链接。",
     "sourceName": "OpenAI",
-    "sourceUrl": "https://openai.com/index/openai-safety-cases-update",
+    "sourceUrl": "https://openai.com/index/animating-worlds",
     "sourcePublishedAt": {
-      "raw": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "raw": "Wed, 23 Dec 2026 00:00:00 GMT",
       "year": 2026,
       "month": 12,
-      "day": 22,
-      "time": "12:00",
+      "day": 23,
+      "time": "00:00",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-23T03:58:27Z",
+    "updatedAt": "2026-12-24T04:02:20Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,

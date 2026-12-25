@@ -732,7 +732,24 @@
     "huggingface-daily-papers-af9d240234716c7b",
     "huggingface-daily-papers-c3791a9a24c696cf",
     "openai-news-4fab33da78714cc2",
-    "openai-news-7c825765ca7384c2"
+    "openai-news-7c825765ca7384c2",
+    "arxiv-cs-2612-40764v1",
+    "arxiv-cs-2612-40768v1",
+    "arxiv-cs-2612-40769v1",
+    "arxiv-cs-2612-40773v1",
+    "arxiv-cs-2612-40779v1",
+    "arxiv-cs-2612-40796v1",
+    "arxiv-cs-2612-40799v1",
+    "arxiv-cs-2612-40806v1",
+    "claude-code-changelog-58efce3ea6302b24",
+    "huggingface-daily-papers-329abbc3d3a58ce0",
+    "huggingface-daily-papers-392421a120813f71",
+    "huggingface-daily-papers-7cc1fbd203bd9145",
+    "huggingface-daily-papers-890684a9186dfbc3",
+    "huggingface-daily-papers-9f3e6ba9623f49dd",
+    "huggingface-daily-papers-a4610b048bc77aaf",
+    "huggingface-daily-papers-d08f469675574b9b",
+    "huggingface-daily-papers-d7f2c0ab49b50257"
   ],
   "entries": [
     {
@@ -11722,6 +11739,261 @@
       "sourceUrl": "https://openai.com/index/animating-worlds",
       "sourcePublishedAt": {
         "raw": "Wed, 23 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-40764v1",
+      "title": "Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.40764v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T11:00:35Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "11:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-40768v1",
+      "title": "A Tropical Linear Approximation Framework and the Tropical Inversion Problem",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.40768v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T11:02:11Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "11:02",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-40769v1",
+      "title": "All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.40769v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T11:02:47Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "11:02",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-40773v1",
+      "title": "PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.40773v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T11:05:05Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "11:05",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-40779v1",
+      "title": "Distribution-Aware Feature Response Explanations",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.40779v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T11:08:19Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "11:08",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-40796v1",
+      "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.40796v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T11:18:07Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "11:18",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-40799v1",
+      "title": "Manushya-7B: Full-Duplex Spoken Dialogue in Hindi",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.40799v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T11:20:05Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "11:20",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-40806v1",
+      "title": "Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.40806v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T11:23:54Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "11:23",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "claude-code-changelog-58efce3ea6302b24",
+      "title": "2.1.358",
+      "sourceName": "Claude Code",
+      "sourceUrl": "https://code.claude.com/docs/en/changelog#2-1-358",
+      "sourcePublishedAt": {
+        "raw": "Thu, 24 Dec 2026 06:08:36 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "06:08",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-329abbc3d3a58ce0",
+      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.38446",
+      "sourcePublishedAt": {
+        "raw": "2026-12-23T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-392421a120813f71",
+      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.38306",
+      "sourcePublishedAt": {
+        "raw": "2026-12-23T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-7cc1fbd203bd9145",
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.31967",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-890684a9186dfbc3",
+      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.38570",
+      "sourcePublishedAt": {
+        "raw": "2026-12-23T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-9f3e6ba9623f49dd",
+      "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.38455",
+      "sourcePublishedAt": {
+        "raw": "2026-12-23T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-a4610b048bc77aaf",
+      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.38888",
+      "sourcePublishedAt": {
+        "raw": "2026-12-23T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-d08f469675574b9b",
+      "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.38632",
+      "sourcePublishedAt": {
+        "raw": "2026-12-23T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-d7f2c0ab49b50257",
+      "title": "Roll-JEPA: Compressing the World Without Losing Control",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.37438",
+      "sourcePublishedAt": {
+        "raw": "2026-12-23T00:00:00.000Z",
         "year": 2026,
         "month": 12,
         "day": 23,

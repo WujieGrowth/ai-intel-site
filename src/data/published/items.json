@@ -1,33 +1,33 @@
 [
   {
-    "id": "arxiv-cs-2612-40764v1",
-    "title": "Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents",
+    "id": "arxiv-cs-2612-41429v1",
+    "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
     "topics": [
       "预印本",
-      "人工智能"
+      "语言"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents",
-      "作者：Chethana Prasad Kabgere、Srinath Srinivasa",
-      "来源页：https://arxiv.org/abs/2612.40764v1"
+      "标题：Auditing LLM-as-a-Judge Biases in Decision Models",
+      "作者：Wanqiong Deng、Zixiang Xu、Yue Zhao",
+      "来源页：https://arxiv.org/abs/2612.41429v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.40764v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.41429v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-24T11:00:35Z",
+      "raw": "2026-12-24T18:55:20Z",
       "year": 2026,
       "month": 12,
       "day": 24,
-      "time": "11:00",
+      "time": "18:55",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -44,300 +44,300 @@
     }
   },
   {
-    "id": "arxiv-cs-2612-40768v1",
-    "title": "A Tropical Linear Approximation Framework and the Tropical Inversion Problem",
+    "id": "arxiv-cs-2612-41432v1",
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
     "topics": [
       "预印本",
-      "机器学习"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：A Tropical Linear Approximation Framework and the Tropical Inversion Problem",
-      "作者：Ioannis Kordonis、Petros Maragos",
-      "来源页：https://arxiv.org/abs/2612.40768v1"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
-    "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.40768v1",
-    "sourcePublishedAt": {
-      "raw": "2026-12-24T11:02:11Z",
-      "year": 2026,
-      "month": 12,
-      "day": 24,
-      "time": "11:02",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-25T03:49:06Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "arxiv-cs-2612-40769v1",
-    "title": "All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation",
-    "topics": [
-      "预印本",
-      "人工智能"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation",
-      "作者：Yiwu Qiu",
-      "来源页：https://arxiv.org/abs/2612.40769v1"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
-    "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.40769v1",
-    "sourcePublishedAt": {
-      "raw": "2026-12-24T11:02:47Z",
-      "year": 2026,
-      "month": 12,
-      "day": 24,
-      "time": "11:02",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-25T03:49:06Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "arxiv-cs-2612-40773v1",
-    "title": "PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence",
-    "topics": [
-      "预印本",
-      "人工智能",
-      "机器学习"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence",
-      "作者：Meh Jabeen、Kinza Sardar、Daniyal Sabir、Usama Bin Khalid、Ali Umair、Ahmad Din、Tianjun Ma",
-      "来源页：https://arxiv.org/abs/2612.40773v1"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
-    "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.40773v1",
-    "sourcePublishedAt": {
-      "raw": "2026-12-24T11:05:05Z",
-      "year": 2026,
-      "month": 12,
-      "day": 24,
-      "time": "11:05",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-25T03:49:06Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "arxiv-cs-2612-40779v1",
-    "title": "Distribution-Aware Feature Response Explanations",
-    "topics": [
-      "预印本",
-      "机器学习"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Distribution-Aware Feature Response Explanations",
-      "作者：Javier Paris-Uhryn、Gonzalo Martínez-Muñoz、Carlos M. Alaíz",
-      "来源页：https://arxiv.org/abs/2612.40779v1"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
-    "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.40779v1",
-    "sourcePublishedAt": {
-      "raw": "2026-12-24T11:08:19Z",
-      "year": 2026,
-      "month": 12,
-      "day": 24,
-      "time": "11:08",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-25T03:49:06Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "arxiv-cs-2612-40796v1",
-    "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
-    "topics": [
-      "预印本",
-      "人工智能"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
-      "作者：Zikang Zhou、Chantong Wang、Hongxin Chen、Liang Zhong、Yangxin Wu、Yiming Wan、Bin Zhang、Ruixiang Sun",
-      "来源页：https://arxiv.org/abs/2612.40796v1"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
-    "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.40796v1",
-    "sourcePublishedAt": {
-      "raw": "2026-12-24T11:18:07Z",
-      "year": 2026,
-      "month": 12,
-      "day": 24,
-      "time": "11:18",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-25T03:49:06Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "arxiv-cs-2612-40799v1",
-    "title": "Manushya-7B: Full-Duplex Spoken Dialogue in Hindi",
-    "topics": [
-      "预印本",
-      "人工智能"
-    ],
-    "priority": "P2",
-    "facts": [
-      "标题：Manushya-7B: Full-Duplex Spoken Dialogue in Hindi",
-      "作者：Indrayudh Mandal、Vandan Raval、Mayank Singh",
-      "来源页：https://arxiv.org/abs/2612.40799v1"
-    ],
-    "inferences": [
-      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
-    ],
-    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
-    "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.40799v1",
-    "sourcePublishedAt": {
-      "raw": "2026-12-24T11:20:05Z",
-      "year": 2026,
-      "month": 12,
-      "day": 24,
-      "time": "11:20",
-      "timezone": "Z",
-      "certainty": "complete"
-    },
-    "updatedAt": "2026-12-25T03:49:06Z",
-    "coverage": {
-      "completeness": "partial",
-      "examinedCount": 1,
-      "completeCount": 1,
-      "warnings": [
-        "只核过这一条来源记录，没有对照其他来源。"
-      ]
-    },
-    "status": "published",
-    "demo": false,
-    "publication": {
-      "confirmed": true,
-      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
-    }
-  },
-  {
-    "id": "arxiv-cs-2612-40806v1",
-    "title": "Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
-    "topics": [
-      "预印本",
+      "机器学习",
       "人工智能",
       "语言"
     ],
     "priority": "P2",
     "facts": [
-      "标题：Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
-      "作者：Guilong Li、Qionghua Liao、Yihong Tang、Junlin He、Binyu Yang、Chunyu Wei、Yuhuan Lu、Lijun Sun",
-      "来源页：https://arxiv.org/abs/2612.40806v1"
+      "标题：Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "作者：Abdelrahman Elsayed、Ahmed Heakl、Abdelrahman Shaker、Fahad Khan、Salman Khan",
+      "来源页：https://arxiv.org/abs/2612.41432v1"
     ],
     "inferences": [
       "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
     ],
     "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
     "sourceName": "arXiv",
-    "sourceUrl": "https://arxiv.org/abs/2612.40806v1",
+    "sourceUrl": "https://arxiv.org/abs/2612.41432v1",
     "sourcePublishedAt": {
-      "raw": "2026-12-24T11:23:54Z",
+      "raw": "2026-12-24T18:56:31Z",
       "year": 2026,
       "month": 12,
       "day": 24,
-      "time": "11:23",
+      "time": "18:56",
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-41435v1",
+    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+    "topics": [
+      "预印本",
+      "人工智能"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "作者：Guanlin Mo、Kangke Cheng、Hu Ding",
+      "来源页：https://arxiv.org/abs/2612.41435v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.41435v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-24T18:57:07Z",
+      "year": 2026,
+      "month": 12,
+      "day": 24,
+      "time": "18:57",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-26T03:46:51Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-41437v1",
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "topics": [
+      "预印本",
+      "人工智能"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "作者：Zhexuan Xu、Yuchen Yan、Zuojun Li、Ke Cheng、Changwei Peng、Hao Lin、Chunyang Zhu、Zhen Guo",
+      "来源页：https://arxiv.org/abs/2612.41437v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.41437v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-24T18:58:11Z",
+      "year": 2026,
+      "month": 12,
+      "day": 24,
+      "time": "18:58",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-26T03:46:51Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-41447v1",
+    "title": "Strongly Language-Centric Causal World Models",
+    "topics": [
+      "预印本",
+      "人工智能"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：Strongly Language-Centric Causal World Models",
+      "作者：Shengqu Cai、Jiuhai Chen、Zhiyang Xu、Hansheng Chen、Boyang Deng、Ceyuan Yang、Zhengzhong Liu、Lvmin Zhang",
+      "来源页：https://arxiv.org/abs/2612.41447v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.41447v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-24T18:59:21Z",
+      "year": 2026,
+      "month": 12,
+      "day": 24,
+      "time": "18:59",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-26T03:46:51Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-41450v1",
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "topics": [
+      "预印本",
+      "语言"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "作者：Yuxuan Zhang、Haoxiang Cao、Weicheng Gu、Weichu Xie、Hao Zhang、Yiwen Xie、Zhishang Xiang、Junwen Miao",
+      "来源页：https://arxiv.org/abs/2612.41450v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.41450v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-24T18:59:37Z",
+      "year": 2026,
+      "month": 12,
+      "day": 24,
+      "time": "18:59",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-26T03:46:51Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-41454v1",
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "topics": [
+      "预印本",
+      "人工智能"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "作者：Ying Wu、Boxuan Dong、Heshuai Li、Xuanchen Liu、Yuanhao Guo、Junyi Hu、Weijia Wu、Zhenxiong Tan",
+      "来源页：https://arxiv.org/abs/2612.41454v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.41454v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-24T18:59:52Z",
+      "year": 2026,
+      "month": 12,
+      "day": 24,
+      "time": "18:59",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-26T03:46:51Z",
+    "coverage": {
+      "completeness": "partial",
+      "examinedCount": 1,
+      "completeCount": 1,
+      "warnings": [
+        "只核过这一条来源记录，没有对照其他来源。"
+      ]
+    },
+    "status": "published",
+    "demo": false,
+    "publication": {
+      "confirmed": true,
+      "note": "已通过公开来源允许名单。页面是否上线取决于这次静态构建有没有完成部署。"
+    }
+  },
+  {
+    "id": "arxiv-cs-2612-41455v1",
+    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "topics": [
+      "预印本",
+      "人工智能"
+    ],
+    "priority": "P2",
+    "facts": [
+      "标题：WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "作者：Kiymet Akdemir、Yusuf Dalva、Pinar Yanardag",
+      "来源页：https://arxiv.org/abs/2612.41455v1"
+    ],
+    "inferences": [
+      "仅凭这条元数据，不能判断买方、付款、交付或可复现性。"
+    ],
+    "analysis": "规则说明：这是arXiv的公开元数据，不是会员内容，也没有做交叉核验。没有买方或付款证据，所以优先级保持 P2。元数据来自 arXiv，按 CC0 使用。论文全文版权仍归作者或出版方。",
+    "sourceName": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.41455v1",
+    "sourcePublishedAt": {
+      "raw": "2026-12-24T18:59:54Z",
+      "year": 2026,
+      "month": 12,
+      "day": 24,
+      "time": "18:59",
+      "timezone": "Z",
+      "certainty": "complete"
+    },
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -380,7 +380,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -423,7 +423,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -466,7 +466,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -509,7 +509,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -552,7 +552,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -595,7 +595,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -638,7 +638,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -681,7 +681,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -724,7 +724,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -767,7 +767,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -810,7 +810,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -853,7 +853,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -896,7 +896,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -939,7 +939,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -982,7 +982,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1025,7 +1025,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1068,7 +1068,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1111,7 +1111,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1154,7 +1154,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1197,7 +1197,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1240,7 +1240,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1283,7 +1283,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1326,7 +1326,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1369,7 +1369,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,
@@ -1412,7 +1412,7 @@
       "timezone": "Z",
       "certainty": "complete"
     },
-    "updatedAt": "2026-12-25T03:49:06Z",
+    "updatedAt": "2026-12-26T03:46:51Z",
     "coverage": {
       "completeness": "partial",
       "examinedCount": 1,

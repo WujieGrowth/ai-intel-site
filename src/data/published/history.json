@@ -749,7 +749,24 @@
     "huggingface-daily-papers-9f3e6ba9623f49dd",
     "huggingface-daily-papers-a4610b048bc77aaf",
     "huggingface-daily-papers-d08f469675574b9b",
-    "huggingface-daily-papers-d7f2c0ab49b50257"
+    "huggingface-daily-papers-d7f2c0ab49b50257",
+    "arxiv-cs-2612-41429v1",
+    "arxiv-cs-2612-41432v1",
+    "arxiv-cs-2612-41435v1",
+    "arxiv-cs-2612-41437v1",
+    "arxiv-cs-2612-41447v1",
+    "arxiv-cs-2612-41450v1",
+    "arxiv-cs-2612-41454v1",
+    "arxiv-cs-2612-41455v1",
+    "huggingface-daily-papers-176d8f12bd0c536f",
+    "huggingface-daily-papers-265401cba7c0fb65",
+    "huggingface-daily-papers-3d712e5697170e0c",
+    "huggingface-daily-papers-4c2e7f71a6fa497f",
+    "huggingface-daily-papers-71e3c0ea90b19c64",
+    "huggingface-daily-papers-a261161f310d2673",
+    "huggingface-daily-papers-b41696504776cd5a",
+    "huggingface-daily-papers-cd23988a0fe8d278",
+    "huggingface-daily-papers-d65b6965c0b149e6"
   ],
   "entries": [
     {
@@ -11997,6 +12014,261 @@
         "year": 2026,
         "month": 12,
         "day": 23,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-41429v1",
+      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.41429v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T18:55:20Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "18:55",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-41432v1",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.41432v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T18:56:31Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "18:56",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-41435v1",
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.41435v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T18:57:07Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "18:57",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-41437v1",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.41437v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T18:58:11Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "18:58",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-41447v1",
+      "title": "Strongly Language-Centric Causal World Models",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.41447v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T18:59:21Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-41450v1",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.41450v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T18:59:37Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-41454v1",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.41454v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T18:59:52Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-41455v1",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.41455v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T18:59:54Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "18:59",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-176d8f12bd0c536f",
+      "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.39173",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-265401cba7c0fb65",
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.41052",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-3d712e5697170e0c",
+      "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.40749",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-4c2e7f71a6fa497f",
+      "title": "Knowledge Distillation as Conditional Generation",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2507.14503",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-71e3c0ea90b19c64",
+      "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.40532",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-a261161f310d2673",
+      "title": "MoRA-World: A World Robots Can Practice In",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.40964",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-b41696504776cd5a",
+      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.40954",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-cd23988a0fe8d278",
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.40502",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-d65b6965c0b149e6",
+      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.40097",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
         "time": "00:00",
         "timezone": "Z",
         "certainty": "complete"

@@ -766,7 +766,9 @@
     "huggingface-daily-papers-a261161f310d2673",
     "huggingface-daily-papers-b41696504776cd5a",
     "huggingface-daily-papers-cd23988a0fe8d278",
-    "huggingface-daily-papers-d65b6965c0b149e6"
+    "huggingface-daily-papers-d65b6965c0b149e6",
+    "deepmind-blog-626a9cf1fa76876d",
+    "huggingface-daily-papers-face013f88831e8d"
   ],
   "entries": [
     {
@@ -12264,6 +12266,36 @@
       "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
       "sourceName": "HF 每日论文",
       "sourceUrl": "https://arxiv.org/abs/2612.40097",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "deepmind-blog-626a9cf1fa76876d",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "sourceName": "Google DeepMind",
+      "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "sourcePublishedAt": {
+        "raw": "Sun, 27 Dec 2026 14:50:31 +0000",
+        "year": 2026,
+        "month": 12,
+        "day": 27,
+        "time": "14:50",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-face013f88831e8d",
+      "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.40783",
       "sourcePublishedAt": {
         "raw": "2026-12-24T00:00:00.000Z",
         "year": 2026,

@@ -768,7 +768,21 @@
     "huggingface-daily-papers-cd23988a0fe8d278",
     "huggingface-daily-papers-d65b6965c0b149e6",
     "deepmind-blog-626a9cf1fa76876d",
-    "huggingface-daily-papers-face013f88831e8d"
+    "huggingface-daily-papers-face013f88831e8d",
+    "arxiv-cs-2612-42978v1",
+    "arxiv-cs-2612-42983v1",
+    "arxiv-cs-2612-42984v1",
+    "arxiv-cs-2612-42993v1",
+    "arxiv-cs-2612-42997v1",
+    "arxiv-cs-2612-43002v1",
+    "arxiv-cs-2612-43014v1",
+    "arxiv-cs-2612-43015v1",
+    "huggingface-daily-papers-0d5845dc6ee04975",
+    "huggingface-daily-papers-17432d7ed323d139",
+    "huggingface-daily-papers-1ae898d2c889e954",
+    "huggingface-daily-papers-6fc3026223dc010b",
+    "huggingface-daily-papers-e62bc607ea0167d8",
+    "huggingface-daily-papers-f4d56a2ce1060d81"
   ],
   "entries": [
     {
@@ -12296,6 +12310,216 @@
       "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
       "sourceName": "HF 每日论文",
       "sourceUrl": "https://arxiv.org/abs/2612.40783",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-42978v1",
+      "title": "Natural Speech Encodes Early Markers of Cognitive Decline: Evidence from Clinical Conversations",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.42978v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-26T18:47:35Z",
+        "year": 2026,
+        "month": 12,
+        "day": 26,
+        "time": "18:47",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-42983v1",
+      "title": "Do Embodied In-Context Learners Infer Physics from Demonstrations?",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.42983v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-26T18:54:06Z",
+        "year": 2026,
+        "month": 12,
+        "day": 26,
+        "time": "18:54",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-42984v1",
+      "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.42984v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-26T18:55:42Z",
+        "year": 2026,
+        "month": 12,
+        "day": 26,
+        "time": "18:55",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-42993v1",
+      "title": "Query Limits for Cost Reduction at Fixed Quality",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.42993v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-26T19:10:59Z",
+        "year": 2026,
+        "month": 12,
+        "day": 26,
+        "time": "19:10",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-42997v1",
+      "title": "HAPC: History-Aware Probe Correction for Query-Agnostic KV Cache Compression",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.42997v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-26T19:22:59Z",
+        "year": 2026,
+        "month": 12,
+        "day": 26,
+        "time": "19:22",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-43002v1",
+      "title": "Encoder-Heavy and Sparse: Allocating Capacity in Encoder-Decoder Protein Language Models",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.43002v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-26T19:44:07Z",
+        "year": 2026,
+        "month": 12,
+        "day": 26,
+        "time": "19:44",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-43014v1",
+      "title": "Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.43014v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-26T20:08:31Z",
+        "year": 2026,
+        "month": 12,
+        "day": 26,
+        "time": "20:08",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-43015v1",
+      "title": "TangentMol: Local Tangent Consistency for Few-Step 3D Molecular Generation",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.43015v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-26T20:09:52Z",
+        "year": 2026,
+        "month": 12,
+        "day": 26,
+        "time": "20:09",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-0d5845dc6ee04975",
+      "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.40160",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-17432d7ed323d139",
+      "title": "Code2World2Action: Code-Guided World Action Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.42338",
+      "sourcePublishedAt": {
+        "raw": "2026-12-25T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 25,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-1ae898d2c889e954",
+      "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.40471",
+      "sourcePublishedAt": {
+        "raw": "2026-12-24T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-6fc3026223dc010b",
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.42213",
+      "sourcePublishedAt": {
+        "raw": "2026-12-25T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 25,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-e62bc607ea0167d8",
+      "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.41890",
+      "sourcePublishedAt": {
+        "raw": "2026-12-25T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 25,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-f4d56a2ce1060d81",
+      "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.40423",
       "sourcePublishedAt": {
         "raw": "2026-12-24T00:00:00.000Z",
         "year": 2026,

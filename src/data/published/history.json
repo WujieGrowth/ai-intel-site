@@ -782,7 +782,25 @@
     "huggingface-daily-papers-1ae898d2c889e954",
     "huggingface-daily-papers-6fc3026223dc010b",
     "huggingface-daily-papers-e62bc607ea0167d8",
-    "huggingface-daily-papers-f4d56a2ce1060d81"
+    "huggingface-daily-papers-f4d56a2ce1060d81",
+    "arxiv-cs-2612-46406v1",
+    "arxiv-cs-2612-46421v1",
+    "arxiv-cs-2612-46430v1",
+    "arxiv-cs-2612-46433v1",
+    "arxiv-cs-2612-46437v1",
+    "arxiv-cs-2612-46439v1",
+    "arxiv-cs-2612-46444v1",
+    "arxiv-cs-2612-46453v1",
+    "huggingface-daily-papers-029fbfc7af58c229",
+    "huggingface-daily-papers-0f4c9ad3f82cdbc1",
+    "huggingface-daily-papers-211b2789508150ec",
+    "huggingface-daily-papers-4698abd5f3b4bced",
+    "huggingface-daily-papers-5b7c48bfa741c5bb",
+    "huggingface-daily-papers-78b209f8747f079e",
+    "huggingface-daily-papers-78bfd9d720e55cb6",
+    "huggingface-daily-papers-bc61bdfa9e63793b",
+    "huggingface-daily-papers-fbdc7546a094bc68",
+    "huggingface-daily-papers-fe68ad71fed5341c"
   ],
   "entries": [
     {
@@ -12525,6 +12543,276 @@
         "year": 2026,
         "month": 12,
         "day": 24,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-46406v1",
+      "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.46406v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-29T11:16:52Z",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "time": "11:16",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-46421v1",
+      "title": "The NSGA-II Struggles to Approximate Pareto Fronts Beyond Two Objectives",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.46421v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-29T11:27:49Z",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "time": "11:27",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-46430v1",
+      "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.46430v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-29T11:35:10Z",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "time": "11:35",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-46433v1",
+      "title": "From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.46433v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-29T11:36:07Z",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "time": "11:36",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-46437v1",
+      "title": "Scaling General Architectures and Optimizers with Automatic Parameterization",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.46437v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-29T11:40:27Z",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "time": "11:40",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-46439v1",
+      "title": "Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.46439v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-29T11:42:01Z",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "time": "11:42",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-46444v1",
+      "title": "RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.46444v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-29T11:48:28Z",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "time": "11:48",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-46453v1",
+      "title": "Obstacle Shape Optimization with Differentiable Voronoi Mesher",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.46453v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-29T11:55:05Z",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "time": "11:55",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-029fbfc7af58c229",
+      "title": "When Agents Can Rewrite Model Weights",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.44245",
+      "sourcePublishedAt": {
+        "raw": "2026-12-28T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 28,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-0f4c9ad3f82cdbc1",
+      "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.46746",
+      "sourcePublishedAt": {
+        "raw": "2026-12-29T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-211b2789508150ec",
+      "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.44391",
+      "sourcePublishedAt": {
+        "raw": "2026-12-28T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 28,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-4698abd5f3b4bced",
+      "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.32781",
+      "sourcePublishedAt": {
+        "raw": "2026-12-29T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-5b7c48bfa741c5bb",
+      "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.46070",
+      "sourcePublishedAt": {
+        "raw": "2026-12-29T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-78b209f8747f079e",
+      "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.44397",
+      "sourcePublishedAt": {
+        "raw": "2026-12-28T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 28,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-78bfd9d720e55cb6",
+      "title": "Contextual Person Search with Extended Identity",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.44197",
+      "sourcePublishedAt": {
+        "raw": "2026-12-28T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 28,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-bc61bdfa9e63793b",
+      "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.44071",
+      "sourcePublishedAt": {
+        "raw": "2026-12-28T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 28,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-fbdc7546a094bc68",
+      "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.44265",
+      "sourcePublishedAt": {
+        "raw": "2026-12-28T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 28,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-fe68ad71fed5341c",
+      "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.44332",
+      "sourcePublishedAt": {
+        "raw": "2026-12-28T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 28,
         "time": "00:00",
         "timezone": "Z",
         "certainty": "complete"

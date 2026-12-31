@@ -800,7 +800,25 @@
     "huggingface-daily-papers-78bfd9d720e55cb6",
     "huggingface-daily-papers-bc61bdfa9e63793b",
     "huggingface-daily-papers-fbdc7546a094bc68",
-    "huggingface-daily-papers-fe68ad71fed5341c"
+    "huggingface-daily-papers-fe68ad71fed5341c",
+    "arxiv-cs-2612-48278v1",
+    "arxiv-cs-2612-48281v1",
+    "arxiv-cs-2612-48282v1",
+    "arxiv-cs-2612-48285v1",
+    "arxiv-cs-2612-48287v1",
+    "arxiv-cs-2612-48290v1",
+    "arxiv-cs-2612-48295v1",
+    "arxiv-cs-2612-48312v1",
+    "huggingface-daily-papers-5d1ed0b2efb9cec9",
+    "huggingface-daily-papers-80f06935e80c1916",
+    "huggingface-daily-papers-83af4354c611c921",
+    "huggingface-daily-papers-8c2d3874004c897c",
+    "huggingface-daily-papers-97bd43c39c2600a1",
+    "huggingface-daily-papers-bf3a6237d1936162",
+    "huggingface-daily-papers-bf8c415a0c670874",
+    "huggingface-daily-papers-c0049a30a63532ee",
+    "nist-it-https-www-nist-gov-node-1927566",
+    "nist-it-https-www-nist-gov-node-1927576"
   ],
   "entries": [
     {
@@ -12814,6 +12832,276 @@
         "month": 12,
         "day": 28,
         "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-48278v1",
+      "title": "Kill Matching: learning to generate structured data with killed Markov chains",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.48278v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T11:36:28Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "11:36",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-48281v1",
+      "title": "What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.48281v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T11:38:29Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "11:38",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-48282v1",
+      "title": "ShotAlign: Improving Prompt Format Robustness with Activation Steering",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.48282v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T11:38:38Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "11:38",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-48285v1",
+      "title": "ChemScientistBench: can AI agents work as computational chemists?",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.48285v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T11:40:10Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "11:40",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-48287v1",
+      "title": "Segment-Level Reward Optimization for Temporally Grounded and Fine-Grained Video Descriptions",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.48287v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T11:41:01Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "11:41",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-48290v1",
+      "title": "Teaching Video Agents When and Where to Look with Counterfactual Information Gain",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.48290v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T11:44:56Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "11:44",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-48295v1",
+      "title": "Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.48295v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T11:47:18Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "11:47",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-48312v1",
+      "title": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.48312v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T12:00:15Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "12:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-5d1ed0b2efb9cec9",
+      "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.46239",
+      "sourcePublishedAt": {
+        "raw": "2026-12-29T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-80f06935e80c1916",
+      "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.47551",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-83af4354c611c921",
+      "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.46308",
+      "sourcePublishedAt": {
+        "raw": "2026-12-29T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-8c2d3874004c897c",
+      "title": "OCR Without Neural Nets",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.47867",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-97bd43c39c2600a1",
+      "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.46632",
+      "sourcePublishedAt": {
+        "raw": "2026-12-29T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-bf3a6237d1936162",
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.43893",
+      "sourcePublishedAt": {
+        "raw": "2026-12-29T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-bf8c415a0c670874",
+      "title": "Density of positive metric entropy in convex billiards",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.45986",
+      "sourcePublishedAt": {
+        "raw": "2026-12-29T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-c0049a30a63532ee",
+      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.45943",
+      "sourcePublishedAt": {
+        "raw": "2026-12-29T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nist-it-https-www-nist-gov-node-1927566",
+      "title": "Finalized NIST Publication: Responding to and Recovering from a Cyber Attack in Manufacturing",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/finalized-nist-publication-responding-and-recovering-cyber-attack",
+      "sourcePublishedAt": {
+        "raw": "Tue, 29 Dec 2026 12:00:00 +0000",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "time": "12:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "nist-it-https-www-nist-gov-node-1927576",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "sourceName": "NIST",
+      "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "sourcePublishedAt": {
+        "raw": "Wed, 30 Dec 2026 12:00:00 +0000",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "12:00",
         "timezone": "Z",
         "certainty": "complete"
       }

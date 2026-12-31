@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T04:05:25Z",
+  "fetchedAt": "2026-12-31T04:16:27Z",
   "sources": [
     {
       "id": "arxiv-cs",
@@ -15,7 +15,7 @@
       "fetched": 12,
       "error": null,
       "notModified": false,
-      "skippedFuture": 1
+      "skippedFuture": 0
     },
     {
       "id": "openai-news",
@@ -91,12 +91,5 @@
     }
   ],
   "keptPrevious": false,
-  "quarantine": [
-    {
-      "id": "nist-it-https-www-nist-gov-node-1923236",
-      "sourceUrl": "https://www.nist.gov/news-events/events/2027/02/6th-nist-quantum-matters-material-sciences-qmms-workshop",
-      "raw": "Wed, 24 Feb 2027 00:00:00 -0500",
-      "certainty": "complete"
-    }
-  ]
+  "quarantine": []
 }

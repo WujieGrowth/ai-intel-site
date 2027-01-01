@@ -818,7 +818,25 @@
     "huggingface-daily-papers-bf8c415a0c670874",
     "huggingface-daily-papers-c0049a30a63532ee",
     "nist-it-https-www-nist-gov-node-1927566",
-    "nist-it-https-www-nist-gov-node-1927576"
+    "nist-it-https-www-nist-gov-node-1927576",
+    "arxiv-cs-2612-50924v1",
+    "arxiv-cs-2612-50930v1",
+    "arxiv-cs-2612-50934v1",
+    "arxiv-cs-2612-50937v1",
+    "arxiv-cs-2612-50938v1",
+    "arxiv-cs-2612-50941v1",
+    "arxiv-cs-2612-50950v1",
+    "arxiv-cs-2612-50958v1",
+    "huggingface-blog-bd9980bea6647d2d",
+    "huggingface-daily-papers-2b8ef5137a4fcf08",
+    "huggingface-daily-papers-4a25ce40db7ac7f5",
+    "huggingface-daily-papers-6106a5c43908d609",
+    "huggingface-daily-papers-65e43173822239cf",
+    "huggingface-daily-papers-766f1c6a92ce7766",
+    "huggingface-daily-papers-967d17401c2d236d",
+    "huggingface-daily-papers-df707a31e6bb4d3b",
+    "huggingface-daily-papers-e79d002c5ad80bc3",
+    "huggingface-daily-papers-edb4064eeb0d403d"
   ],
   "entries": [
     {
@@ -13102,6 +13120,276 @@
         "month": 12,
         "day": 30,
         "time": "12:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-50924v1",
+      "title": "Forecasting Short-Budget Reasoning Accuracy: Grid Artifacts, Extrapolation Limits, and Readout Sensitivity",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.50924v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T17:11:41Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "17:11",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-50930v1",
+      "title": "Impact of Attack-Contaminated Traffic History on Unsupervised IoT Intrusion Detection",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.50930v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T17:13:47Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "17:13",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-50934v1",
+      "title": "Regular-to-Singular Transfer of Statistical Models: Which Statistics Should a Frozen Network Receive?",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.50934v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T17:15:38Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "17:15",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-50937v1",
+      "title": "Reversed Action Effects in Driving World Models",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.50937v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T17:18:31Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "17:18",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-50938v1",
+      "title": "LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.50938v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T17:18:35Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "17:18",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-50941v1",
+      "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.50941v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T17:19:14Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "17:19",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-50950v1",
+      "title": "The Sample Complexity of Private PAC Learning",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.50950v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T17:24:42Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "17:24",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-50958v1",
+      "title": "Non-Identifiability of Volatility and Stochasticity: Implications for Exploration and Its Interpretation",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.50958v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T17:28:24Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "17:28",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-blog-bd9980bea6647d2d",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "sourceName": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery",
+      "sourcePublishedAt": {
+        "raw": "Wed, 30 Dec 2026 00:00:00 GMT",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-2b8ef5137a4fcf08",
+      "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.47778",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-4a25ce40db7ac7f5",
+      "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.47693",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-6106a5c43908d609",
+      "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.47699",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-65e43173822239cf",
+      "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.47762",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-766f1c6a92ce7766",
+      "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.47616",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-967d17401c2d236d",
+      "title": "Learning the dynamics of clinical trajectories during hospitalization",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.47620",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-df707a31e6bb4d3b",
+      "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.48151",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-e79d002c5ad80bc3",
+      "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.48085",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-edb4064eeb0d403d",
+      "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.47800",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "00:00",
         "timezone": "Z",
         "certainty": "complete"
       }

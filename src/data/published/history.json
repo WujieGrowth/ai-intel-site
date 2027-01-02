@@ -836,7 +836,21 @@
     "huggingface-daily-papers-967d17401c2d236d",
     "huggingface-daily-papers-df707a31e6bb4d3b",
     "huggingface-daily-papers-e79d002c5ad80bc3",
-    "huggingface-daily-papers-edb4064eeb0d403d"
+    "huggingface-daily-papers-edb4064eeb0d403d",
+    "arxiv-cs-2612-51113v1",
+    "arxiv-cs-2612-51114v1",
+    "arxiv-cs-2612-51117v1",
+    "arxiv-cs-2612-51122v1",
+    "arxiv-cs-2612-51130v1",
+    "arxiv-cs-2612-51148v1",
+    "arxiv-cs-2612-51164v1",
+    "arxiv-cs-2612-51184v1",
+    "huggingface-daily-papers-18d8e409c3230877",
+    "huggingface-daily-papers-c89c0ebe446bd129",
+    "huggingface-daily-papers-d2834b820204e5e5",
+    "huggingface-daily-papers-e3429493a1baa8cc",
+    "huggingface-daily-papers-e3723c6ce79f7d4c",
+    "huggingface-daily-papers-fc561366fae26654"
   ],
   "entries": [
     {
@@ -13389,6 +13403,216 @@
         "year": 2026,
         "month": 12,
         "day": 30,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-51113v1",
+      "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.51113v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T18:39:34Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "18:39",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-51114v1",
+      "title": "Modeling Longitudinal Patient States with an EHR World Model",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.51114v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T18:39:54Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "18:39",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-51117v1",
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.51117v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T18:41:19Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "18:41",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-51122v1",
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.51122v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T18:42:34Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "18:42",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-51130v1",
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.51130v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T18:45:25Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "18:45",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-51148v1",
+      "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.51148v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T18:50:58Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "18:50",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-51164v1",
+      "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.51164v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T18:53:58Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "18:53",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "arxiv-cs-2612-51184v1",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "sourceName": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.51184v1",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T18:57:20Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "18:57",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-18d8e409c3230877",
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.49973",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-c89c0ebe446bd129",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.51119",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-d2834b820204e5e5",
+      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2609.37656",
+      "sourcePublishedAt": {
+        "raw": "2026-12-30T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 30,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-e3429493a1baa8cc",
+      "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.51060",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-e3723c6ce79f7d4c",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.51192",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
+        "time": "00:00",
+        "timezone": "Z",
+        "certainty": "complete"
+      }
+    },
+    {
+      "id": "huggingface-daily-papers-fc561366fae26654",
+      "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+      "sourceName": "HF 每日论文",
+      "sourceUrl": "https://arxiv.org/abs/2612.50249",
+      "sourcePublishedAt": {
+        "raw": "2026-12-31T00:00:00.000Z",
+        "year": 2026,
+        "month": 12,
+        "day": 31,
         "time": "00:00",
         "timezone": "Z",
         "certainty": "complete"
